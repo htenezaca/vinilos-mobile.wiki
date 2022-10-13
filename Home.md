@@ -9,4 +9,4 @@
 [@RonaldLugo]: https://github.com/RonaldLugo
 [@miso-alejosaur]: https://github.com/miso-alejosaur
 [@htenezaca]: https://github.com/htenezaca
-[@muniter]: https://github.com/jlopezgr
+[@muniter]: https://github.com/muniter
