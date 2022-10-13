@@ -1,7 +1,5 @@
 # Contrato
 
-[TOC]
-
 ### Grupo
 
 El grupo está conformado por:
