@@ -16,11 +16,11 @@
 ## Documentación para Usuarios
 
 ## Seguimiento y Control
-### Planeación
+### Inception
+#### [Contrato](Contrato)
 #### Estimación de backlog - Planning Poker
 #### Cálculo de velocidad
 #### Flujo de trabajo
-#### Acuerdos
 ### Sprint 1
 #### Planeación del sprint
 #### Sesiones
