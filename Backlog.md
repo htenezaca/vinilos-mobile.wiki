@@ -1,0 +1,40 @@
+# Backlog
+
+ID | Nombre | Descripción | Puntos de historia |
+-- | -- | -- | -- 
+HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que mas me interesan | 3
+HU02 | Consultar información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el | 5 
+HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que mas me interesan | 3
+HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el | 5 
+HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese | 3
+HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 5 
+HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | 8
+HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catalogo | 8
+HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 5
+HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | 5
+HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | 8
+HU12 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | 8
+HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | 8
+HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | 8
+HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | 8
+
+# Sprint 1
+ID | Nombre | Tareas | Diseño UI 
+-- | -- | -- | -- 
+HU01 | Consultar catálogo de álbumes | 
+HU02 | Consultar información detallada de un álbum | 
+HU03 | Consultar el listado de artistas | 
+
+# Sprint 2
+ID | Nombre | Tareas | Diseño UI 
+-- | -- | -- | -- 
+HU04 | Consultar la información detallada de un artista | 
+HU05 | Consultar listado de coleccionistas | 
+HU06 | Consultar la información detallada de coleccionista | 
+
+# Sprint 3
+ID | Nombre | Tareas | Diseño UI 
+-- | -- | -- | -- 
+HU07 | Crear un álbum | 
+HU08 | Asociar tracks con un álbum | 
+HU09 | Comentar un álbum | 
