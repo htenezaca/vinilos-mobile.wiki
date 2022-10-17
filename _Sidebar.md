@@ -18,7 +18,7 @@
 ## Seguimiento y Control
 ### Inception
 #### [Contrato](Contrato)
-#### Estimación de backlog - Planning Poker
+#### [Estimación de backlog](Backlog)
 #### Cálculo de velocidad
 #### Flujo de trabajo
 ### Sprint 1
