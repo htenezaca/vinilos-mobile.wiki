@@ -10,7 +10,7 @@
 ### Documento de Arquitectura
 
 ## Diseño UX/UI
-### Prototipo UX/UI navegable
+### [Prototipo UX/UI navegable](prototipo)
 
 
 ## Documentación para Usuarios
