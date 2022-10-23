@@ -2,14 +2,14 @@
 
 # Estimación de puntos de historia.
 
-Elejimos por votación la [HU06] como historia base; a esta historia le dimos un valor de 5PHU para tener maniobrabilidad y rango al momento de elegir cuantos puntos de HU le ibamos a asisgnar a las demás HU del backlog. Luego de esto colocamos las tareas de la HU base: 
+Elegimos por votación la [HU06] como historia base; a esta historia le dimos un valor de 5 PHU para tener maniobrabilidad y rango al momento de elegir cuantos puntos de HU le íbamos a asignar a las demás HU del backlog. Luego de esto colocamos las tareas de la HU base:
 
 * Consumir el endpoint del API.
 * Desarrollo de la interfaz gráfica.
 * Desarrollo de pruebas,
 * Documentación
 
-Finalmente hicimos uso de planning poker en una seesión de grupo para elejir el valor de PHU para el resto de HU del backlog. Luego de eso nos guiamos del número de HU que nos recomiendan en el curso para cada sprint.
+Finalmente hicimos uso de planning poker en una sesión de grupo para elegir el valor de PHU para el resto de HU del backlog. Luego de eso nos guiamos del número de HU que nos recomiendan en el curso para cada sprint.
 
 | ID     | Nombre                                              | Descripción                                                                                                        | Puntos de historia |
 |--------|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|--------------------|
