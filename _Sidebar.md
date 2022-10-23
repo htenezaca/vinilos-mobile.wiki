@@ -33,14 +33,14 @@
 
 ### Sprint 2
 
-* Planeación
+* [Planeación del sprint](Sprint2)
 * Sesiones
 * Demo
 * Retrospectiva
 
 ### Sprint 3
 
-* Planeación
+* [Planeación del sprint](Sprint3)
 * Sesiones
 * Demo
 * Retrospectiva
