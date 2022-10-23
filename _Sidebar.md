@@ -20,8 +20,7 @@
 #### *  [Contrato](Contrato)
 #### * [Estimación de backlog](Backlog)
 #### * Cálculo de velocidad
-#### * Flujo de trabajo
-#### * Sesiones
+#### * [Sesiones](Sesiones)
 ### Sprint 1
 #### * Planeación del sprint
 #### * Sesiones
