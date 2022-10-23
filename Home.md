@@ -1,3 +1,7 @@
+Bienvenidos al proyecto vinilos mobile!
+
+Consulta la barra lateral para navegar la documentación del proyecto y su proceso de desarrollo.
+
 ## Equipo
 
 | Nombres   | Apellido   | Correo @uniandes               | Usuario de GitHub |

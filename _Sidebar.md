@@ -1,4 +1,4 @@
-## [Home](Home)
+# [Vinilos Mobile](Home)
 
 ## Información del Proyecto
 
@@ -7,13 +7,13 @@
 
 ## Documentación para Usuarios
 
-### Inception
+## Inception
 
 * [Contrato](Contrato)
 * [Estimación de backlog](Backlog)
 * [Sesiones](Sesiones_inc)
 
-### Sprint 1
+## Sprint 1
 
 * [Planeación del sprint](Sprint1)
 * Sesiones
@@ -21,7 +21,7 @@
 * Retrospectiva
 * Plan de pruebas
 
-### Sprint 2
+## Sprint 2
 
 * [Planeación del sprint](Sprint2)
 * Sesiones
@@ -29,7 +29,7 @@
 * Retrospectiva
 * Plan de pruebas
 
-### Sprint 3
+## Sprint 3
 
 * [Planeación del sprint](Sprint3)
 * Sesiones
