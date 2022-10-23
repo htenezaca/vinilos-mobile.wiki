@@ -21,7 +21,7 @@
 
 * [Contrato](Contrato)
 * [Estimación de backlog](Backlog)
-* [Sesiones](Sesiones)
+* [Sesiones](Sesiones_inc)
 
 ### Sprint 1
 
