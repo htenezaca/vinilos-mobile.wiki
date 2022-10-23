@@ -17,22 +17,23 @@
 
 ## Seguimiento y Control
 ### Inception
-#### [Contrato](Contrato)
-#### [Estimación de backlog](Backlog)
-#### Cálculo de velocidad
-#### Flujo de trabajo
+#### *  [Contrato](Contrato)
+#### * [Estimación de backlog](Backlog)
+#### * Cálculo de velocidad
+#### * Flujo de trabajo
+#### * Sesiones
 ### Sprint 1
-#### Planeación del sprint
-#### Sesiones
-#### Demo
-#### Retrospectiva
+#### * Planeación del sprint
+#### * Sesiones
+#### * Demo
+#### * Retrospectiva
 ### Sprint 2
-#### Planeación
-#### Sesiones
-#### Demo
-#### Retrospectiva
+#### * Planeación
+#### * Sesiones
+#### * Demo
+#### * Retrospectiva
 ### Sprint 3
-#### Planeación
-#### Sesiones
-#### Demo
-#### Retrospectiva
+#### * Planeación
+#### * Sesiones
+#### * Demo
+#### * Retrospectiva
