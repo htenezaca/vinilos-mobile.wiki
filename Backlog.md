@@ -20,27 +20,34 @@
 
 # Sprint 1
 
-| ID     | Nombre                                      | Tareas | Diseño UI |
-|--------|---------------------------------------------|--------|-----------|
-| [HU01] | Consultar catálogo de álbumes               |        |           |
-| [HU02] | Consultar información detallada de un álbum |        |           |
-| [HU03] | Consultar el listado de artistas            |        |           |
+**Nota seguir el link a la historia de usuario, y en cada una de ella encontrará las tareas listadas.**
+
+| ID     | Nombre                                      |
+|--------|---------------------------------------------|
+| [HU01] | Consultar catálogo de álbumes               |
+| [HU02] | Consultar información detallada de un álbum |
+| [HU03] | Consultar el listado de artistas            |
 
 # Sprint 2
 
-| ID     | Nombre                                              | Tareas | Diseño UI |
-|--------|-----------------------------------------------------|--------|-----------|
-| [HU04] | Consultar la información detallada de un artista    |        |           |
-| [HU05] | Consultar listado de coleccionistas                 |        |           |
-| [HU06] | Consultar la información detallada de coleccionista |        |           |
+**Nota seguir el link a la historia de usuario, y en cada una de ella encontrará las tareas listadas.**
+
+
+| ID     | Nombre                                              |
+|--------|-----------------------------------------------------|
+| [HU04] | Consultar la información detallada de un artista    |
+| [HU05] | Consultar listado de coleccionistas                 |
+| [HU06] | Consultar la información detallada de coleccionista |
 
 # Sprint 3
 
-| ID     | Nombre                      | Tareas | Diseño UI |
-|--------|-----------------------------|--------|-----------|
-| [HU07] | Crear un álbum              |        |           |
-| [HU08] | Asociar tracks con un álbum |        |           |
-| [HU09] | Comentar un álbum           |        |           |
+**Nota seguir el link a la historia de usuario, y en cada una de ella encontrará las tareas listadas.**
+
+| ID     | Nombre                      |
+|--------|-----------------------------|
+| [HU07] | Crear un álbum              |
+| [HU08] | Asociar tracks con un álbum |
+| [HU09] | Comentar un álbum           |
 
 <!-- links -->
 
