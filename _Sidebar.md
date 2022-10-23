@@ -26,7 +26,7 @@
 
 ### Sprint 1
 
-* [Planeación del sprint](Sprint 1)
+* [Planeación del sprint](Sprint%201)
 * Sesiones
 * Demo
 * Retrospectiva
