@@ -16,23 +16,31 @@
 ## Documentación para Usuarios
 
 ## Seguimiento y Control
+
 ### Inception
-#### *  [Contrato](Contrato)
-#### * [Estimación de backlog](Backlog)
-#### * Cálculo de velocidad
-#### * [Sesiones](Sesiones)
+
+*  [Contrato](Contrato)
+* [Estimación de backlog](Backlog)
+* Cálclo de velocidad
+* [Sesiones](Sesiones)
+
 ### Sprint 1
-#### * Planeación del sprint
-#### * Sesiones
-#### * Demo
-#### * Retrospectiva
+
+* [Planeación del sprint](Sprint 1)
+* Sesiones
+* Demo
+* Retrospectiva
+
 ### Sprint 2
-#### * Planeación
-#### * Sesiones
-#### * Demo
-#### * Retrospectiva
+
+* Planeación
+* Sesiones
+* Demo
+* Retrospectiva
+
 ### Sprint 3
-#### * Planeación
-#### * Sesiones
-#### * Demo
-#### * Retrospectiva
+
+* Planeación
+* Sesiones
+* Demo
+* Retrospectiva
