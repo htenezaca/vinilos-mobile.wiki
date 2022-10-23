@@ -19,9 +19,8 @@
 
 ### Inception
 
-*  [Contrato](Contrato)
+* [Contrato](Contrato)
 * [Estimación de backlog](Backlog)
-* Cálclo de velocidad
 * [Sesiones](Sesiones)
 
 ### Sprint 1
