@@ -1,21 +1,11 @@
 ## [Home](Home)
 
 ## Información del Proyecto
-### Datos generales
 
-## Requerimientos
 ### [Backlog del Producto](Backlog)
-
-## Arquitectura del Sistema
-### Documento de Arquitectura
-
-## Diseño UX/UI
 ### [Prototipo UX/UI navegable](prototipo)
 
-
 ## Documentación para Usuarios
-
-## Seguimiento y Control
 
 ### Inception
 
@@ -29,6 +19,7 @@
 * Sesiones
 * Demo
 * Retrospectiva
+* Plan de pruebas
 
 ### Sprint 2
 
@@ -36,6 +27,7 @@
 * Sesiones
 * Demo
 * Retrospectiva
+* Plan de pruebas
 
 ### Sprint 3
 
@@ -43,3 +35,4 @@
 * Sesiones
 * Demo
 * Retrospectiva
+* Plan de pruebas
