@@ -2,8 +2,8 @@
 
 ## Información del Proyecto
 
-### [Backlog del Producto](Backlog)
-### [Prototipo UX/UI navegable](prototipo)
+* [Backlog del Producto](Backlog)
+* [Prototipo UX/UI navegable](prototipo)
 
 ## Documentación para Usuarios
 
