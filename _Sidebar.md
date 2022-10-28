@@ -4,6 +4,7 @@
 
 * [Backlog del Producto](Backlog)
 * [Prototipo UX/UI navegable](prototipo)
+* [Escenarios de pruebas](escenarios)
 
 ## Documentación para Usuarios
 
