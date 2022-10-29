@@ -117,16 +117,16 @@ Las siguientes tablas presentan la distribución de tareas que desarrollará cad
 ##### Semana 1
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Planeación                           | 1 | 1 | 1 | 1|
-| Elaboración de estrategia de pruebas | 2 | 2 | 2 | 2|
-| Setup ambiente de desarrollo         | 1 | 1 | 1 | 1|
-| Inicio desarrollo de funcionalidades | 4 | 4 | 4 | 4|
+| Planeación                           |  |  |  |  |
+| Elaboración de estrategia de pruebas |  |  |  |  |
+| Setup ambiente de desarrollo         |  |  |  |  |
+| Inicio desarrollo de funcionalidades |  |  |  |  |
 
 ##### Semana 2
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Finalización desarrollo de funcionalidades | 3 | 3 | 3 | 3 |
-| Elaboración de pruebas usando Espresso | 3 | 3 | 3 | 3 |
-| Análisis y documentación de resultados | 1 | 1 | 1 | 1|
-| Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
+| Finalización desarrollo de funcionalidades |  |  |  |  |
+| Elaboración de pruebas usando Espresso     |  |  |  |  |
+| Análisis y documentación de resultados     |  |  |  |  |
+| Cierre de Sprint y retrospectiva           |  |  |  |  |
 
