@@ -1,7 +1,7 @@
 ## Aplicación bajo pruebas
 ### Nombre de la aplicación
 
-Vinilos
+### **Vinilos**
 
 ### Versión
 
@@ -28,7 +28,7 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ![](<copy link, here/>)
 
-### Modelo de paquetes
+### Diagrama de paquetes
 
 ![](<copy link, here/>)
 
