@@ -1,0 +1,132 @@
+## Aplicación bajo pruebas
+### Nombre de la aplicación
+
+Vinilos
+
+### Versión
+
+v.1.0.0
+
+### Descripción
+
+
+### Funcionalidades Core
+
+A continuación se presenta el listado inicial con las funcionalidades presentadas por el sistema, este listado pretende plantear una base inicial de los escenarios que serán probados y analizados:
+
+| ID |    Nombre   | Descripción | 
+|:--------------:|:--------------------:|:--------------------:|
+| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de albumes para ver aquellos que están disponibles | 
+|              |    |   |
+
+
+### Diagrama de componentes
+
+![](<copy link, here/>)
+
+### Diagrama de clases
+
+![](<copy link, here/>)
+
+### Modelo de paquetes
+
+![](<copy link, here/>)
+
+### Modelo de GUI
+
+![]()
+
+## Contexto de la estrategia de pruebas
+
+### Objetivos
+
+
+### Duración de la estrategia de pruebas
+
+La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 1, empezando en la semana del 24 de Octubre del 2022 al 04 de Noviembre del 2022.
+
+### Presupuesto de pruebas
+Para la realización de las pruebas se cuenta con cuatro ingenieros automatizadores <----->, lo cual equivale alrededor de 1 año de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
+
+#### Recursos humanos
+
+##### Listado de personal
+
+| Personal |    Disponibilidad (horas)   | Experiencia |
+|:--------------:|:--------------------:|:------------:|
+| Automatizador 1 |      |  |
+| Automatizador 2 |      |  |
+| Automatizador 3 |      |  |
+| Automatizador 4 |      |  |
+
+
+#### Recursos computacionales
+
+El listado de dispositivos con los que se cuentan para la realización de las pruebas se lista a continuación:
+
+##### Hardware
+
+| Nombre |    Disponibilidad (horas)   | SO | RAM (GB)|
+|:--------------:|:--------------------:|:---------:|:---------:|
+| Máquina 1 |        | |  |
+| Máquina 2  |       |  |  |
+| Máquina 3  |       |  |  |
+| Máquina 4  |       |  |  |
+
+Además, se usarán dispositivos Android para probar la aplicación móvil
+
+| Nombre |    Disponibilidad (horas)   | Android version | Android API |
+|:--------------:|:--------------------:|:---------:|:---------:|
+| Dispositivo 1  |       |  |  |
+| Dispositivo 2  |      |  |  |
+| Dispositivo 3  |      |  |  |
+| Dispositivo 4  |      |  |  |
+
+
+En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible <--> horas se tiene este tiempo también disponible por máquina. 
+
+Por otro lado se lista los software y servicios disponibles para probar la plataforma.
+
+| Nombre |    Precio   | Tipo | Link |
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| Espresso |    $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
+
+#### Recursos Económicos para la contratación de servicios/personal**
+
+Para esta estrategia de pruebas no se cuenta con recursos económicos dedicados para tercerizar tareas ya que se cuenta con testers in-house.
+
+### T.N.T (Técnica, Niveles y Tipos) de pruebas
+
+En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que serán utilizados para cumplir con los objetivos propuestos:
+
+| Nivel |  Tipo | Técnica | Objetivo |
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| Sistema    |       |  |  |
+| Aceptación |       |  |  |
+
+
+Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar de diferentes formas que los flujos principales de la aplicación estén funcionando de forma adecuada. 
+
+
+### Distribución de esfuerzo
+
+Para la distribución de esfuerzo se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia la realización de pruebas manuales y pruebas de extremo a extremo.
+
+Las siguientes tablas presentan la distribución de tareas que desarrollará cada automatizador durante cada semana, especificando las horas invertidas:
+
+##### Semana 1
+| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| Planeación                           | 1 | 1 | 1 | 1|
+| Elaboración de estrategia de pruebas | 2 | 2 | 2 | 2|
+| Setup ambiente de desarrollo         | 1 | 1 | 1 | 1|
+| Inicio desarrollo de funcionalidades | 4 | 4 | 4 | 4|
+
+##### Semana 2
+| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| Finalización desarrollo de funcionalidades | 3 | 3 | 3 | 3 |
+| Elaboración de pruebas usando Espresso | 3 | 3 | 3 | 3 |
+| Análisis y documentación de resultados | 1 | 1 | 1 | 1|
+| Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
+
