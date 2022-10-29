@@ -20,7 +20,7 @@
 * Sesiones
 * Demo
 * Retrospectiva
-* Plan de pruebas
+* [Plan de pruebas](Pruebas_sprint1)
 
 ## Sprint 2
 
