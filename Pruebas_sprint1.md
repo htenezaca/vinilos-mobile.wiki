@@ -34,7 +34,8 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Modelo de GUI
 
-![]()
+![ModeloGUI_Sprint1 drawio](https://user-images.githubusercontent.com/98656582/198753622-bc527966-c8c3-44b5-92b3-6b944217ed98.png)
+
 
 ## Contexto de la estrategia de pruebas
 
