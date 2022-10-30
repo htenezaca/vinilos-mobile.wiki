@@ -18,23 +18,24 @@
 ## Sprint 1
 
 * [Planeación del sprint](Sprint1)
-* Sesiones
+* [Sesiones](Sesiones_sprint1)
+* [Estrategia de pruebas](Pruebas_sprint1)
 * Demo
 * Retrospectiva
-* [Estrategia de pruebas](Pruebas_sprint1)
 
 ## Sprint 2
 
 * [Planeación del sprint](Sprint2)
 * Sesiones
+* Estrategia de pruebas
 * Demo
 * Retrospectiva
-* Plan de pruebas
+
 
 ## Sprint 3
 
 * [Planeación del sprint](Sprint3)
 * Sesiones
+* Estrategia de pruebas
 * Demo
 * Retrospectiva
-* Plan de pruebas
