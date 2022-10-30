@@ -1,7 +1,7 @@
 ## Aplicación bajo pruebas
 ### Nombre de la aplicación
 
-### **Vinilos**
+### _Vinilos_
 
 ### Versión
 
@@ -30,7 +30,30 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de clases
 
-![](<copy link, here/>)
+```mermaid
+classDiagram
+    Animal <|-- Duck
+    Animal <|-- Fish
+    Animal <|-- Zebra
+    Animal : +int age
+    Animal : +String gender
+    Animal: +isMammal()
+    Animal: +mate()
+    class Duck{
+      +String beakColor
+      +swim()
+      +quack()
+    }
+    class Fish{
+      -int sizeInFeet
+      -canEat()
+    }
+    class Zebra{
+      +bool is_wild
+      +run()
+    }
+            
+```
 
 ### Diagrama de paquetes
 
