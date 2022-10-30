@@ -9,6 +9,9 @@ v.1.0.0
 
 ### Descripción
 
+El auge de las plataformas digitales de música como Spotify, va en incremento un grupo de personas que disfrutan de escuchar música que se encuentran en formatos tradicionales como los discos en vinilo. Esta es la razón de ser de Vinilos-mobile, una aplicación móvil que proporciona al aficionado la posibilidad de compartir sus álbumes, artistas y canciones favoritas. Se puede hacer uso de la app a través de dos tipos de perfiles de usuarios: visitantes y coleccionistas.
+
+En la información del coleccionista se incluye su nombre, información de contacto y sus artistas favoritos. Por otro lado los visitantes pueden revisar toda la información anterior, la facultad de agregar álbumes es inherente a las acciones de los coleccionistas.
 
 ### Funcionalidades Core
 
@@ -16,8 +19,9 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 | ID |    Nombre   | Descripción | 
 |:--------------:|:--------------------:|:--------------------:|
-| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de albumes para ver aquellos que están disponibles | 
-|              |    |   |
+| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de álbumes para ver aquellos que están disponibles | 
+| HU02         | Consultar información detallada de un álbum   |  Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
+| HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
 
 
 ### Diagrama de componentes
@@ -41,13 +45,19 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Objetivos
 
+Los objetivos principales del período de pruebas es probar la parte funcional de la aplicación teniendo en cuenta los flujos de navegabilidad y  que las funcionalidades de las HU descritas tengan un correcto funcionamiento, haciendo énfasis a la detección de defectos. Lo antes dicho se puede especificar en los siguientes objetivos:
+
+1. Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1.
+2. Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint.
+3. Encontrar y solucionar errores previo a la entrega por medio de la implementación de pruebas.
+4. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
 
 ### Duración de la estrategia de pruebas
 
 La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 1, empezando en la semana del 24 de Octubre del 2022 al 04 de Noviembre del 2022.
 
 ### Presupuesto de pruebas
-Para la realización de las pruebas se cuenta con cuatro ingenieros automatizadores <----->, lo cual equivale alrededor de 1 año de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
+Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas entre junior y semi senior en esta área, lo cual equivale alrededor de 1 año de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
 
 #### Recursos humanos
 
@@ -55,10 +65,10 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros automatizado
 
 | Personal |    Disponibilidad (horas)   | Experiencia |
 |:--------------:|:--------------------:|:------------:|
-| Automatizador 1 |      |  |
-| Automatizador 2 |      |  |
-| Automatizador 3 |      |  |
-| Automatizador 4 |      |  |
+| Automatizador 1 |   8   | Semi senior |
+| Automatizador 2 |   8   | Semi senior |
+| Automatizador 3 |   8   | Junior |
+| Automatizador 4 |   8   | Junior |
 
 
 #### Recursos computacionales
@@ -69,19 +79,19 @@ El listado de dispositivos con los que se cuentan para la realización de las pr
 
 | Nombre |    Disponibilidad (horas)   | SO | RAM (GB)|
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Máquina 1 |        | |  |
-| Máquina 2  |       |  |  |
-| Máquina 3  |       |  |  |
-| Máquina 4  |       |  |  |
+| Máquina 1  |   8    | Win | 16 |
+| Máquina 2  |   8    | Linux | 32 |
+| Máquina 3  |   8    | Win | 16 |
+| Máquina 4  |   8    | Linux | 16 |
 
 Además, se usarán dispositivos Android para probar la aplicación móvil
 
 | Nombre |    Disponibilidad (horas)   | Android version | Android API |
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Dispositivo 1  |       |  |  |
-| Dispositivo 2  |      |  |  |
-| Dispositivo 3  |      |  |  |
-| Dispositivo 4  |      |  |  |
+| Emulador 1  |  8    |  |  |
+| Emulador 2  |  8    |  |  |
+| Emulador 3  |  8    |  |  |
+| Emulador 4  |  8    | 11 | 30 |
 
 
 En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible <--> horas se tiene este tiempo también disponible por máquina. 
@@ -102,11 +112,13 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 
 | Nivel |  Tipo | Técnica | Objetivo |
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|
-| Sistema    |       |  |  |
-| Aceptación |       |  |  |
+| Sistema    |   E2E, Funcionales    | Automatizadas | 1, 2, 3 |
+| Aceptación |   Funcionales, caja negra, positivas y negativas    | Manuales | 4 |
+
+**Objetivo 1** _Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
+Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
 
 
-Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar de diferentes formas que los flujos principales de la aplicación estén funcionando de forma adecuada. 
 
 
 ### Distribución de esfuerzo
