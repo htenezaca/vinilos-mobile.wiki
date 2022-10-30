@@ -32,28 +32,60 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ```mermaid
 classDiagram
-    Animal <|-- Duck
-    Animal <|-- Fish
-    Animal <|-- Zebra
-    class Animal { 
-    +int age
-    +String gender
-    +isMammal()
-    +mate()
+
+    
+    ArtistsDetail  --|>  Artists
+    ArtistsDetail  --> "1..*" Album
+    CollectorArtist --> "1" Artists
+    CollectorDetail -- "*" CollectorArtist
+    CollectorDetail --|> Collector
+    CollectorDetail -- "*" CollectorAlbum
+    CollectorAlbum --> "1" Album
+    AlbumDetail --|> Album
+    AlbumDetail --> "1..*" Track
+    
+    class Album{
+      -name: String
+      -cover: String
+      -description: String
+      -releaseDate: Date
+      -genre: GENRE
+      - recordLabel: RECORD_LABEL
+      }
+    
+    class AlbumDetail {
+
     }
-    class Duck{
-      +String beakColor
-      +swim()
-      +quack()
+
+    class Track{
+        -name: String
+        -duration: String
     }
-    class Fish{
-      -int sizeInFeet
-      -canEat()
+
+    class Collector{
+        -name: String
+        -telephone: Number
+        -email: String
     }
-    class Zebra{
-      +bool is_wild
-      +run()
+
+    class CollectorDetail {
+
     }
+
+    class CollectorArtist{
+
+    }
+
+    class Artists{
+       -name: String
+       -image: String
+       -description: String 
+    }
+
+    class ArtistsDetail{
+
+    }
+            
             
 ```
 
