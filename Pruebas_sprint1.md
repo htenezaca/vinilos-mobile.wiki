@@ -72,7 +72,7 @@ Los objetivos principales del período de pruebas es probar la parte funcional d
 
 1. Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1.
 2. Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint.
-3. Encontrar y solucionar errores previo a la entrega por medio de la implementación de pruebas.
+3. Encontrar y solucionar errores previo a la entrega, por medio de la implementación de pruebas.
 4. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
 
 ### Duración de la estrategia de pruebas
@@ -138,31 +138,40 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Sistema    |   E2E, Funcionales    | Automatizadas | 1, 2, 3 |
 | Aceptación |   Funcionales, caja negra, positivas y negativas    | Manuales | 4 |
 
-**Objetivo 1** _Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
+* **Objetivo 1** _Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
 Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
 
 
+* **Objetivo 2** _Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint._
+Para detectar defectos el primer paso es ejecutar pruebas manuales exploratorias negativas, con el fin de encontrar posibles defectos usando datos inválidos o secuencias de pasos que tengan una complejidad alta. Luego de lo anterior, se automatizan pruebas E2E para poner a prueba los flujos de las funcionalidades, para comprobar si en efecto la aplicación falla o si tiene algún medio con el que proporciona feedback o recuperación al usuario. Por ultimo, se realizan con el uso de datos aleatorios, de esta manera ponemos a prueba a la app ante diferentes entradas que pueden causar fallas en la aplicación.
+
+
+* **Objetivo 3** _Encontrar y solucionar errores previo a la entrega por medio de la implementación de pruebas._
+De ser el caso en el cuál se encuentre defectos con las pruebas realizadas se reportarán los incidentes a los desarrolladores para que solucionen los errores previo a la entrega de manera que el funcionamiento de lo entregado sea validando y verificando, bajo los requerimientos.
+
+* **Objetivo 4** _Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias._ 
+Una vez desarrollado el set de pruebas se puede documentar un banco de pruebas que se pueden tomar en cuenta para mantener la calidad y que la experiencia de usuario sea la mejor.
 
 
 ### Distribución de esfuerzo
 
-Para la distribución de esfuerzo se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia la realización de pruebas manuales y pruebas de extremo a extremo.
+Se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia la realización de pruebas manuales y pruebas de extremo a extremo.
 
 Las siguientes tablas presentan la distribución de tareas que desarrollará cada automatizador durante cada semana, especificando las horas invertidas:
 
 ##### Semana 1
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Planeación                           |  |  |  |  |
-| Elaboración de estrategia de pruebas |  |  |  |  |
-| Setup ambiente de desarrollo         |  |  |  |  |
-| Inicio desarrollo de funcionalidades |  |  |  |  |
+| Planeación                                  | 2 | 2 | 2 | 2 |
+| Elaboración de estrategia de pruebas        | 2 | 2 | 2 | 2 |
+| Configuración del ambiente de desarrollo    | 1 | 1 | 1 | 1 |
+| Inicio desarrollo de funcionalidades        | 3 | 3 | 3 | 3 |
 
 ##### Semana 2
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Finalización desarrollo de funcionalidades |  |  |  |  |
-| Elaboración de pruebas usando Espresso     |  |  |  |  |
-| Análisis y documentación de resultados     |  |  |  |  |
-| Cierre de Sprint y retrospectiva           |  |  |  |  |
+| Finalización desarrollo de funcionalidades | 3 | 3 | 3 | 3 |
+| Elaboración de pruebas usando Espresso     | 3 | 3 | 3 | 3 |
+| Análisis y documentación de resultados     | 1 | 1 | 1 | 1 |
+| Cierre de Sprint y retrospectiva           | 1 | 1 | 1 | 1 |
 
