@@ -35,7 +35,7 @@ classDiagram
     Animal <|-- Duck
     Animal <|-- Fish
     Animal <|-- Zebra
-    Animal { 
+    class Animal { 
     +int age
     +String gender
     +isMammal()
