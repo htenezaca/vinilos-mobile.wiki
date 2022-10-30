@@ -13,6 +13,7 @@
 * [Contrato](Contrato)
 * [Estimación de backlog](Backlog)
 * [Sesiones](Sesiones_inc)
+* [Retrospectiva](Restrospectiva_inception)
 
 ## Sprint 1
 
