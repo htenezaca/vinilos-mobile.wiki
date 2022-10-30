@@ -20,7 +20,7 @@
 * Sesiones
 * Demo
 * Retrospectiva
-* [Plan de pruebas](Pruebas_sprint1)
+* [Estrategia de pruebas](Pruebas_sprint1)
 
 ## Sprint 2
 
