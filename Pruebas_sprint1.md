@@ -26,7 +26,7 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de componentes
 
-![](<copy link, here/>)
+![imagen](https://user-images.githubusercontent.com/98656893/198929232-7f74955b-db86-4478-ad58-1932b47fcfdd.png)
 
 ### Diagrama de clases
 
