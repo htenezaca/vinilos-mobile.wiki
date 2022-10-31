@@ -91,7 +91,7 @@ classDiagram
 
 ### Diagrama de paquetes
 
-![imagen](https://user-images.githubusercontent.com/98656893/198898386-a540d7cb-9de9-47bf-9c40-c15666164714.png)
+![imagen](https://user-images.githubusercontent.com/98656893/198930117-642bff5d-270e-48aa-8e8d-f0b5e246784a.png)
 
 ### Modelo de GUI
 
