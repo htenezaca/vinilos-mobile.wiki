@@ -145,9 +145,9 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 
 | Nombre |    Disponibilidad (horas)   | Android version | Android API |
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Emulador 1  |  8    |  |  |
-| Emulador 2  |  8    |  |  |
-| Emulador 3  |  8    |  |  |
+| Emulador 1  |  8    | 11 | 30 |
+| Emulador 2  |  8    | 11 | 30 |
+| Emulador 3  |  8    | 11 | 30 |
 | Emulador 4  |  8    | 11 | 30 |
 
 
