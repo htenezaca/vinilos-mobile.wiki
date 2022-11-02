@@ -11,6 +11,9 @@ Consulta la barra lateral para navegar la documentación del proyecto y su proce
 | Hector    | Tenezaca   | h.tenezaca@uniandes.edu.co     | [@htenezaca]      |
 | Javier    | López Grau | je.lopez816@uniandes.edu.co    | [@muniter]        |
 
+## Documentos de Apoyo
+
+- [Documentación de la API](https://misw-4104-web.github.io/GuiasProyecto/generalidades.html#documentaci%C3%B3n-del-api)
 
 <!-- links -->
 [@RonaldLugo]: https://github.com/RonaldLugo
