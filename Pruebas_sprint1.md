@@ -1,11 +1,8 @@
+# Estrategia de pruebas
+
 ## Aplicación bajo pruebas
-### Nombre de la aplicación
-
-### _Vinilos_
-
-### Versión
-
-v.1.0.0
+- Nombre de la aplicación: **_Vinilos_**
+- Versión: **v.1.0.0**
 
 ### Descripción
 
@@ -22,81 +19,6 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 | HU01         | Consultar catálogo de álbumes | Muestra el catálogo de álbumes para ver aquellos que están disponibles | 
 | HU02         | Consultar información detallada de un álbum   |  Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
 | HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
-
-
-### Diagrama de componentes
-
-![imagen](https://user-images.githubusercontent.com/98656893/198929232-7f74955b-db86-4478-ad58-1932b47fcfdd.png)
-
-### Diagrama de clases
-
-```mermaid
-classDiagram
-
-    
-    ArtistsDetail  --|>  Artists
-    ArtistsDetail  --> "1..*" Album
-    CollectorArtist --> "1" Artists
-    CollectorDetail -- "*" CollectorArtist
-    CollectorDetail --|> Collector
-    CollectorDetail -- "*" CollectorAlbum
-    CollectorAlbum --> "1" Album
-    AlbumDetail --|> Album
-    AlbumDetail --> "1..*" Track
-    
-    class Album{
-      -name: String
-      -cover: String
-      -description: String
-      -releaseDate: Date
-      -genre: GENRE
-      - recordLabel: RECORD_LABEL
-      }
-    
-    class AlbumDetail {
-
-    }
-
-    class Track{
-        -name: String
-        -duration: String
-    }
-
-    class Collector{
-        -name: String
-        -telephone: Number
-        -email: String
-    }
-
-    class CollectorDetail {
-
-    }
-
-    class CollectorArtist{
-
-    }
-
-    class Artists{
-       -name: String
-       -image: String
-       -description: String 
-    }
-
-    class ArtistsDetail{
-
-    }
-            
-            
-```
-
-### Diagrama de paquetes
-
-![imagen](https://user-images.githubusercontent.com/98656893/198930117-642bff5d-270e-48aa-8e8d-f0b5e246784a.png)
-
-### Modelo de GUI
-
-![ModeloGUI_Sprint1 drawio](https://user-images.githubusercontent.com/98656582/198753622-bc527966-c8c3-44b5-92b3-6b944217ed98.png)
-
 
 ## Contexto de la estrategia de pruebas
 
