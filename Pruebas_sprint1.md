@@ -97,7 +97,7 @@ Para esta estrategia de pruebas no se cuenta con recursos económicos dedicados 
 En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que serán utilizados para cumplir con los objetivos propuestos:
 
 | Nivel |  Tipo | Técnica | Estilo | Objetivo |
-|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 | Sistema    |   E2E, Funcionales   | Automatizadas | Continuas | 1, 2, 3 |
 | Aceptación |   Funcionales, caja negra, positivas y negativas  | Manuales | Final de iteración | 4 |
 
