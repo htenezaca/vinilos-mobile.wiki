@@ -1,9 +1,9 @@
 # Estrategia de pruebas
 
 ## Aplicación bajo pruebas
-- Nombre de la aplicación: **_Vinilos_**
-- Versión: **v.1.0.0**
-- Versión Android mínima soportada: Lollipop
+### Nombre de la aplicación: **_Vinilos_**
+### Versión: **v.1.0.0**
+``` Versión Android mínima soportada: Lollipop ```
 
 ### Descripción
 
@@ -27,14 +27,20 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 Los objetivos principales del período de pruebas es probar la parte funcional de la aplicación teniendo en cuenta los flujos de navegabilidad y  que las funcionalidades de las HU descritas tengan un correcto funcionamiento, haciendo énfasis a la detección de defectos. Lo antes dicho se puede especificar en los siguientes objetivos:
 
-1. Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1.
+1. Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1.
 2. Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint.
 3. Encontrar y solucionar errores previo a la entrega, por medio de la implementación de pruebas.
 4. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
 
+### Supuestos
+* No hay destinado presupuesto para tercerización
+* El enfoque de pruebas es transversal al sistema
+* Se requiere optimizar la curva de aprendizaje en las herramientas de automatización seleccionadas
+* Cada iteración define el alcance de funcionalidades que brindan mayor valor al cliente
+
 ### Duración de la estrategia de pruebas
 
-La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 1, empezando en la semana del 24 de Octubre del 2022 al 04 de Noviembre del 2022.
+La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 1, empezando en la semana del 24 de Octubre del 2022 al 06 de Noviembre del 2022.
 
 ### Presupuesto de pruebas
 Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas entre junior y semi senior en esta área, lo cual equivale alrededor de 1 año de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
@@ -45,10 +51,10 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas e
 
 | Personal |    Disponibilidad (horas)   | Experiencia |
 |:--------------:|:--------------------:|:------------:|
-| Automatizador 1 |   8   | Semi senior |
-| Automatizador 2 |   8   | Semi senior |
-| Automatizador 3 |   8   | Junior |
-| Automatizador 4 |   8   | Junior |
+| Hector Tenezaca |   8   | Semi senior |
+| Alejandro Santamaría |   8   | Semi senior |
+| Javier Lopez |   8   | Junior |
+| Ronald Lugo |   8   | Junior |
 
 
 #### Recursos computacionales
@@ -59,10 +65,10 @@ El listado de dispositivos con los que se cuentan para la realización de las pr
 
 | Nombre |    Disponibilidad (horas)   | SO | RAM (GB)|
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Máquina 1  |   8    | Win | 16 |
-| Máquina 2  |   8    | Linux | 32 |
-| Máquina 3  |   8    | Win | 16 |
-| Máquina 4  |   8    | Linux | 16 |
+| Máquina 1  |   8    | Linux | 32 |
+| Máquina 2  |   8    | Win | 16 |
+| Máquina 3  |   8    | Linux | 16 |
+| Máquina 4  |   8    | Win | 16 |
 
 Además, se usarán dispositivos Android para probar la aplicación móvil
 
@@ -71,7 +77,7 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 | Emulador 1  |  8    | 11 | 30 |
 | Emulador 2  |  8    | 11 | 30 |
 | Emulador 3  |  8    | 11 | 30 |
-| Emulador 4  |  8    | 11 | 30 |
+| Emulador 4  |  8    | Lollipop | 30 |
 
 
 En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible <--> horas se tiene este tiempo también disponible por máquina. 
@@ -90,12 +96,12 @@ Para esta estrategia de pruebas no se cuenta con recursos económicos dedicados 
 
 En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que serán utilizados para cumplir con los objetivos propuestos:
 
-| Nivel |  Tipo | Técnica | Objetivo |
+| Nivel |  Tipo | Técnica | Estilo | Objetivo |
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|
-| Sistema    |   E2E, Funcionales    | Automatizadas | 1, 2, 3 |
-| Aceptación |   Funcionales, caja negra, positivas y negativas    | Manuales | 4 |
+| Sistema    |   E2E, Funcionales   | Automatizadas | Continuas | 1, 2, 3 |
+| Aceptación |   Funcionales, caja negra, positivas y negativas  | Manuales | Final de iteración | 4 |
 
-* **Objetivo 1** _Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
+* **Objetivo 1** _Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
 Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
 
 
