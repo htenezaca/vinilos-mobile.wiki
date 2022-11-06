@@ -19,6 +19,7 @@
 
 * [Planeación del sprint](Sprint1)
 * [Sesiones](Sesiones_sprint1)
+* [Diseño arquitectónico](Diseño-arquitectónico)
 * [Estrategia de pruebas](Pruebas_sprint1)
 * Demo
 * Retrospectiva
