@@ -3,6 +3,7 @@
 ## Aplicación bajo pruebas
 - Nombre de la aplicación: **_Vinilos_**
 - Versión: **v.1.0.0**
+- Versión Android mínima soportada: Lollipop
 
 ### Descripción
 
