@@ -1,0 +1,1 @@
+En el siguiente enlace se encuentra disponible para descargar la APK generada en el Sprint 1 [link](https://uniandes-my.sharepoint.com/:u:/g/personal/r_lugoq_uniandes_edu_co/EXf5gMsXK3pGkZMziWmyR4IBpG21Un6RitBU2hLVdHAnYQ?e=i0VhpS) 
