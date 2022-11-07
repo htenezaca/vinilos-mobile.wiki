@@ -21,8 +21,7 @@
 * [Diseño arquitectónico](Diseño-arquitectónico)
 * [Estrategia de pruebas](Pruebas_sprint1)
 * [Resultados estrategia de pruebas](Resultado_pruebas_sprint1)
-* Demo
-* APK
+* [APK](apk_sprint1)
 * Retrospectiva
 
 ## Sprint 2
