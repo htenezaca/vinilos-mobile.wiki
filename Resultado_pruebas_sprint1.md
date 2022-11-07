@@ -1,8 +1,14 @@
-## Pruebas Manuales Exploratorias
+# Resultado de Estrategia
+
+# Inventario
+
+Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](/Pruebas_sprint1)
+
+## Manuales Exploratorias
 
 Los escenarios de pruebas están documentados en el siguiente [link](https://uniandes-my.sharepoint.com/:x:/g/personal/r_lugoq_uniandes_edu_co/EUpmkZJjJnRGoJGlzRa27O0BQ_htrKT3LKet6v1e1Mkjpg?e=hQvrfE)
 
-## Listado de pruebas E2E
+## E2E
 
 Se realizaron con Espresso
 
