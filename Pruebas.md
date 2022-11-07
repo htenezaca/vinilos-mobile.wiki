@@ -1,2 +1,0 @@
-# Escenario de Pruebas 
-Los escenarios de pruebas están documentados en el siguiente [link](https://uniandes-my.sharepoint.com/:x:/g/personal/r_lugoq_uniandes_edu_co/EUpmkZJjJnRGoJGlzRa27O0BQ_htrKT3LKet6v1e1Mkjpg?e=hQvrfE)

@@ -4,7 +4,6 @@
 
 * [Backlog del Producto](Backlog)
 * [Prototipo UX/UI navegable](prototipo)
-* [Escenarios de pruebas](Pruebas)
 
 ## Documentación para Usuarios
 
@@ -21,6 +20,7 @@
 * [Sesiones](Sesiones_sprint1)
 * [Diseño arquitectónico](Diseño-arquitectónico)
 * [Estrategia de pruebas](Pruebas_sprint1)
+* [Resultados estrategia de pruebas](/Resultado_pruebas_sprint1)
 * Demo
 * APK
 * Retrospectiva
