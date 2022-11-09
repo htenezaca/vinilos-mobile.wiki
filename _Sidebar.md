@@ -27,7 +27,7 @@
 ## Sprint 2
 
 * [Planeación del sprint](Sprint2)
-* Sesiones
+* [Sesiones]
 * Estrategia de pruebas
 * Demo
 * Retrospectiva
