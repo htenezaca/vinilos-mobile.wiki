@@ -20,9 +20,9 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 | HU01         | Consultar catálogo de álbumes | Muestra el catálogo de álbumes para ver aquellos que están disponibles | 
 | HU02         | Consultar información detallada de un álbum   |  Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
 | HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
-| HU04 | Consultar la información detallada de un artista    ||
-| HU05 | Consultar listado de coleccionistas                 ||
-| HU06 | Consultar la información detallada de coleccionista ||
+| HU04         | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|
+| HU05         | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese.|
+| HU06         | Consultar información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
 
 ### Diagrama de componentes
 
