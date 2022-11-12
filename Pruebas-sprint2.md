@@ -20,6 +20,9 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 | HU01         | Consultar catálogo de álbumes | Muestra el catálogo de álbumes para ver aquellos que están disponibles | 
 | HU02         | Consultar información detallada de un álbum   |  Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
 | HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
+| HU04         | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|
+| HU05         | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese.|
+| HU06         | Consultar información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
 
 ## Contexto de la estrategia de pruebas
 
@@ -74,9 +77,9 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 
 | Nombre |    Disponibilidad (horas)   | Android version | Android API |
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Emulador 1  |  8    | 11 | 30 |
-| Emulador 2  |  8    | 11 | 30 |
-| Emulador 3  |  8    | 11 | 30 |
+| Dispositivo 1  |  8    |  |  |
+| Dispositivo 2  |  8    |  |  |
+| Dispositivo 3  |  8    | 11 | 33 |
 | Emulador 4  |  8    | Lollipop | 30 |
 
 
