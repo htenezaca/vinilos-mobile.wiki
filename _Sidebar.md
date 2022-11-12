@@ -28,8 +28,10 @@
 
 * [Planeación del sprint](Sprint2)
 * [Sesiones](sesiones_sprint2)
-* Estrategia de pruebas
-* Demo
+* [Diseño Arquitectónico.](Diseño-arquitectónico-Sprint2)
+* [Estrategia de pruebas.](Pruebas-sprint2)
+* [Resultados estrategia de pruebas](Resultado_pruebas_sprint2)
+* [APK](apk_sprint2)
 * Retrospectiva
 
 
