@@ -31,6 +31,7 @@
 * [Diseño Arquitectónico.](Diseño-arquitectónico-Sprint2)
 * [Estrategia de pruebas.](Pruebas-sprint2)
 * [Resultados estrategia de pruebas](Resultado_pruebas_sprint2)
+* [Micro Optimizaciones y Performance](Micro-sprint2)
 * [APK](apk_sprint2)
 * Retrospectiva
 * [Micro-optimizaciones](Micro-optimizaciones)
