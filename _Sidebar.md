@@ -33,6 +33,7 @@
 * [Resultados estrategia de pruebas](Resultado_pruebas_sprint2)
 * [APK](apk_sprint2)
 * Retrospectiva
+* [Micro-optimizaciones](Micro-optimizaciones)
 
 
 ## Sprint 3
