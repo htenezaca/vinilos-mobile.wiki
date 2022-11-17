@@ -5,7 +5,7 @@
 | 2 | Memoria | Se aplica corrutinas para la gestión de los viewModels | [antes][@2antes], [después][@2despues] |
 | 3 | | Se configura android:baselineAligned="false" en los LinearLayouts | [antes][@3antes], [después][@3despues] |
 | 4 | | Se configura android:background="@null" para remover fondos innecesarios | [antes][@4antes], [después][@4despues] |
-| 5 | Memoria | Uso de Recycler View para las listas | [@5implementación inicial] |
+| 5 | Memoria | Uso de Recycler View para las listas | [implementación inicial][@5implementación inicial] |
 
 
 [@5implementación inicial]: https://github.com/htenezaca/vinilos-mobile/blob/develop/app/src/main/res/layout/fragment_album_list.xml#L10-L19
