@@ -71,13 +71,13 @@ El listado de dispositivos con los que se cuentan para la realización de las pr
 | Máquina 1  |   8    | Linux | 32 |
 | Máquina 2  |   8    | Win | 16 |
 | Máquina 3  |   8    | Linux | 16 |
-| Máquina 4  |   8    | Win | 16 |
+| Máquina 4  |   8    | Win | 8 |
 
 Además, se usarán dispositivos Android para probar la aplicación móvil
 
 | Nombre |    Disponibilidad (horas)   | Android version | Android API |
 |:--------------:|:--------------------:|:---------:|:---------:|
-| Dispositivo 1  |  8    |  |  |
+| Dispositivo 1  |  8    | 13 | 33 |
 | Dispositivo 2  |  8    |  |  |
 | Dispositivo 3  |  8    | 11 | 33 |
 | Emulador 4  |  8    | Lollipop | 30 |
