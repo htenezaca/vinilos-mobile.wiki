@@ -28,15 +28,27 @@ Se realizaron con Espresso
 1. AlbumTest: funcionalidad de album
    1. Listado: revisar que aparezca el catálogo
    2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
+
+![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
+
+
 2. ArtistTest: funcionaliad de artistas.
    1. Listado: revisar que aparezca el catalogo
    2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
+
+
 3. WelcomeTest:
    1. Menu: revisar que sale el menu
    2. Collectors: Revisar que aparecen la lista collectors
+
+![image](https://user-images.githubusercontent.com/98656582/202600511-06a568ba-3222-4345-a44a-ad158dad573d.png)
+
+
 4. CollectorTest:
    1. Listado: revisar que aparezca el catálogo
    2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
+
+![image](https://user-images.githubusercontent.com/98656582/202600591-11c2dce1-cd8c-409b-84d3-2e67ecca386a.png)
 
 
 ## Pruebas de OverDrawing
@@ -51,51 +63,31 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 
 1. **Portada**
 
-https://user-images.githubusercontent.com/98656582/202599439-08210a60-a585-42c4-982c-6e53bf35c12f.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599439-08210a60-a585-42c4-982c-6e53bf35c12f.mp4)
 
 2. **Lista de álbumes**
 
-
-https://user-images.githubusercontent.com/98656582/202599460-fb367893-aac1-4e9c-9e78-273f01ef0b34.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599460-fb367893-aac1-4e9c-9e78-273f01ef0b34.mp4)
 
 3. **Detalle de álbumes**
 
-
-https://user-images.githubusercontent.com/98656582/202599483-9fb11292-9c53-4178-956f-24b4f344e2a9.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599483-9fb11292-9c53-4178-956f-24b4f344e2a9.mp4)
 
 4. **Lista de coleccionistas**
 
-
-https://user-images.githubusercontent.com/98656582/202599501-a3f2c103-5e4c-4f94-8d5c-ccf4af5f091e.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599501-a3f2c103-5e4c-4f94-8d5c-ccf4af5f091e.mp4)
 
 5. **Detalle de coleccionista**
 
-
-https://user-images.githubusercontent.com/98656582/202599516-2544428f-c5ab-4c34-b334-d51f244f4510.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599516-2544428f-c5ab-4c34-b334-d51f244f4510.mp4)
 
 6. **Lista de artistas**
-
-
-https://user-images.githubusercontent.com/98656582/202599536-32fe4954-e5ed-47e2-a76c-becf2337cde1.mp4
-
-
+[link](https://user-images.githubusercontent.com/98656582/202599536-32fe4954-e5ed-47e2-a76c-becf2337cde1.mp4)
 
 7. **Detalle de artistas**
 
 8. **Navegación entre catálogos**
 
-
-https://user-images.githubusercontent.com/98656582/202599546-5f292f90-5c41-43e8-a6af-c09258a7fd35.mp4
-
+[link](https://user-images.githubusercontent.com/98656582/202599546-5f292f90-5c41-43e8-a6af-c09258a7fd35.mp4)
 
 
