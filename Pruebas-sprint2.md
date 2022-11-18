@@ -103,6 +103,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 | Sistema    |   E2E, Funcionales   | Automatizadas | Continuas | 1, 2, 3 |
 | Aceptación |   Funcionales, caja negra, positivas y negativas  | Manuales | Final de iteración | 4 |
+| Aceptación |   No funcionales (Overdrawing)  | Manuales | Final de iteración | 4 |
 
 * **Objetivo 1** _Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
 Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
