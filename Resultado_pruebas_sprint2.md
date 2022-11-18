@@ -12,8 +12,7 @@ Los escenarios de pruebas:
 | Identificador de la prueba | Fecha | Autor/Tester | Funcionalidad | Requerimiento<br>(Func., No func.) | Tipo de escenario<br>(Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados<br> (Id de las incidencias) |
 |:-----:|:-------:|:-------:|:-----:|:-------:|:-------:|:------:|:-------:|:-----:|
 | T01  | 06/11/2022 | Hector Tenezaca | HU01 Consultar catálogo de álbumes como invitado | Funcional | Positivo | Listar álbumes | [link](https://www.loom.com/share/813b62d03bc449018a26f94d96432165) | N/A |
-| T02  | 06/11/2022 | Hector Tenezaca | HU03 Consultar el listado de artistas como invitado | Funcional | Positivo | Listar artistas |  
-[link](https://www.loom.com/share/cc7a79ab32ae4c0f92db888b0ae07289) | Tarda más de lo normal en pintarse los elementos |
+| T02  | 06/11/2022 | Hector Tenezaca | HU03 Consultar el listado de artistas como invitado | Funcional | Positivo | Listar artistas|[link](https://www.loom.com/share/cc7a79ab32ae4c0f92db888b0ae07289) | Tarda más de lo normal en pintarse los elementos |
 | T03 | 06/11/2022 | Hector Tenezaca | Navegar mediante la Botton navbar hacia Listados de álbumes, coleccionistas y artistas | Funcional | Positivo | Navegar entre catálogos | [link](https://www.loom.com/share/a527ede3356f4bc495fe8d47f5e57ce9) | N/A |
 | T04 | 06/11/2022 | Hector Tenezaca | HU02 Consultar información detallada de un álbum | Funcional | Positivo | Visualizar detalle de álbum | [link](https://www.loom.com/share/0d5eec510be5477086693144b9fe3db0) | N/A  |
 | T05 | 18/11/2022 |  | HU04 Consultar la información detallada de un artista | Funcional | Positivo | Visualizar detalle de artista | |  |
