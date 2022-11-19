@@ -123,6 +123,7 @@ Una vez desarrollado el set de pruebas se puede documentar un banco de pruebas q
 * **Objetivo 5** _Mantener un alto nivel de desempeño de la aplicación_
 En cada sprint, se realizan pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente
 
+**Nota:** El detalle de las pruebas a realizar en cada caso, se registran inicialmente en el siguiente documento y posteriormente se actualizan con los resultados [Pruebas Sprint 2](https://github.com/htenezaca/vinilos-mobile/wiki/Resultado_pruebas_sprint2)
 
 ### Distribución de esfuerzo
 
