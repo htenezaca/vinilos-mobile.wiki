@@ -26,7 +26,7 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de componentes
 
-![Diagramas Vinilos Mobile-Componentes drawio](https://user-images.githubusercontent.com/98927955/202842235-45016b04-baba-4df8-88fa-8241eac6a161.png)
+![Diagramas Vinilos Mobile-Componentes drawio](https://user-images.githubusercontent.com/98927955/202871537-f5af55fa-e1bd-4ad8-a9a5-4e21efdfaf82.png)
 
 ### Diagrama de clases
 
@@ -120,7 +120,7 @@ CollectorAlbum --> "1" Album
 
 ### Diagrama de paquetes
 
-![Diagramas Vinilos Mobile-Paquetes drawio](https://user-images.githubusercontent.com/98927955/202842065-1f0786a3-cc4e-40be-919a-7445366167be.png)
+![Diagramas Vinilos Mobile-Paquetes drawio](https://user-images.githubusercontent.com/98927955/202871548-1a86135c-cf12-4982-933d-3ebbeeb8df1e.png)
 
 ### Modelo de GUI
 
