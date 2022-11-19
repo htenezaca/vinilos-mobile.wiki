@@ -26,7 +26,7 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de componentes
 
-![Diagramas Vinilos Mobile-Componentes drawio](https://user-images.githubusercontent.com/98927955/202842177-4664648b-3da0-408e-9a09-f57601ccfeae.png)
+![Diagramas Vinilos Mobile-Componentes drawio](https://user-images.githubusercontent.com/98927955/202842235-45016b04-baba-4df8-88fa-8241eac6a161.png)
 
 ### Diagrama de clases
 
