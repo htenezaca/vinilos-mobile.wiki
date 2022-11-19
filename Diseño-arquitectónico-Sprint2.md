@@ -26,72 +26,101 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de componentes
 
-![image](https://user-images.githubusercontent.com/98656582/201493496-341236eb-1a5e-4d18-85d0-e05368d04339.png)
+![Diagramas Vinilos Mobile-Componentes drawio](https://user-images.githubusercontent.com/98927955/202842031-993e1364-bf4a-4faa-bb7f-ac9408f3d1ca.png)
 
 ### Diagrama de clases
 
 ```mermaid
 classDiagram
 
-    
-    ArtistsDetail  --|>  Artists
-    ArtistsDetail  --> "1..*" Album
-    CollectorArtist --> "1" Artists
-    CollectorDetail -- "*" CollectorArtist
-    CollectorDetail --|> Collector
-    CollectorDetail -- "*" CollectorAlbum
-    CollectorAlbum --> "1" Album
-    AlbumDetail --|> Album
-    AlbumDetail --> "1..*" Track
-    
-    class Album{
-      -name: String
-      -cover: String
-      -description: String
-      -releaseDate: Date
-      -genre: GENRE
-      - recordLabel: RECORD_LABEL
-      }
-    
-    class AlbumDetail {
+class Album {
+  -albumId: Int
+  -name: String
+  -cover: String
+  -releaseDate: String
+  -description: String
+  -genre: String
+  -recordLabel: RECORD_LABEL 
+}
 
-    }
+class AlbumDetail
 
-    class Track{
-        -name: String
-        -duration: String
-    }
+class Track {
+  -id: Int
+  -name: String
+  -duration: String
+}
 
-    class Collector{
-        -name: String
-        -telephone: Number
-        -email: String
-    }
+class Performer {
+  <<Abstract>>
+  -id: Int
+  -name: String
+  -image: String
+  -description: String
+}
 
-    class CollectorDetail {
+class PerformerDetail 
+<<Abstract>> PerformerDetail 
 
-    }
+class Comment {
+  -id: Int
+  -description: String
+  -rating: String
+}
 
-    class CollectorArtist{
+class Band {
+  -creationDate: String
+}
 
-    }
+class BandDetail {
+  -creationDate: String
+}
 
-    class Artists{
-       -name: String
-       -image: String
-       -description: String 
-    }
+class Musician {
+  -birthDate: String
+}
 
-    class ArtistsDetail{
+class MusicianDetail {
+  -birthDate: String
+}
 
-    }
-            
+class Collector {
+  -collectorId: Int
+  -name: String
+  -telephone: String
+  -email: String
+}
+
+class CollectorDetail
+
+class CollectorAlbum {
+  -id: Int
+  -price: Float
+  -status: String
+}
+
+AlbumDetail --|> Album
+AlbumDetail --> "1..*" Track
+AlbumDetail --> "0..*" Comment
+
+Performer --> "0..*" Album
+PerformerDetail --|> Performer
+Band --|> Performer
+Musician --|> Performer
+BandDetail --|> PerformerDetail
+MusicianDetail --|> PerformerDetail
+
+CollectorDetail --|> Collector
+CollectorDetail --> "0..*" CollectorAlbum
+CollectorDetail --> "0..*" Comment
+CollectorDetail --> "0..*" Performer : favoritePerformers
+CollectorAlbum --> "1" Album           
             
 ```
 
 ### Diagrama de paquetes
 
-![image](https://user-images.githubusercontent.com/98656582/201493506-9de36ed2-d894-4579-b8fc-bc4e86198838.png)
+![Diagramas Vinilos Mobile-Paquetes drawio](https://user-images.githubusercontent.com/98927955/202842065-1f0786a3-cc4e-40be-919a-7445366167be.png)
 
 ### Modelo de GUI
 
