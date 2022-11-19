@@ -124,5 +124,4 @@ CollectorAlbum --> "1" Album
 
 ### Modelo de GUI
 
-![Diagramas Vinilos Mobile Sprint2-Page-3 drawio](https://user-images.githubusercontent.com/98656582/201494229-50cf707d-3f11-4e55-8f2f-9d794ee5e060.png)
-
+![Diagramas Vinilos Mobile Sprint2-Modelo GUI drawio](https://user-images.githubusercontent.com/98656582/202852839-04dd643b-aa9c-481c-959e-e7ba92c79146.png)
