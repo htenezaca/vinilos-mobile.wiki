@@ -30,10 +30,11 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 Los objetivos principales del período de pruebas es probar la parte funcional de la aplicación teniendo en cuenta los flujos de navegabilidad y  que las funcionalidades de las HU descritas tengan un correcto funcionamiento, haciendo énfasis a la detección de defectos. Lo antes dicho se puede especificar en los siguientes objetivos:
 
-1. Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1.
+1. Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint
 2. Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint.
 3. Encontrar y solucionar errores previo a la entrega, por medio de la implementación de pruebas.
-4. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
+4. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias
+5. Mantener un alto nivel de desempeño de la aplicación 
 
 ### Supuestos
 * No hay destinado presupuesto para tercerización
@@ -78,12 +79,12 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 | Nombre |    Disponibilidad (horas)   | Android version | Android API |
 |:--------------:|:--------------------:|:---------:|:---------:|
 | Dispositivo 1  |  8    | 13 | 33 |
-| Dispositivo 2  |  8    |  |  |
+| Dispositivo 2  |  8    | Lollipop (Android 5) | 21 |
 | Dispositivo 3  |  8    | 11 | 33 |
 | Emulador 4  |  8    | Lollipop | 30 |
 
 
-En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible <--> horas se tiene este tiempo también disponible por máquina. 
+En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 12 horas se tiene este tiempo también disponible por máquina. 
 
 Por otro lado se lista los software y servicios disponibles para probar la plataforma.
 
@@ -99,25 +100,28 @@ Para esta estrategia de pruebas no se cuenta con recursos económicos dedicados 
 
 En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que serán utilizados para cumplir con los objetivos propuestos:
 
-| Nivel |  Tipo | Técnica | Estilo | Objetivo |
-|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Sistema    |   E2E, Funcionales   | Automatizadas | Continuas | 1, 2, 3 |
-| Aceptación |   Funcionales, caja negra, positivas y negativas  | Manuales | Final de iteración | 4 |
-| Aceptación |   No funcionales (Overdrawing)  | Manuales | Final de iteración | 4 |
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
+| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+| Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
+| Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
+| Sistema     | No funcionales (Profiler)                       | Manuales (Android Studio)       | Final de iteración | 5        |
 
 * **Objetivo 1** _Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
 Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
 
-
 * **Objetivo 2** _Detectar defectos en las funcionalidades de la aplicación Vinilos a construir en este sprint._
 Para detectar defectos el primer paso es ejecutar pruebas manuales exploratorias negativas, con el fin de encontrar posibles defectos usando datos inválidos o secuencias de pasos que tengan una complejidad alta. Luego de lo anterior, se automatizan pruebas E2E para poner a prueba los flujos de las funcionalidades, para comprobar si en efecto la aplicación falla o si tiene algún medio con el que proporciona feedback o recuperación al usuario. Por ultimo, se realizan con el uso de datos aleatorios, de esta manera ponemos a prueba a la app ante diferentes entradas que pueden causar fallas en la aplicación.
-
 
 * **Objetivo 3** _Encontrar y solucionar errores previo a la entrega por medio de la implementación de pruebas._
 De ser el caso en el cuál se encuentre defectos con las pruebas realizadas se reportarán los incidentes a los desarrolladores para que solucionen los errores previo a la entrega de manera que el funcionamiento de lo entregado sea validando y verificando, bajo los requerimientos.
 
 * **Objetivo 4** _Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias._ 
 Una vez desarrollado el set de pruebas se puede documentar un banco de pruebas que se pueden tomar en cuenta para mantener la calidad y que la experiencia de usuario sea la mejor.
+
+* **Objetivo 5** _Mantener un alto nivel de desempeño de la aplicación_
+En cada sprint, se realizan pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente
 
 
 ### Distribución de esfuerzo
