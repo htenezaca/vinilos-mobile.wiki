@@ -15,14 +15,14 @@ En la información del coleccionista se incluye su nombre, información de conta
 
 A continuación se presenta el listado inicial con las funcionalidades presentadas por el sistema, este listado pretende plantear una base inicial de los escenarios que serán probados y analizados:
 
-| ID |    Nombre   | Descripción | 
-|:--------------:|:--------------------:|:--------------------:|
-| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de álbumes para ver aquellos que están disponibles | 
-| HU02         | Consultar información detallada de un álbum   |  Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
-| HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
-| HU04         | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|
-| HU05         | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese.|
-| HU06         | Consultar información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
+|  ID  |                        Nombre                       |                                                             Descripción                                                             |
+|:----:|:---------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------:|
+| HU01 |            Consultar catálogo de álbumes            |                                Muestra el catálogo de álbumes para ver aquellos que están disponibles                               |
+| HU02 |     Consultar información detallada de un álbum     | Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
+| HU03 |           Consultar el listado de artistas          |                                  Muestra el listado actual de artistas disponibles en la aplicación                                 |
+| HU04 |   Consultar la información detallada de un artista  |                   Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.                  |
+| HU05 |         Consultar listado de coleccionistas         |            Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese.            |
+| HU06 | Consultar información detallada de un coleccionista |                  Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales                 |
 
 ## Contexto de la estrategia de pruebas
 
@@ -53,12 +53,12 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas e
 
 ##### Listado de personal
 
-| Personal |    Disponibilidad (horas)   | Experiencia |
-|:--------------:|:--------------------:|:------------:|
-| Hector Tenezaca |   8   | Semi senior |
-| Alejandro Santamaría |   8   | Semi senior |
-| Javier Lopez |   8   | Junior |
-| Ronald Lugo |   8   | Junior |
+|       Personal       | Disponibilidad (horas) | Experiencia |
+|:--------------------:|:----------------------:|:-----------:|
+|    Hector Tenezaca   |            8           | Semi senior |
+| Alejandro Santamaría |            8           | Semi senior |
+|     Javier Lopez     |            8           |    Junior   |
+|      Ronald Lugo     |            8           |    Junior   |
 
 
 #### Recursos computacionales
@@ -67,30 +67,30 @@ El listado de dispositivos con los que se cuentan para la realización de las pr
 
 ##### Hardware
 
-| Nombre |    Disponibilidad (horas)   | SO | RAM (GB)|
-|:--------------:|:--------------------:|:---------:|:---------:|
-| Máquina 1  |   8    | Linux | 32 |
-| Máquina 2  |   8    | Win | 16 |
-| Máquina 3  |   8    | Linux | 16 |
-| Máquina 4  |   8    | Win | 8 |
+|   Nombre  | Disponibilidad (horas) |   SO  | RAM (GB) |
+|:---------:|:----------------------:|:-----:|:--------:|
+| Máquina 1 |            8           | Linux |    32    |
+| Máquina 2 |            8           |  Win  |    16    |
+| Máquina 3 |            8           | Linux |    16    |
+| Máquina 4 |            8           |  Win  |     8    |
 
 Además, se usarán dispositivos Android para probar la aplicación móvil
 
-| Nombre |    Disponibilidad (horas)   | Android version | Android API |
-|:--------------:|:--------------------:|:---------:|:---------:|
-| Dispositivo 1  |  8    | 13 | 33 |
-| Dispositivo 2  |  8    | Lollipop (Android 5) | 21 |
-| Dispositivo 3  |  8    | 11 | 33 |
-| Emulador 4  |  8    | Lollipop | 30 |
+|     Nombre    | Disponibilidad (horas) |    Android version   | Android API |
+|:-------------:|:----------------------:|:--------------------:|:-----------:|
+| Dispositivo 1 |            8           |          13          |      33     |
+| Dispositivo 2 |            8           | Lollipop (Android 5) |      21     |
+| Dispositivo 3 |            8           |          11          |      33     |
+|   Emulador 4  |            8           |       Lollipop       |      30     |
 
 
 En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 8 horas se tiene este tiempo también disponible por máquina. 
 
 Por otro lado se lista los software y servicios disponibles para probar la plataforma.
 
-| Nombre |    Precio   | Tipo | Link |
-|:--------------:|:--------------------:|:--------------------:|:--------------------:|
-| Espresso |    $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
+|  Nombre  | Precio |     Tipo    |                           Link                          |
+|:--------:|:------:|:-----------:|:-------------------------------------------------------:|
+| Espresso |   $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
 
 #### Recursos Económicos para la contratación de servicios/personal**
 
@@ -131,18 +131,18 @@ Se planea utilizar como patrón la pirámide de automatización contemplando par
 Las siguientes tablas presentan la distribución de tareas que desarrollará cada automatizador durante cada semana, especificando las horas invertidas:
 
 ##### Iteración 1
-| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
-|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Planeación                                  | 2 | 2 | 2 | 2 |
-| Elaboración de estrategia de pruebas        | 2 | 2 | 2 | 2 |
-| Configuración del ambiente de desarrollo    | 1 | 1 | 1 | 1 |
-| Inicio desarrollo de funcionalidades        | 3 | 3 | 3 | 3 |
+|                   Tarea                  | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
+|:----------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+|                Planeación                |      2      |      2      |      2      |      2      |
+|   Elaboración de estrategia de pruebas   |      2      |      2      |      2      |      2      |
+| Configuración del ambiente de desarrollo |      1      |      1      |      1      |      1      |
+|   Inicio desarrollo de funcionalidades   |      3      |      3      |      3      |      3      |
 
 ##### Iteración 2
-| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
-|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Finalización desarrollo de funcionalidades | 3 | 3 | 3 | 3 |
-| Elaboración de pruebas usando Espresso     | 3 | 3 | 3 | 3 |
-| Análisis y documentación de resultados     | 1 | 1 | 1 | 1 |
-| Cierre de Sprint y retrospectiva           | 1 | 1 | 1 | 1 |
+|                    Tarea                   | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
+|:------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| Finalización desarrollo de funcionalidades |      3      |      3      |      3      |      3      |
+|   Elaboración de pruebas usando Espresso   |      3      |      3      |      3      |      3      |
+|   Análisis y documentación de resultados   |      1      |      1      |      1      |      1      |
+|      Cierre de Sprint y retrospectiva      |      1      |      1      |      1      |      1      |
 
