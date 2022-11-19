@@ -35,6 +35,12 @@ Se realizaron con Espresso
 2. ArtistTest: funcionaliad de artistas.
    1. Listado: revisar que aparezca el catalogo
    2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
+   3. Detalle Banda: navegar hasta el detalle de un performer tipo banda y ver que aparezca el contenido
+   4. Detalle Musico: navegar hasta el detalle de un performer tipo musico y ver que aparezca el contenido
+   5. Detalle con Navegación a Album: navegar hasta el detalle de un performer y ver que aparezca el contenido, y navegar a un album desde el detalle del performer
+
+
+![image](https://user-images.githubusercontent.com/9699804/202876068-082b0062-2470-48ec-9385-45201319a078.png)
 
 
 3. WelcomeTest:
