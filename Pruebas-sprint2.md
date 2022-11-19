@@ -84,7 +84,7 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 | Emulador 4  |  8    | Lollipop | 30 |
 
 
-En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 12 horas se tiene este tiempo también disponible por máquina. 
+En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 8 horas se tiene este tiempo también disponible por máquina. 
 
 Por otro lado se lista los software y servicios disponibles para probar la plataforma.
 
@@ -126,7 +126,7 @@ En cada sprint, se realizan pruebas de desempeño respecto a la interfaz gráfic
 
 ### Distribución de esfuerzo
 
-Se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia la realización de pruebas manuales y pruebas de extremo a extremo.
+Se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia, principalmente, la realización de pruebas manuales y pruebas de extremo a extremo.
 
 Las siguientes tablas presentan la distribución de tareas que desarrollará cada automatizador durante cada semana, especificando las horas invertidas:
 
