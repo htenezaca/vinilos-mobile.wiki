@@ -1,13 +1,28 @@
 # Resultado de Estrategia
 
-# Inventario
-
 Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas_sprint2)
 
-## Manuales Exploratorias
+## T.N.T (Técnica, Niveles y Tipos) de pruebas
 
-Los escenarios de pruebas:
+En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que fueron utilizados para cumplir con los objetivos propuestos:
 
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
+| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+| Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
+| Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
+| Sistema     | No funcionales (Profiler)                       | Manuales (Android Studio)       | Final de iteración | 5        |
+
+# Inventario
+
+## Pruebas E2E funcionales realizadas a nivel de sistema de manera automatizada
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
+
+* Esquema y resultados de las pruebas
 
 | Identificador de la prueba | Fecha | Autor/Tester | Funcionalidad | Requerimiento<br>(Func., No func.) | Tipo de escenario<br>(Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados<br> (Id de las incidencias) |
 |:-----:|:-------:|:-------:|:-----:|:-------:|:-------:|:------:|:-------:|:-----:|
@@ -20,6 +35,25 @@ Los escenarios de pruebas:
 | T07 | 18/11/2022 |  | HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
 | T08 | 18/11/2022 | | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
 
+## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+
+* Esquema y resultados de las pruebas
+
+La documentación de estas pruebas se encuentra en una página dedicada [Micro-optimizaciones](Micro-sprint2)
+
+## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
+| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+| Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
+| Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
+| Sistema     | No funcionales (Profiler)                       | Manuales (Android Studio)       | Final de iteración | 5        |
 
 ## E2E
 
