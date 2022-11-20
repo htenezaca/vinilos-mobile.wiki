@@ -103,7 +103,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
 |:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
 | Sistema     | E2E, Funcionales por cada historia de usuario   | Automatizadas                   | Continuas          | 1, 2, 3  |
-| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+| Unidad      | Caja blanca (desempeño)                         | Manuales (Micro-optimizaciones) | Continuas          | 5        |
 | Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
 | Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
 | Sistema     | No funcionales (Perfilamiento)                  | Manuales (Android Studio)       | Final de iteración | 5        |
@@ -124,6 +124,8 @@ Una vez desarrollado el set de pruebas se puede documentar un banco de pruebas q
 En cada sprint, se realizan pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente
 
 **Nota:** El detalle de las pruebas a realizar en cada caso, se registran inicialmente en el siguiente documento y posteriormente se actualizan con los resultados [Pruebas Sprint 2](https://github.com/htenezaca/vinilos-mobile/wiki/Resultado_pruebas_sprint2)
+
+**Nota:** El *análisis de desempeño* surge a partir de las pruebas de unidad y de sistema orientadas al desempeño de la aplicación. Se documenta en la página de [perfilamiento](Perfilamiento---Sprint-2)
 
 ### Distribución de esfuerzo
 
