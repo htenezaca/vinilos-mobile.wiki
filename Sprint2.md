@@ -1,6 +1,6 @@
 # Planeación
 
-**Velocidad del equipo**
+## **Velocidad del equipo**
 
 De acuerdo a la figura 1 logramos identificar que implementamos 11 puntos de historia (PHU), dentro de estos valores estimados no entran actividades menores que fueron asignadas de forma proporcional para cada uno de los integrantes. 
 
@@ -22,8 +22,8 @@ _Figura 2. Velocidad del equipo_
 
 
 
-* [Board de historias de usuario][@s2-hu]
-* [Board de Tareas][@s2-tasks]
+## * [Board de historias de usuario][@s2-hu]
+## * [Board de Tareas][@s2-tasks]
 
 | ID     | Nombre                                              |
 |--------|-----------------------------------------------------|
