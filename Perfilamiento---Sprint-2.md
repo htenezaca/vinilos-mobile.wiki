@@ -2,8 +2,10 @@
 
 Se realiza el perfilamiento a partir de las siguientes dos versiones:
 
-* Antes: versión funcional antes de aplicar Micro-optimizaciones
+* Main: versión sprint 1 - antes de corutinas
   * rama: **main**
+* Antes: versión funcional antes de aplicar Micro-optimizaciones
+  * rama: **feature/hu04-musician-detail**
 * Después: versión funcional después de aplicar Micro-optimizaciones
   * rama: **develop**
 
@@ -70,71 +72,43 @@ Micro-optimizaciones:
 
 Antes
 
-Red
-
+#### Red
+**Main**
+![image](https://user-images.githubusercontent.com/98927955/202890645-1c3a344a-7b54-46b0-96b3-b7c31c5ac609.png)
+**Antes**
 ![image](https://user-images.githubusercontent.com/98927955/202889572-79cd024b-61ed-46c8-9ad3-59ec4ceed416.png)
-
-CPU
-
-![image](https://user-images.githubusercontent.com/98927955/202889724-73efb57e-c6dc-42bc-ab88-4df0d6cdc3a2.png)
-
-Memoria
-
-![image](https://user-images.githubusercontent.com/98927955/202889752-a332a0e1-2c27-488c-bf48-86dd3c7c7347.png)
-
-Record 
-
-![image](https://user-images.githubusercontent.com/98927955/202889890-0e24e089-168d-4106-a239-761011836738.png)
-
-Energy
-
-![image](https://user-images.githubusercontent.com/98927955/202889920-d19175ce-2adb-4c71-ada8-2a84ff4a33d1.png)
-
-
-
-Despues
-
-Red 
-
+**Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890146-cc5ab1fe-0442-4f8a-9f08-4ebd5212ff7e.png)
 
-CPU
-
+#### CPU
+**Main**
+![image](https://user-images.githubusercontent.com/98927955/202890711-2ab50e94-c21b-4c39-87b7-de901adbabfb.png)
+**Antes**
+![image](https://user-images.githubusercontent.com/98927955/202889724-73efb57e-c6dc-42bc-ab88-4df0d6cdc3a2.png)
+**Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890220-8430b560-7ee9-44ed-9641-33b0644c93d5.png)
 
-Memoria
-
+#### Memoria
+**Main**
+![image](https://user-images.githubusercontent.com/98927955/202890749-ff4b763e-26ab-4bb0-bb55-8de21b761d47.png)
+**Antes**
+![image](https://user-images.githubusercontent.com/98927955/202889752-a332a0e1-2c27-488c-bf48-86dd3c7c7347.png)
+**Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890364-2761fa25-95ac-4b57-8362-dfed4f6c4d50.png)
 
-Record 
-
+#### java/kotlin allocations
+**Main**
+![image](https://user-images.githubusercontent.com/98927955/202890796-3f0c2cb0-800b-494d-b0af-ef6535d19d5d.png)
+**Antes**
+![image](https://user-images.githubusercontent.com/98927955/202889890-0e24e089-168d-4106-a239-761011836738.png)
+**Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890327-02f90887-c642-4045-92c3-51ad74d0d2f7.png)
 
-Energia
-
+#### Energy
+**Main**
+![image](https://user-images.githubusercontent.com/98927955/202890823-21f403be-71c4-402d-8834-d0c227f0eb46.png)
+**Antes**
+![image](https://user-images.githubusercontent.com/98927955/202889920-d19175ce-2adb-4c71-ada8-2a84ff4a33d1.png)
+**Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890369-2a9baa25-f941-4980-a30f-3cd500e6955b.png)
 
-
-
-
-Main
-
-Red 
-
-![image](https://user-images.githubusercontent.com/98927955/202890645-1c3a344a-7b54-46b0-96b3-b7c31c5ac609.png)
-
-CPU
-
-![image](https://user-images.githubusercontent.com/98927955/202890711-2ab50e94-c21b-4c39-87b7-de901adbabfb.png)
-
-Memory
-
-![image](https://user-images.githubusercontent.com/98927955/202890749-ff4b763e-26ab-4bb0-bb55-8de21b761d47.png)
-
-Record
-
-![image](https://user-images.githubusercontent.com/98927955/202890796-3f0c2cb0-800b-494d-b0af-ef6535d19d5d.png)
-
-Energy
-
-![image](https://user-images.githubusercontent.com/98927955/202890823-21f403be-71c4-402d-8834-d0c227f0eb46.png)
