@@ -22,42 +22,33 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 |:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
 | Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
 
-* Esquema y resultados de las pruebas
+* Esquema y resultados de las pruebas **E2E** realizadas con **Espresso**
 
-## E2E
+1. **WelcomeTest:**
+   * showMenu: validar visibilidad de logo y botones de selección para Invitado y Coleccionista
+   * showCollects: validar visibilidad de lista desplegable de Coleccionistas y el botón de ingresar
 
-Se realizaron con Espresso
+      ![image](https://user-images.githubusercontent.com/98656582/202600511-06a568ba-3222-4345-a44a-ad158dad573d.png)
 
-1. AlbumTest: funcionalidad de album
-   1. Listado: revisar que aparezca el catálogo
-   2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
+2. **AlbumTest: funcionalidad de album** [ * _HU01 Consultar catálogo de álbumes_, * _HU02 Consultar información detallada de un álbum_ ]
+   * listAlbums: ingresar como invitado y confirmar la visibilidad de la vista catálogo a través del chequeo de descendientes de tipo album_list    
+   * detailAlbum: ingresar como invitado, seleccionar un album del listado, y confirmar la visibilidad de la descripción, año y genero del album seleccionado
 
-![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
+      ![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
 
+3. **PerformerTest: funcionaliad de artistas** [ * _HU03 Consultar el listado de artistas_, * _HU04 Consultar la información detallada de un artista_ ]
+   * listPerformers: ingresar como invitado y confirmar la visibilidad de la lista de artistas a través del chequeo de la existencia de nombres de artista
+   * performerDetailBand: ingresar como invitado, navegar hasta el detalle de un artista tipo banda y confirmar la visibilidad y el contenido del nombre, descripción e imágen del artista tipo banda seleccionado
+   * performerDetailMusician: ingresar como invitado, navegar hasta el detalle de un artista tipo músico y confirmar la visibilidad y el contenido del nombre, descripción e imágen del artista tipo músico seleccionado
+   * performerDetailNavigationToAlbum: ingresar como invitado, navegar hasta el detalle de un artista, seleccionar un album, y validar la navegación hacia un album desde el detalle de un artista
 
-2. ArtistTest: funcionaliad de artistas.
-   1. Listado: revisar que aparezca el catalogo
-   2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
-   3. Detalle Banda: navegar hasta el detalle de un performer tipo banda y ver que aparezca el contenido
-   4. Detalle Musico: navegar hasta el detalle de un performer tipo musico y ver que aparezca el contenido
-   5. Detalle con Navegación a Album: navegar hasta el detalle de un performer y ver que aparezca el contenido, y navegar a un album desde el detalle del performer
+      ![image](https://user-images.githubusercontent.com/9699804/202876068-082b0062-2470-48ec-9385-45201319a078.png)
 
+4. **CollectorTest:** [ * _HU05 Consultar listado de coleccionistas_, * _HU06 Consultar la información detallada de coleccionista_ ]
+   1. listCollectors: ingresar como invitado y confirmar la visibilidad de la lista de coleccionistas a través del chequeo de la existencia de nombres de coleccionista
+   2. collectorDetail: ingresar como invitado, seleccionar un coleccionista del listado, y confirmar la visibilidad del nombre del coleccionista seleccionado
 
-![image](https://user-images.githubusercontent.com/9699804/202876068-082b0062-2470-48ec-9385-45201319a078.png)
-
-
-3. WelcomeTest:
-   1. Menu: revisar que sale el menu
-   2. Collectors: Revisar que aparecen la lista collectors
-
-![image](https://user-images.githubusercontent.com/98656582/202600511-06a568ba-3222-4345-a44a-ad158dad573d.png)
-
-
-4. CollectorTest:
-   1. Listado: revisar que aparezca el catálogo
-   2. Detalle: navegar hasta el detalle y ver que aparezca el contenido
-
-![image](https://user-images.githubusercontent.com/98656582/202600591-11c2dce1-cd8c-409b-84d3-2e67ecca386a.png)
+      ![image](https://user-images.githubusercontent.com/98656582/202600591-11c2dce1-cd8c-409b-84d3-2e67ecca386a.png)
 
 ## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
 
