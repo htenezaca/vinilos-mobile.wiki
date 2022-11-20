@@ -1,6 +1,6 @@
 # Resultado de Estrategia
 
-Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas_sprint2)
+Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas-sprint2)
 
 ## Rendimiento (Micro-optimizaciones, evitar ARN, uso de memoria)
 
