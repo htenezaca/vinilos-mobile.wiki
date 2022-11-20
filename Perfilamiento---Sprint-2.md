@@ -36,7 +36,9 @@ Micro-optimizaciones:
 2. Iniciar conexión con dispositivo/emulador
 3. Ubicar código del repositorio en la rama antes/después correspondiente y lanzar en la barra superior "Sync project with Gradle File"
 4. Iniciar perfilamiento del App en el dispositivo/emulador seleccionado en la barra superior: "Profiler App" - _verificar selección de app y device_
+
    Esperar hasta el mensaje "Launch succeeded"
+
 5. Seleccionar en la barra inferior: "App inspection" / Network Inspector (inicia inspección)
 6. Seleccionar en la barra inferior: "Profiler" / seleccionar "Memory"
 7. Seleccionar "record java/kotlin allocations" y clic en botón "Record"
