@@ -8,7 +8,7 @@ Para ver un resumen de los esfuerzos para cumplir el objetivo 5 de la estrategia
 
 > Mantener un alto nivel de desempeño de la aplicación
 
-Puede leer [**el reporte de Micro-optimizaciones**](/Micro-sprint2)
+Puede leer [**el reporte de Micro-optimizaciones**](Micro-sprint2)
 
 ## T.N.T (Técnica, Niveles y Tipos) de pruebas
 
