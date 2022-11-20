@@ -79,9 +79,9 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 |     Nombre    | Disponibilidad (horas) |    Android version   | Android API |
 |:-------------:|:----------------------:|:--------------------:|:-----------:|
 | Dispositivo 1 |            8           |          13          |      33     |
-| Dispositivo 2 |            8           | Lollipop (Android 5) |      33     |
-| Dispositivo 3 |            8           |          11          |      33     |
-|   Emulador 4  |            8           |       Lollipop       |      30     |
+| Emulador 1    |            8           |          13          |      33     |
+| Dispositivo 2 |            8           |          11          |      33     |
+| Emulador 2    |            8           |       Lollipop       |      30     |
 
 
 En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 8 horas se tiene este tiempo también disponible por máquina. 
