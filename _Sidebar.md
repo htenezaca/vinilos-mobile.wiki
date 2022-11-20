@@ -32,6 +32,7 @@
 * [Estrategia de pruebas.](Pruebas-sprint2)
 * [Resultados estrategia de pruebas](Resultado_pruebas_sprint2)
 * [Micro Optimizaciones e Implementación de corrutinas](Micro-sprint2)
+* [Perfilamiento](Perfilamiento---Sprint-2)
 * [APK](apk_sprint2)
 * Retrospectiva
 * [Velocidad del sprint 1 + reflexión](Velocidad-del-sprint-1---reflexión)
