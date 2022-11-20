@@ -45,7 +45,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 
 La documentación de estas pruebas se encuentra en una página dedicada [Micro-optimizaciones](Micro-sprint2)
 
-## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
+## Pruebas de aceptación de tipo funcional realizadas de manera manual
 
 | Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
 |:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
