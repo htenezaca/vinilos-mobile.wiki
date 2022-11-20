@@ -47,12 +47,12 @@ Micro-optimizaciones:
 10. Detener "Stop Profiler" (botón cuadrado rojo)
 11. Abrir "Allocation Records" / Seleccionar "Table" / ordenar descendentemente por columna "Allocations"
 10. Tomar screenshots de:
-  * CPU
-  * Network
-  * Memory
-  * Record java/kotlin allocations (table y visualizations)
-    * "Allocation Records" / Seleccionar "Table" / ordenar descendentemente por columna "Total count"
-  * Energy
+    * CPU
+    * Network
+    * Memory
+    * Record java/kotlin allocations (table y visualizations)
+        * "Allocation Records" / Seleccionar "Table" / ordenar descendentemente por columna "Total count"
+    * Energy
 11. Cerrar la Android Studio para liberar memoria e iniciar siguiente perfilador con similares condiciones
 
 ### Desde Emulador
