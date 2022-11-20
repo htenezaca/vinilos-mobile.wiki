@@ -123,4 +123,4 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 
 * Esquema y resultados de las pruebas
 
-TODO: documentar perfilamiento
+El perfilamiento se documenta en la [página de perfilamiento](Perfilamiento---Sprint-2)
