@@ -2,6 +2,14 @@
 
 Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas_sprint2)
 
+# Rendimiento (Micro-optimizaciones, evitar ARN, uso de memoria)
+
+Para ver un resumen de los esfuerzos para cumplir el objetivo 5 de la estrategia de pruebas:
+
+> Mantener un alto nivel de desempeño de la aplicación
+
+Puede leer [**el reporte de Micro-optimizaciones**](/Micro-sprint2)
+
 ## T.N.T (Técnica, Niveles y Tipos) de pruebas
 
 En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que fueron utilizados para cumplir con los objetivos propuestos:
