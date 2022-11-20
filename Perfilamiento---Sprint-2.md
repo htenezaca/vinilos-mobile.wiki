@@ -3,9 +3,9 @@
 Se realiza el perfilamiento a partir de las siguientes dos versiones:
 
 * Antes: versión funcional antes de aplicar Micro-optimizaciones
-  * rama: **feature/hu04-musician-detail**
-* Después: versión funcional después de aplicar Micro-optimizaciones
   * rama: **main**
+* Después: versión funcional después de aplicar Micro-optimizaciones
+  * rama: **develop**
 
 Micro-optimizaciones:
 * Se define el TNT asociado al desempeño y la aplicación explícita de Micro-optimizaciones en la [Estrategia de pruebas](Pruebas-sprint2)
@@ -41,7 +41,7 @@ Micro-optimizaciones:
 8. Ejecutar flujo previamente definido
 9. Detener "Stop java/kotlin allocations" (botón circular rojo)
 10. Detener "Stop Profiler" (botón cuadrado rojo)
-11. Abrir "Allocation Records" / Seleccionar "Table" / ordenar descendentemente por columna "Total count"
+11. Abrir "Allocation Records" / Seleccionar "Table" / ordenar descendentemente por columna "Allocations"
 10. Tomar screenshots de:
   * CPU
   * Network
@@ -114,3 +114,27 @@ Energia
 
 ![image](https://user-images.githubusercontent.com/98927955/202890369-2a9baa25-f941-4980-a30f-3cd500e6955b.png)
 
+
+
+
+Main
+
+Red 
+
+![image](https://user-images.githubusercontent.com/98927955/202890645-1c3a344a-7b54-46b0-96b3-b7c31c5ac609.png)
+
+CPU
+
+![image](https://user-images.githubusercontent.com/98927955/202890711-2ab50e94-c21b-4c39-87b7-de901adbabfb.png)
+
+Memory
+
+![image](https://user-images.githubusercontent.com/98927955/202890749-ff4b763e-26ab-4bb0-bb55-8de21b761d47.png)
+
+Record
+
+![image](https://user-images.githubusercontent.com/98927955/202890796-3f0c2cb0-800b-494d-b0af-ef6535d19d5d.png)
+
+Energy
+
+![image](https://user-images.githubusercontent.com/98927955/202890823-21f403be-71c4-402d-8834-d0c227f0eb46.png)
