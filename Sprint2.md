@@ -36,3 +36,7 @@ _Figura 2. Velocidad del equipo_
 [HU04]: https://github.com/htenezaca/vinilos-mobile/issues/6
 [HU05]: https://github.com/htenezaca/vinilos-mobile/issues/7
 [HU06]: https://github.com/htenezaca/vinilos-mobile/issues/8
+
+# Reflexión de la estimación de la iteración 1
+
+TODO: documentar reflexiones
