@@ -82,10 +82,10 @@ La documentación de estas pruebas se encuentra en una página dedicada [Micro-o
 | T02  | 06/11/2022 | Hector Tenezaca | HU03 Consultar el listado de artistas como invitado | Funcional | Positivo | Listar artistas|[link](https://www.loom.com/share/cc7a79ab32ae4c0f92db888b0ae07289) | Tarda más de lo normal en pintarse los elementos |
 | T03 | 06/11/2022 | Hector Tenezaca | Navegar mediante la Botton navbar hacia Listados de álbumes, coleccionistas y artistas | Funcional | Positivo | Navegar entre catálogos | [link](https://www.loom.com/share/a527ede3356f4bc495fe8d47f5e57ce9) | N/A |
 | T04 | 06/11/2022 | Hector Tenezaca | HU02 Consultar información detallada de un álbum | Funcional | Positivo | Visualizar detalle de álbum | [link](https://www.loom.com/share/0d5eec510be5477086693144b9fe3db0) | N/A  |
-| T05 | 18/11/2022 |  | HU04 Consultar la información detallada de un artista | Funcional | Positivo | Visualizar detalle de artista | [link](https://www.loom.com/share/9216c4a1037142e5ac1f6db59acbd55a) |  |
-| T06 | 18/11/2022 |  | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
-| T07 | 18/11/2022 |  | HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
-| T08 | 18/11/2022 | | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
+| T05 | 18/11/2022 | Javier López | HU04 Consultar la información detallada de un artista | Funcional | Positivo | Visualizar detalle de artista | [link](https://www.loom.com/share/9216c4a1037142e5ac1f6db59acbd55a) |  |
+| T06 | 18/11/2022 | Alejandro Santamaría | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
+| T07 | 18/11/2022 | Ronald Lugo| HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
+| T08 | 18/11/2022 | Javier López | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
 
 ## Pruebas de OverDrawing a nivel de Sistema de tipo no funcional realizadas de manera manual
 
