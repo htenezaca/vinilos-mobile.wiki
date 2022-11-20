@@ -27,6 +27,23 @@ Micro-optimizaciones:
 13. Detalle de artista: realizar scroll a la descripción
 14. Detalle de artista: realizar scroll al listado de albumes asociados al artista
 
+**Pasos para ejecutar el perfilador**
+1. Iniciar Android Studio 
+2. Iniciar conexión con dispositivo/emulador
+3. Ubicar código del repositorio en la rama antes/después correspondiente
+4. Iniciar perfilamiento del App en el dispositivo/emulador seleccionado haciendo clic en "Profiler App" - _verificar selección de app y device_
+5. Seleccionar "App inspection" / Network / iniciar debug
+6. Seleccionar sección "Memory"
+7. Seleccionar "record java/kotlin allocations" y clic en botón "Record"
+8. Ejecutar flujo previamente definido
+9. Detener "Record"
+10. Tomar screenshots de:
+  * CPU
+  * Network
+  * Memory
+  * Record java/kotlin allocations (table y visualizations)
+  * Energy
+
 ### Desde Emulador
 * Características del dispositivo 
 
@@ -36,12 +53,14 @@ Micro-optimizaciones:
 
 * Resultados
 
-| Sección        | Antes            | Después              | Análisis                   |
-|----------------|------------------|----------------------|----------------------------|
-| CPU            |                  |                      |                            |
-| Memoria        |                  |                      |                            |
-| Red            |                  |                      |                            |
-| Energía        |                  |                      |                            |
+| Sección                                | Antes            | Después              | Análisis                   |
+|----------------------------------------|------------------|----------------------|----------------------------|
+| CPU                                    |                  |                      |                            |
+| Red                                    |                  |                      |                            |
+| Memoria                                |                  |                      |                            |
+| java/kotlin allocations - table        |                  |                      |                            |
+| java/kotlin allocations - allocations  |                  |                      |                            |
+| Energía                                |                  |                      |                            |
 
 
 
