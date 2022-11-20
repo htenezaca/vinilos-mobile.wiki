@@ -102,7 +102,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 
 | Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
 |:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
-| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
+| Sistema     | E2E, Funcionales por cada historia de usuario   | Automatizadas                   | Continuas          | 1, 2, 3  |
 | Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
 | Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
 | Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
