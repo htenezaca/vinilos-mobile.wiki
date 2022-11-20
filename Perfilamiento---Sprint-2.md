@@ -1,6 +1,6 @@
 # Perfilamiento Sprint 2
 
-Se realiza el perfilamiento a partir de las siguientes dos versiones:
+Se realiza el perfilamiento a partir de las siguientes tres versiones:
 
 * Main: versión sprint 1 - antes de corutinas
   * rama: **main**
