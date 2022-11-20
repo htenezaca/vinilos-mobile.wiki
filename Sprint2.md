@@ -1,11 +1,25 @@
 # Planeación
 
-**Burndown chart del Sprint 1 y como calculamos la velocidad del equipo**
+**Velocidad del equipo**
 
-De acuerdo a la gráfica logramos identificar que implementamos 11 puntos de historia, dentro de estos valores estimados no entran actividades menores que fueron asignados de forma proporcional para cada uno de los integrantes. Durante el sprint 1 nos sentimos retados por concluir las tareas asignadas pero tuvimos éxito es por ello que para el segundo sprint decidimos mantener el mismo número de HU sabiendo que la cantidad de PHU iba a ser muy cercana a la del sprint 1, la ventaja de este sprint es que ya hemos tenido un primer contacto con las herramientas y la forma de implementar código funcional y lo que podría hacer trade-off a eso sería la cantidad de tareas adicionales que van de la mano con lo que aprendimos durante la semana 5 y 6 del curso. 
+De acuerdo a la figura 1 logramos identificar que implementamos 11 puntos de historia (PHU), dentro de estos valores estimados no entran actividades menores que fueron asignadas de forma proporcional para cada uno de los integrantes. 
+
+Durante el sprint 1 nos sentimos retados por cumplir las tareas asignadas, sin embargo, concluimos con éxito, es por ello que para el segundo sprint decidimos mantener el mismo número de HU sabiendo que la cantidad de PHU iba a ser muy cercana a la del sprint 1. Nos enfrentamos a 13 PHU, como se puede ver en la figura 2, la velocidad del equipo ha incrementado en 2 puntos sin tomar en cuenta las actividades adicionales. 
+
+La ventaja de este sprint es que llegamos con conocimientos básicos sobre las herramientas y la forma de implementar código funcional; lo que podría hacer trade-off con eso sería la cantidad de tareas adicionales que van de la mano con lo que aprendimos durante la semana 5 y 6 del curso. 
+
+
+_Figura 1. Burndown chart del Sprint 1_
 
 
 ![image](https://user-images.githubusercontent.com/98656582/202884868-02d959ec-5031-4d3d-a5d0-54157cfd222d.png)
+
+
+_Figura 2. Velocidad del equipo_
+
+
+![image](https://user-images.githubusercontent.com/98656582/202885886-430f63cf-87ac-490d-8b34-724ce71e6265.png)
+
 
 
 * [Board de historias de usuario][@s2-hu]
