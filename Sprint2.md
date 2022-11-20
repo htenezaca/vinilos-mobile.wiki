@@ -1,6 +1,6 @@
 # Planeación
 
-**Burndown chart del Sprint 1 y como cálculamos la velocidad del equipo**
+**Burndown chart del Sprint 1 y como calculamos la velocidad del equipo**
 
 De acuerdo a la gráfica logramos identificar que implementamos 11 puntos de historia, dentro de estos valores estimados no entran actividades menores que fueron asignados de forma proporcional para cada uno de los integrantes. Durante el sprint 1 nos sentimos retados por concluir las tareas asignadas pero tuvimos éxito es por ello que para el segundo sprint decidimos mantener el mismo número de HU sabiendo que la cantidad de PHU iba a ser muy cercana a la del sprint 1, la ventaja de este sprint es que ya hemos tenido un primer contacto con las herramientas y la forma de implementar código funcional y lo que podría hacer trade-off a eso sería la cantidad de tareas adicionales que van de la mano con lo que aprendimos durante la semana 5 y 6 del curso. 
 
