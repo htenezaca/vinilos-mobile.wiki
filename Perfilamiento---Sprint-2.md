@@ -62,16 +62,6 @@ Micro-optimizaciones:
 
 * Resultados
 
-| Sección                                | Antes            | Después              | Análisis                   |
-|----------------------------------------|------------------|----------------------|----------------------------|
-| CPU                                    |                  |                      |                            |
-| Red                                    |                  |                      |                            |
-| Memoria                                |                  |                      |                            |
-| java/kotlin allocations - table        |                  |                      |                            |
-| Energía                                |                  |                      |                            |
-
-Antes
-
 #### Red
 **Main**
 ![image](https://user-images.githubusercontent.com/98927955/202890645-1c3a344a-7b54-46b0-96b3-b7c31c5ac609.png)
@@ -79,6 +69,10 @@ Antes
 ![image](https://user-images.githubusercontent.com/98927955/202889572-79cd024b-61ed-46c8-9ad3-59ec4ceed416.png)
 **Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890146-cc5ab1fe-0442-4f8a-9f08-4ebd5212ff7e.png)
+
+Análisis:
+* Se observa un comportamiento similar en el consumo de red en los diferentes escenarios
+* Sin embargo, el tráfico de red es reducido, por lo cual no se espera tener un cambio significativo con las micro-optimizaciones
 
 #### CPU
 **Main**
@@ -88,6 +82,12 @@ Antes
 **Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890220-8430b560-7ee9-44ed-9641-33b0644c93d5.png)
 
+Análisis:
+* Frente a main, el número de hilos se redujo significativamente, de 72 a 50 
+* Entre antes y después hay un comportamiento similar respecto al uso de cpu, no se evidencian cambios significativos
+* Sin embargo, el consumo de cpu de la app es muy bajo, alrededor del 40% en su pico más alto, con tendencia entre el 5% y 10%, y el consumo de cpu de otros procesos llega a un pico de aproximadamente del 90% al inicio (que relacionamos a la carga generada por el perfilador), sin embargo en adelante el consumo de cpu es mínimo como la app
+* Por lo anterior, interpretamos que el consumo de cpu por parte de la app es óptimo, por lo cual no se espera tener cambios significativos con las micro-optimizaciones
+
 #### Memoria
 **Main**
 ![image](https://user-images.githubusercontent.com/98927955/202890749-ff4b763e-26ab-4bb0-bb55-8de21b761d47.png)
@@ -95,6 +95,11 @@ Antes
 ![image](https://user-images.githubusercontent.com/98927955/202889752-a332a0e1-2c27-488c-bf48-86dd3c7c7347.png)
 **Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890364-2761fa25-95ac-4b57-8362-dfed4f6c4d50.png)
+
+Análisis:
+* El consumo de memoria de main y antes es similar, por lo que al implementar las nuevas funcionalidades el consumo de memoria permaneció en el mismo nivel
+* El consumo de memoria de antes vs después, refleja una reducción gráfica significativa del consumo de memoria. Se observa que la línea punteada superior que sirve como límite está en 256MB en ambos casos, evidenciando que antes había una tendencia cercana al límite de los 256MB, sin embargo después, se observa una tendencia más alejada de los 256MB, aproximadamente rondando los 200Mb
+* Se observa una reducción de casi 50Mb, que representa una reducción de casi un 20% respecto a antes
 
 #### java/kotlin allocations
 **Main**
@@ -104,6 +109,11 @@ Antes
 **Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890327-02f90887-c642-4045-92c3-51ad74d0d2f7.png)
 
+Análisis:
+* Se observa un comportamiento similar en los tres casos
+* No se observan diferencias significativas en la distribución de allocations, ni en el orden de los elementos que tienen mayor cantidad de asignaciones
+* Se observa una oportunidad para analizar en mayor detalle en la siguiente iteración e identificar nuevos candidatos de micro-optimización 
+
 #### Energy
 **Main**
 ![image](https://user-images.githubusercontent.com/98927955/202890823-21f403be-71c4-402d-8834-d0c227f0eb46.png)
@@ -112,3 +122,14 @@ Antes
 **Después**
 ![image](https://user-images.githubusercontent.com/98927955/202890369-2a9baa25-f941-4980-a30f-3cd500e6955b.png)
 
+Análisis:
+* Se observa una reducción significativa del consumo de energía frente al sprint anterior
+* Entre antes y después se observa un comportamiento similar del consumo de energía, pico alto al inicio con un rápido descenso y una constante de consumo bajo de energía
+* No se identifican diferencias significativas en el consumo de energía entre antes y después
+* Sin embargo, el consumo de energía es muy bajo, por lo cual interpretamos como una app óptima en consumo de energía, por lo cual no se esperan reducciones significativas
+
+## Conclusiones
+* La aplicación presenta un desempeño óptimo frente al consumo de red, cpu y energía
+* El comportamiento óptimo en red, cpu y energía, limita identificar cambios significativos en el desempeño al aplicar Micro-optimizaciones, lo cual no indica que las Micro-optimizaciones no sean efectivas, solo que la ventana de oportunidad es reducida en estos aspectos
+* El consumo de memoria es el aspecto que refleja los valores más altos de consumo de la app, por lo cual es el aspecto donde se observó mayor reducción de consumo después de aplicar las Micro-optimizaciones
+* La memoria y los allocations, son los aspectos candidatos a guiar las próximas Micro-optimizaciones de mayor prioridad
