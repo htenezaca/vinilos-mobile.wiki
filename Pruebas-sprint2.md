@@ -125,7 +125,7 @@ En cada sprint, se realizan pruebas de desempeño respecto a la interfaz gráfic
 
 **Nota:** El detalle de las pruebas a realizar en cada caso, se registran inicialmente en el siguiente documento y posteriormente se actualizan con los resultados [Pruebas Sprint 2](https://github.com/htenezaca/vinilos-mobile/wiki/Resultado_pruebas_sprint2)
 
-**Nota:** El *análisis de desempeño* surge a partir de las pruebas de unidad y de sistema orientadas al desempeño de la aplicación. Se documenta en la página de [perfilamiento](Perfilamiento---Sprint-2)
+**Nota:** El **análisis de desempeño** surge a partir de las pruebas de unidad y de sistema orientadas al desempeño de la aplicación. Se documenta en la página de [perfilamiento](Perfilamiento---Sprint-2)
 
 ### Distribución de esfuerzo
 
