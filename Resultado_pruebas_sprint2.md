@@ -12,7 +12,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
 | Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
 | Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
-| Sistema     | No funcionales (Profiler)                       | Manuales (Android Studio)       | Final de iteración | 5        |
+| Sistema     | No funcionales (Perfilamiento)                  | Manuales (Android Studio)       | Final de iteración | 5        |
 
 # Inventario
 
@@ -23,37 +23,6 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
 
 * Esquema y resultados de las pruebas
-
-| Identificador de la prueba | Fecha | Autor/Tester | Funcionalidad | Requerimiento<br>(Func., No func.) | Tipo de escenario<br>(Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados<br> (Id de las incidencias) |
-|:-----:|:-------:|:-------:|:-----:|:-------:|:-------:|:------:|:-------:|:-----:|
-| T01  | 06/11/2022 | Hector Tenezaca | HU01 Consultar catálogo de álbumes como invitado | Funcional | Positivo | Listar álbumes | [link](https://www.loom.com/share/813b62d03bc449018a26f94d96432165) | N/A |
-| T02  | 06/11/2022 | Hector Tenezaca | HU03 Consultar el listado de artistas como invitado | Funcional | Positivo | Listar artistas|[link](https://www.loom.com/share/cc7a79ab32ae4c0f92db888b0ae07289) | Tarda más de lo normal en pintarse los elementos |
-| T03 | 06/11/2022 | Hector Tenezaca | Navegar mediante la Botton navbar hacia Listados de álbumes, coleccionistas y artistas | Funcional | Positivo | Navegar entre catálogos | [link](https://www.loom.com/share/a527ede3356f4bc495fe8d47f5e57ce9) | N/A |
-| T04 | 06/11/2022 | Hector Tenezaca | HU02 Consultar información detallada de un álbum | Funcional | Positivo | Visualizar detalle de álbum | [link](https://www.loom.com/share/0d5eec510be5477086693144b9fe3db0) | N/A  |
-| T05 | 18/11/2022 |  | HU04 Consultar la información detallada de un artista | Funcional | Positivo | Visualizar detalle de artista | |  |
-| T06 | 18/11/2022 |  | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
-| T07 | 18/11/2022 |  | HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
-| T08 | 18/11/2022 | | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
-
-## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
-
-| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
-|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
-| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
-
-* Esquema y resultados de las pruebas
-
-La documentación de estas pruebas se encuentra en una página dedicada [Micro-optimizaciones](Micro-sprint2)
-
-## Pruebas de aceptación de tipo funcional realizadas de manera manual
-
-| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
-|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
-| Sistema     | E2E, Funcionales                                | Automatizadas                   | Continuas          | 1, 2, 3  |
-| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
-| Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
-| Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
-| Sistema     | No funcionales (Profiler)                       | Manuales (Android Studio)       | Final de iteración | 5        |
 
 ## E2E
 
@@ -90,8 +59,43 @@ Se realizaron con Espresso
 
 ![image](https://user-images.githubusercontent.com/98656582/202600591-11c2dce1-cd8c-409b-84d3-2e67ecca386a.png)
 
+## Pruebas de caja blanca a nivel de unidad realizadas de manera manual para aplicar Micro-optimizaciones
 
-## Pruebas de OverDrawing
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Unidad      | Caja blanca                                     | Manuales (Micro-optimizaciones) | Continuas          | 5        |
+
+* Esquema y resultados de las pruebas
+
+La documentación de estas pruebas se encuentra en una página dedicada [Micro-optimizaciones](Micro-sprint2)
+
+## Pruebas de aceptación de tipo funcional realizadas de manera manual
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
+
+* Esquema y resultados de las pruebas
+
+| Identificador de la prueba | Fecha | Autor/Tester | Funcionalidad | Requerimiento<br>(Func., No func.) | Tipo de escenario<br>(Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados<br> (Id de las incidencias) |
+|:-----:|:-------:|:-------:|:-----:|:-------:|:-------:|:------:|:-------:|:-----:|
+| T01  | 06/11/2022 | Hector Tenezaca | HU01 Consultar catálogo de álbumes como invitado | Funcional | Positivo | Listar álbumes | [link](https://www.loom.com/share/813b62d03bc449018a26f94d96432165) | N/A |
+| T02  | 06/11/2022 | Hector Tenezaca | HU03 Consultar el listado de artistas como invitado | Funcional | Positivo | Listar artistas|[link](https://www.loom.com/share/cc7a79ab32ae4c0f92db888b0ae07289) | Tarda más de lo normal en pintarse los elementos |
+| T03 | 06/11/2022 | Hector Tenezaca | Navegar mediante la Botton navbar hacia Listados de álbumes, coleccionistas y artistas | Funcional | Positivo | Navegar entre catálogos | [link](https://www.loom.com/share/a527ede3356f4bc495fe8d47f5e57ce9) | N/A |
+| T04 | 06/11/2022 | Hector Tenezaca | HU02 Consultar información detallada de un álbum | Funcional | Positivo | Visualizar detalle de álbum | [link](https://www.loom.com/share/0d5eec510be5477086693144b9fe3db0) | N/A  |
+| T05 | 18/11/2022 |  | HU04 Consultar la información detallada de un artista | Funcional | Positivo | Visualizar detalle de artista | |  |
+| T06 | 18/11/2022 |  | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
+| T07 | 18/11/2022 |  | HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
+| T08 | 18/11/2022 | | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
+
+## Pruebas de OverDrawing a nivel de Sistema de tipo no funcional realizadas de manera manual
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
+
+* Esquema y resultados de las pruebas
+
 Dentro las pruebas de overdrawing en una primera instancia, encontramos que los botones del Bottom navbar se pintaban con color Pink dentro de la gama de colores que se presenta en la figura 1.
 
 _Figura 1. Escala de colores para representar el overdrawn de los elementos visuales_
@@ -131,4 +135,12 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 
 [link](https://user-images.githubusercontent.com/98656582/202599546-5f292f90-5c41-43e8-a6af-c09258a7fd35.mp4)
 
+## Pruebas de Perfilamiento a nivel de Sistema de tipo no funcional realizadas de manera manual
 
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | No funcionales (Perfilamiento)                  | Manuales (Android Studio)       | Final de iteración | 5        |
+
+* Esquema y resultados de las pruebas
+
+TODO: documentar perfilamiento
