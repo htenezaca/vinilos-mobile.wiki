@@ -35,7 +35,7 @@
 * [Perfilamiento](Perfilamiento---Sprint-2)
 * [APK](apk_sprint2)
 * Retrospectiva
-* [Velocidad del sprint 1 + reflexión](Velocidad-del-sprint-1---reflexión)
+* [Velocidad del sprint 1 + reflexión](Sprint2)
 
 ## Sprint 3
 
