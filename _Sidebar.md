@@ -34,7 +34,7 @@
 * [Micro Optimizaciones e Implementación de corrutinas](Micro-sprint2)
 * [APK](apk_sprint2)
 * Retrospectiva
-
+* [Velocidad del sprint 1 + reflexión](Velocidad-del-sprint-1---reflexión)
 
 ## Sprint 3
 
