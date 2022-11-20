@@ -93,6 +93,7 @@ classDiagram
 
 ### Modelo de GUI
 
-![Diagramas Vinilos Mobile Sprint2-Modelo GUI drawio](https://user-images.githubusercontent.com/98656582/202557133-185fd7e1-a760-45f4-97ca-ee023620b16e.png)
+![ModeloGUI_Sprint1 drawio](https://user-images.githubusercontent.com/98656582/198753622-bc527966-c8c3-44b5-92b3-6b944217ed98.png)
+
 
 
