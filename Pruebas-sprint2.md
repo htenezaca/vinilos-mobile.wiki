@@ -79,7 +79,7 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 |     Nombre    | Disponibilidad (horas) |    Android version   | Android API |
 |:-------------:|:----------------------:|:--------------------:|:-----------:|
 | Dispositivo 1 |            8           |          13          |      33     |
-| Dispositivo 2 |            8           | Lollipop (Android 5) |      21     |
+| Dispositivo 2 |            8           | Lollipop (Android 5) |      33     |
 | Dispositivo 3 |            8           |          11          |      33     |
 |   Emulador 4  |            8           |       Lollipop       |      30     |
 
