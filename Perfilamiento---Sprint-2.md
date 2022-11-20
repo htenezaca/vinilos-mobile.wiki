@@ -135,3 +135,7 @@ Análisis:
 * El comportamiento óptimo en red, cpu y energía, limita identificar cambios significativos en el desempeño al aplicar Micro-optimizaciones, lo cual no indica que las Micro-optimizaciones no sean efectivas, solo que la ventana de oportunidad es reducida en estos aspectos
 * El consumo de memoria es el aspecto que refleja los valores más altos de consumo de la app, por lo cual es el aspecto donde se observó mayor reducción de consumo después de aplicar las Micro-optimizaciones
 * La memoria y los allocations, son los aspectos candidatos a guiar las próximas Micro-optimizaciones de mayor prioridad
+
+## Perfilamiento desde dispositivo físico
+
+[perfilamiento_dispositivoFisico.pdf](https://github.com/htenezaca/vinilos-mobile/files/10051035/perfilamiento_dispositivoFisico.pdf)
