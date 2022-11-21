@@ -139,3 +139,40 @@ Análisis:
 ## Perfilamiento desde dispositivo físico
 
 [perfilamiento_dispositivoFisico.pdf](https://github.com/htenezaca/vinilos-mobile/files/10051035/perfilamiento_dispositivoFisico.pdf)
+
+### Desde dispositivo físico
+* Características del dispositivo 
+
+| Dispositivo                | API level         | Android version  |
+|----------------------------|-------------------|------------------|
+| Galaxy S10                 | 31                |         11       |
+
+* Aplicaciones que estuvieron abiertas durante el perfilamiento:
+
+- Slack
+- Shazam
+- Configuraciones de teléfono
+
+
+* Resultados
+
+#### Red
+**Main**
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c9a868b3-3d10-494a-8d11-d165a4c2f672/Untitled.png)
+**Antes**
+
+**Después**
+
+
+Análisis:
+
+
+#### CPU
+**Main**
+
+**Antes**
+
+**Después**
+
+
+Análisis:
