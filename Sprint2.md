@@ -18,7 +18,7 @@ _Figura 1. Burndown chart del Sprint 1_
 _Figura 2. Velocidad del equipo_
 
 
-![image](https://user-images.githubusercontent.com/98656582/202944684-5e12e117-c21d-4b3d-b50e-7c18ad96990c.png)
+![image](https://user-images.githubusercontent.com/98656582/202945626-2b9d9bc1-9bc9-4942-87f5-e63805a77c46.png)
 
 
 
