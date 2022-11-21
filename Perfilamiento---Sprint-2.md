@@ -269,7 +269,9 @@ Análisis:
 
 Análisis:
 
-- 
+- Es difícil comparar con main, ya que se encontraban implementadas menos funcionalidades, por tanto se realizaron menos llamados de red.
+- Al no repetir las acciones en las que se implementó caché, este no se nota en el análisis.
+- Para el flujo perfilado, el comportamiento es similar entre las implementaciones antes y después.
 
 #### CPU
 **Main**
@@ -282,20 +284,23 @@ Análisis:
 ![imagen](https://user-images.githubusercontent.com/98656893/202944954-24b60732-a351-4bbe-8f62-d84c220cb95e.png)
 
 Análisis:
-- 
+- En los tres casos, el consumo de cpu del dispositivo es similar, teniendo consumos ocasionales con picos que nunca superaron el 50%, y teniendo un comportamiento promedio por debajo de 20%. Visualmente, puede parecer que para "main" el consumo de CPU es mayor, sin embargo lo que sucede es que al ser la prueba más corta (debido a menos HUs implementadas), la gráfica corresponde a aproximadamente la primera mitad de las otras dos gráficas.
+- Entre main y antes, se nota un aumento importante en la cantidad de hilos (aprox. de 60 a 95), esto probablemente se debe a las nuevas funcionalidades implementadas.
+- Entre antes y después, se puede ver una reducción de hilos casi de la mitad (aprox. de 95 a 49), creemos que se debe a las micro-optimizaciones implementadas.
 
 #### Memoria
 **Main**
 ![imagen](https://user-images.githubusercontent.com/98656893/202945069-eeb51f24-0689-46c7-8fbc-828f2ddedce5.png)
 
 **Antes**
-![imagen](https://user-images.githubusercontent.com/98656893/202945097-523dc2c1-2df5-422e-9847-5eba8be20fe5.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202946589-1c11201f-6f22-4fc6-9925-1c5ba25e661a.png)
 
 **Después**
 ![imagen](https://user-images.githubusercontent.com/98656893/202945120-c13d6e0c-34fb-41e6-9701-00704cf44e12.png)
 
 Análisis:
-- 
+- Nuevamente, es complicado comparar main con el resto de escenarios debido a la diferencia en funcionalidades implementadas.
+- Entre los escenarios antes y después, se puede ver una reducción de memoria, en los picos máximos correspondientes, la diferencia es de 32 MB.
 
 #### java/kotlin allocations
 **Main**
@@ -308,7 +313,7 @@ Análisis:
 ![imagen](https://user-images.githubusercontent.com/98656893/202945213-6fe38df4-00f3-446b-9576-b5c3c85556b8.png)
 
 Análisis:
-- 
+- A diferencia de la ejecución sobre main, las ejecuciones pre y post optimizaciones sí ejecutaron el garbage collector, dos veces cada una, aproximadamente en el mismo momento.
 
 #### Energy
 **Main**
@@ -321,8 +326,11 @@ Análisis:
 ![imagen](https://user-images.githubusercontent.com/98656893/202945301-2dd38044-3e14-45ef-a339-55710d119754.png)
 
 Análisis:
-- 
+- Los tres escenarios tienen comportamientos similares, con algunos picos de consumo en momentos específicos, pero en general con consumo bajo (siempre en "light")
 
 **Conclusiones**
 
-- 
+- La aplicación tiene niveles de consumo buenos (bajos) de CPU y energía.
+- El flujo perfilado puede ser mejorado para notar algunas micro-optimizaciones, como el caché.
+- Las mayores diferencias tras implementar micro optimizaciones se obtuvieron en el uso de memoria, y la cantidad de hilos usados.
+- Es complicado comparar la aplicación antes y después de implementar funcionalidades, es preferible realizar esta comparación entre versiones con las mismas funcionalidades implementadas mediante estrategias distintas.
