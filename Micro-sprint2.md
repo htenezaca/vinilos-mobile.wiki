@@ -14,7 +14,7 @@ El siguiente grupo presenta eliminación de recursos innecesarios, reducción de
 |:-:|:-------:|:------------------------------------------------------------------------:|:--------------------------------------------------:|
 | 1 | General |     Se configura android:baselineAligned="false" en los LinearLayouts    |       [Antes][@2antes], [Después][@2despues]       |
 | 2 | General | Se configura android:background="@null" para remover fondos innecesarios |       [Antes][@3antes], [Después][@3despues]       |
-| 3 | Memoria |                   Uso de Recycler View para las listas                   | [implementación inicial][@4implementación inicial] |
+| 3 | Memoria |                   Uso de Recycler View para las listas                   | [Implementación inicial][@4implementación inicial] |
 | 4 | Memoria |                        Uso de Array en vez de List                       | [Evidencia][@list-array] |
 
 Las anteriores en general reducen el gasto de recursos del sistema, especialmente memoria, lo que hace **menos común errores de tipo ARN**, y permitiendo ganar puntos ante los usuarios por mayor rápidez.
