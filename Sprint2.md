@@ -18,7 +18,8 @@ _Figura 1. Burndown chart del Sprint 1_
 _Figura 2. Velocidad del equipo_
 
 
-![image](https://user-images.githubusercontent.com/98656582/202885886-430f63cf-87ac-490d-8b34-724ce71e6265.png)
+![image](https://user-images.githubusercontent.com/98656582/202944684-5e12e117-c21d-4b3d-b50e-7c18ad96990c.png)
+
 
 
 
@@ -39,4 +40,6 @@ _Figura 2. Velocidad del equipo_
 
 ## Reflexión de la estimación de la iteración 1
 
-TODO: documentar reflexiones
+- Se realizó una estimación adecuada al inicio del proyecto respecto a el número de HU que podríamos desarrollar en cada sprint para cumplir con el requisito del curso y nos hemos mantenido operativos y cumpliendo lo propuesto.
+- La velocidad del equipo se incrementó en el segundo sprint y esto es reflejo del trabajo realizado desde el sprint 1, donde se afianzó las bases.
+- Estimar de esta manera es algo diferente a lo que veníamos haciendo en los otros cursos pero nos a ayudado la guía propuesta por el profesor y los tutores del curso, al indicarnos un estimado de lo que esperaban en cada sprint, sobre todo porque para todos los integrantes de este equipo fue nuestra primera experiencia creando una aplicación para dispositivos móviles, también usando Kotlin y Android Studio.
