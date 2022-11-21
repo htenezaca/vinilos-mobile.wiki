@@ -259,88 +259,70 @@ Análisis:
 
 #### Red
 **Main**
-![imagen](https://user-images.githubusercontent.com/98656893/202944458-ec1dd094-407a-4deb-a5e4-8794ef630bb0.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202944796-789db8b7-ebc5-41ae-b56f-0febcd952897.png)
 
 **Antes**
-![imagen](https://user-images.githubusercontent.com/98656893/202944484-a697ae84-8b57-4d3a-958c-4a0e3b27a28c.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202944817-9c44b453-8f48-44f0-a373-e417525775be.png)
 
 **Después**
-![imagen](https://user-images.githubusercontent.com/98656893/202944493-065fdd65-cb70-49b8-94ae-671bc56cbd74.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202944830-3ff4885e-cf03-492f-9d38-90e6d9d2e555.png)
 
 Análisis:
 
-- Se identifica un comportamiento similar en el consumo de red en los dos últimos escenarios el pico más grande bordea los 12KB/s mientras que,
-- En el primer escenario, el pico más alto llega a 2,5KB/s
-- Después de analizar estos picos y dejándolos de lado podemos decir que el comportamiento es similar en los tres escenarios
+- 
 
 #### CPU
 **Main**
-![image](https://user-images.githubusercontent.com/98656582/202936738-f92837ca-1262-4497-b32b-3c3619959d9c.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202944894-c716de44-ff38-43c5-a8c1-766770298f28.png)
 
 **Antes**
-![image](https://user-images.githubusercontent.com/98656582/202936750-03dd89fa-3d16-4c5b-ace5-8c2d91ad8216.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202944918-0a0b2dd9-a93f-4247-81a3-d954abebfe65.png)
 
 **Después**
-![image](https://user-images.githubusercontent.com/98656582/202936770-4070fe08-44b3-4901-bdbd-ac7063a310bc.png)
-
+![imagen](https://user-images.githubusercontent.com/98656893/202944954-24b60732-a351-4bbe-8f62-d84c220cb95e.png)
 
 Análisis:
-- Sobre el porcentaje de CPU que ocupa la app, se visualiza que en el primer escenario llega hasta 8% mientras que en las dos escenarios siguientes el consumo de CPU se mantiene en 3%.
-- Respecto al número de threads existe una disminución en el segundo y tercer escenario de un valor 12 threads respecto al primero el cual se establece en un valor de 62 threads.
-- Mediante las micro optimizaciones no se tiene cambios en el uso de CPU
+- 
 
 #### Memoria
 **Main**
-![image](https://user-images.githubusercontent.com/98656582/202936877-5b5af15e-8081-4d1d-9b98-7a1c1e658389.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945069-eeb51f24-0689-46c7-8fbc-828f2ddedce5.png)
 
 **Antes**
-![image](https://user-images.githubusercontent.com/98656582/202936883-7e183971-61c8-40bb-9294-2237881015f7.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945097-523dc2c1-2df5-422e-9847-5eba8be20fe5.png)
 
 **Después**
-![image](https://user-images.githubusercontent.com/98656582/202936889-09a6dd4b-0471-4844-8c2f-64ff53303d9e.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945120-c13d6e0c-34fb-41e6-9701-00704cf44e12.png)
 
 Análisis:
-- Tal vez este sea el hito más importante dentro de las micro-optimizaciones, ya que si comparamos el segundo y tercer escenario hay una disminución de 199,2 MB a 174,3 MB, al rededor 25 MB.
-- No es propicio comparar el segundo y el primer escenario ya que en el segundo escenario se encuentran implementadas mas funcionalidades.
+- 
 
 #### java/kotlin allocations
 **Main**
-![image](https://user-images.githubusercontent.com/98656582/202936915-006374aa-d6ac-45a7-b6d4-99634a0d767e.png)
-![image](https://user-images.githubusercontent.com/98656582/202936931-946266c5-a77c-49da-bc37-532c36c6fdf2.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945172-0197a644-85da-4067-bb17-e2d784439cb3.png)
 
 **Antes**
-![image](https://user-images.githubusercontent.com/98656582/202936941-909de9db-88d8-4ce4-b1a6-262dbf60b2a6.png)
-![image](https://user-images.githubusercontent.com/98656582/202936960-39e7c46e-5024-46ed-83af-157cb0f7fac2.png)
-
+![imagen](https://user-images.githubusercontent.com/98656893/202945197-7ba813f6-3bce-4b33-b236-6a6bb8eebce7.png)
 
 **Después**
-![image](https://user-images.githubusercontent.com/98656582/202936965-0ceae951-fb38-45d2-a3d9-59b9c4c33bfa.png)
-![image](https://user-images.githubusercontent.com/98656582/202936975-da0402fd-aadb-4064-967e-9347d19303c1.png)
-
+![imagen](https://user-images.githubusercontent.com/98656893/202945213-6fe38df4-00f3-446b-9576-b5c3c85556b8.png)
 
 Análisis:
-- Se observa que en los tres escenarios se ejecutan dos veces los garbage collector.
-- El análisis que cabe dentro de este apartado es la diferencia de consumo en allocations entre el segundo y tercer escenario en la parte del código con un valor de 3MB entre estos dos, los otros apartados pudieron sufrir sesgos así que no sería justo una comparación a diferencia de que si se realizaron micro optimizaciones y eso afecta directamente al código.
+- 
 
 #### Energy
 **Main**
-![image](https://user-images.githubusercontent.com/98656582/202936990-cdcefeea-161b-401c-b26f-c61b2fcac7a6.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945274-7e73481d-5efb-44af-ab95-17f01625498c.png)
 
 **Antes**
-![image](https://user-images.githubusercontent.com/98656582/202937002-b053ba90-8753-4c11-85b8-c4897372b663.png)
+![imagen](https://user-images.githubusercontent.com/98656893/202945292-e389efa5-fe89-4c0c-a118-0104ae6e8eb2.png)
 
 **Después**
-![image](https://user-images.githubusercontent.com/98656582/202937013-ab2c2ad8-1d98-47c0-8ff9-77cde2fc305b.png)
-
+![imagen](https://user-images.githubusercontent.com/98656893/202945301-2dd38044-3e14-45ef-a339-55710d119754.png)
 
 Análisis:
-- Se observa una reducción significativa del consumo de energía entre el segundo y tercer escenario
-- Entre el primer escenario y el segundo se observa un comportamiento similar del consumo de energía, pico alto al inicio con un rápido descenso y una constante de consumo bajo de energía
-- Sin embargo, el consumo de energía es muy bajo, no pasa del nivel *Light*
+- 
 
 **Conclusiones**
 
-- La aplicación presenta un desempeño óptimo frente al consumo de red, cpu y energía
-- Las micro-optimizaciones tiene un efecto directo y significativo especialmente en el uso de memoria.
-- Las micro-optimizaciones no tuvieron efecto directo en el uso de CPU como lo hubiéramos esperado.
-- Las corrutinas tienen impacto en el uso de CPU que hace la aplicación
+- 
