@@ -40,7 +40,13 @@
 ## Sprint 3
 
 * [Planeación del sprint](Sprint3)
-* Sesiones
-* Estrategia de pruebas
-* Demo
+* [Sesiones](sesiones_sprint3)
+* [Diseño Arquitectónico.]
+* [Estrategia de pruebas.]
+* [Resultados estrategia de pruebas]
+* [Micro Optimizaciones e Implementación de corrutinas]
+* [Perfilamiento]
+* [Accesibilidad](Accesibilidad)
+* [Release + APK]
+* [Velocidad del sprint 1 + reflexión]
 * Retrospectiva
