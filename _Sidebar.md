@@ -41,12 +41,12 @@
 
 * [Planeación del sprint](Sprint3)
 * [Sesiones](sesiones_sprint3)
-* [Diseño Arquitectónico.]
-* [Estrategia de pruebas.]
-* [Resultados estrategia de pruebas]
-* [Micro Optimizaciones e Implementación de corrutinas]
-* [Perfilamiento]
+* [Diseño Arquitectónico.](Diseño-arquitectónico-Sprint3)
+* [Estrategia de pruebas.](Pruebas-sprint3)
+* [Resultados estrategia de pruebas](Resultado_pruebas_sprint3)
+* [Micro Optimizaciones e Implementación de corrutinas](Micro-sprint3)
+* [Perfilamiento](Perfilamiento---Sprint-3)
 * [Accesibilidad](Accesibilidad)
-* [Release + APK]
-* [Velocidad del sprint 1 + reflexión]
+* [Release + APK](Release---APK-Sprint3)
+* [Velocidad del sprint 2 + reflexión](Sprint3)
 * Retrospectiva
