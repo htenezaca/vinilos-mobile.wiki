@@ -1,4 +1,4 @@
-# Perfilamiento Sprint 2
+# Perfilamiento Sprint 3
 
 Se realiza el perfilamiento a partir de las siguientes tres versiones:
 
