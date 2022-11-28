@@ -7,14 +7,14 @@
 
 ## Documentación para Usuarios
 
-## Inception
+##  Inception
 
 * [Contrato](Contrato)
 * [Estimación de backlog](Backlog)
 * [Sesiones](Sesiones_inc)
 * [Retrospectiva](Restrospectiva_inception)
 
-## Sprint 1
+##  Sprint 1
 
 * [Planeación del sprint](Sprint1)
 * [Sesiones](Sesiones_sprint1)
@@ -24,7 +24,7 @@
 * [APK](apk_sprint1)
 * [Retrospectiva](Retrospectiva_sprint1)
 
-## Sprint 2
+##  Sprint 2
 
 * [Planeación del sprint](Sprint2)
 * [Sesiones](sesiones_sprint2)
@@ -37,7 +37,7 @@
 * [Velocidad del sprint 1 + reflexión](Sprint2)
 * [Retrospectiva](Retrospectiva_sprint2)
 
-## Sprint 3
+##  Sprint 3
 
 * [Planeación del sprint](Sprint3)
 * [Sesiones](sesiones_sprint3)
