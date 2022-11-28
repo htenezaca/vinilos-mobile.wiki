@@ -12,31 +12,222 @@ Estos datos serán tomados de la rama Main en el momento que se creó el release
 Si bien el estado anterior de la aplicación ya contaba con una intención fuerte de mantener buena visibilidad, contraste, fuente vectorizada, buenas prácticas en el diseño de los layouts, no fue hasta ejecutar 
 
 **Reporte 1**
+
 A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
 
 _Contraste de la imagen_
+
 com.example.vinilos_mobile:id/imageWelcomeView
 La relación de contraste de la imagen es 2,77. Esta relación se basa en un color de primer plano estimado de #FF6F34 y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
 
 _Contraste del texto_
+
 com.example.vinilos_mobile:id/userIsGuestButton
 La relación de contraste del texto del elemento es 2,82. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior.
 
 _Contraste del texto_
+
 com.example.vinilos_mobile:id/userIsCollectorButton
 La relación de contraste del texto del elemento es 2,82. Esta cifra se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior.
 
 _Ajuste de texto_
+
 com.example.vinilos_mobile:id/fragmentContainerWelcomeView
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-![image](https://user-images.githubusercontent.com/98656582/204161908-9658a012-6423-4693-8d19-87521ac69e7a.png)
 
+![image](https://user-images.githubusercontent.com/98656582/204162207-08c2cbb3-6562-477c-9ef7-f5dcc34d3bc9.png)
+
+**Reporte 2**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/title
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/buttonIconAlbums
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+![image](https://user-images.githubusercontent.com/98656582/204162352-0c0b2f76-0fd5-4173-b242-d1a5dd8ae7e6.png)
+
+**Reporte 3**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+Contraste de la imagen
+com.example.vinilos_mobile:id/buttonIconAlbums
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Contraste del texto
+com.example.vinilos_mobile:id/album_description_title
+La relación de contraste del texto del elemento es 2,82. Esta cifra se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Contraste del texto
+com.example.vinilos_mobile:id/tracks_title
+La relación de contraste del texto del elemento es 2,82. Esta cifra se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Ajuste de texto
+com.example.vinilos_mobile:id/album_description_title
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Ajuste de texto
+com.example.vinilos_mobile:id/tracks_title
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/tack_name
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/tack_duration
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/tack_name
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/tack_duration
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+![image](https://user-images.githubusercontent.com/98656582/204162444-4e161a27-6c48-4dab-87c1-4bfed0121ab5.png)
+
+**Reporte 4**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/list_collector_name
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/collectorImageView
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/collectorImageView
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/buttonIconCollectors
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+![image](https://user-images.githubusercontent.com/98656582/204162529-9abefae9-5bb3-43d8-8aab-b71ece7c3e04.png)
+
+
+**Reporte 5**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/textPerformesCollectors
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/collectorName
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/collectorImageView
+La relación de contraste de la imagen es 1,51. Esta relación se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFA985. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/buttonIconCollectors
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste del texto_
+
+com.example.vinilos_mobile:id/collectorName
+La relación de contraste del texto del elemento es 3,87. Esta cifra se basa en un color de primer plano estimado de #754E3D y un color de fondo estimado de #FFA985. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+_Contraste del texto_
+
+com.example.vinilos_mobile:id/collectorPhone
+La relación de contraste del texto del elemento es 3,87. Esta cifra se basa en un color de primer plano estimado de #754E3D y un color de fondo estimado de #FFA985. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+_Contraste del texto_
+
+com.example.vinilos_mobile:id/collectorEmail
+La relación de contraste del texto del elemento es 3,87. Esta cifra se basa en un color de primer plano estimado de #754E3D y un color de fondo estimado de #FFA985. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/favorite_performers_collector_list
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+![image](https://user-images.githubusercontent.com/98656582/204162723-60c51b64-6ead-489b-9dd2-469cf5995d0b.png)
+
+**Reporte 6**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/list_artist_name
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/buttonIconArtists
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+![image](https://user-images.githubusercontent.com/98656582/204162826-b73c4978-62f6-44ac-ba89-ca71fcd0f072.png)
+
+**Reporte 7**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/buttonIconArtists
+La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF6C2F. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste del texto_
+
+com.example.vinilos_mobile:id/tracks_title
+La relación de contraste del texto del elemento es 2,82. Esta cifra se basa en un color de primer plano estimado de #FF6C2F y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior.
+
+_Ajuste de texto_
+
+com.example.vinilos_mobile:id/tracks_title
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+![image](https://user-images.githubusercontent.com/98656582/204162909-95954d2b-5ac2-4a28-bfc3-1fa583620876.png)
 
 
 ### Resultados de la Herramienta TalkBack
 
+https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EbWLdDLZl-5Gp3EkggVH7EoB5qYWQZLb0WCXO-EUJNb4cg?e=NqX9Qa
+
+### Resultados de la Herramienta Lint
+
+
+![image](https://user-images.githubusercontent.com/98656582/204167880-c3390a5a-1dcb-4313-a9d5-2b6ad922861a.png)
+
+
 ## Estado luego de realizar las modificaciones.
+
+### Resultados de la Herramienta Lint
+
+![image](https://user-images.githubusercontent.com/98656582/204168202-be1a2b43-9852-485f-9616-10df08e2e2bf.png)
+
+
 
 
 
