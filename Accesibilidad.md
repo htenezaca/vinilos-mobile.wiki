@@ -213,7 +213,7 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 ### Resultados de la Herramienta TalkBack
 
-https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EbWLdDLZl-5Gp3EkggVH7EoB5qYWQZLb0WCXO-EUJNb4cg?e=NqX9Qa
+[link](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EbWLdDLZl-5Gp3EkggVH7EoB5qYWQZLb0WCXO-EUJNb4cg?e=NqX9Qa)
 
 ### Resultados de la Herramienta Lint
 
@@ -223,12 +223,25 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EbWLdD
 
 ## Estado luego de realizar las modificaciones.
 
+### Resultados de la Herramienta Accesibility Scanner
+
+**Reporte**
+
+![image](https://user-images.githubusercontent.com/98656582/204169763-6e27f1fd-c7fe-45d2-92e9-703e391cc9bf.png)
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Contraste de la imagen_
+com.example.vinilos_mobile:id/album_list_image_view
+La relación de contraste de la imagen es 2,47. Esta relación se basa en un color de primer plano estimado de #75B37C y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+![image](https://user-images.githubusercontent.com/98656582/204170304-e7548c10-ac62-4fd7-9f56-fe1f5d5cd33f.png)
+
+
+### Resultados de la Herramienta TalkBack
+
+[link](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EWrcXxPmBWhHp9bQwf7dZx8BNLBpWHwwRQtVoQFdj-lpoQ)
+
 ### Resultados de la Herramienta Lint
 
 ![image](https://user-images.githubusercontent.com/98656582/204168202-be1a2b43-9852-485f-9616-10df08e2e2bf.png)
-
-
-
-
-
-### Resultados de la Herramienta Lint
