@@ -35,7 +35,7 @@
 * [Perfilamiento](Perfilamiento---Sprint-2)
 * [Release + APK](Release---APK)
 * [Velocidad del sprint 1 + reflexión](Sprint2)
-* Retrospectiva(Retrospectiva_sprint2)
+* [Retrospectiva](Retrospectiva_sprint2)
 
 ## Sprint 3
 
