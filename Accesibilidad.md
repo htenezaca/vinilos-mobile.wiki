@@ -1,5 +1,5 @@
 # Accesibilidad
-La estrategia es iniciar con la implementación de características de accesibilidad a las HU construidas en los sprints anteriores, para que a través de los hallazgos se construyan las HU planificadas para este sprint ya con la incorporación de las buenas prácticas para favorecer la accesibilidad. 
+La estrategia es **iniciar con la implementación de características de accesibilidad a las HU construidas en los sprints anteriores**, para que a través de los hallazgos se construyan las HU planificadas para este sprint ya con la incorporación de las buenas prácticas para favorecer la accesibilidad. 
 Se han realizado modificaciones a partir de los hallazgos y sugerencias realizadas mediante el uso de herramientas como:
 - [Accesibility Scanner](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=en&gl=US)
 - [TalkBack](https://support.google.com/accessibility/android/answer/6283677?hl=es-419)
@@ -245,3 +245,25 @@ La relación de contraste de la imagen es 2,47. Esta relación se basa en un col
 ### Resultados de la Herramienta Lint
 
 ![image](https://user-images.githubusercontent.com/98656582/204168202-be1a2b43-9852-485f-9616-10df08e2e2bf.png)
+
+## Implementación de las HU restantes con características de accesibilidad.
+
+Este es el caso de la HU07 y HU08 donde se evalúa mediante las diferentes herramientas el estado de lo que se desea incluir a la aplicación para hacerlo dentro del marco de conocimientos y técnicas para favorecer a la accesibilidad.
+
+### Resultados de la herramienta Accesibility Scanner para la HU07
+
+_TODO_  Presentar los resultados de la herramienta
+
+### Resultados de la herramienta Accesibility Scanner para la HU08
+Se presencia una sola sugerencia, que no afecta a la accesibilidad y que luego de incluir las recomendaciones de la herramienta, la sugerencia persiste.
+
+**Reporte**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Ajuste de texto_
+
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+![image](https://user-images.githubusercontent.com/98656582/204428237-dc62cf91-eea6-4970-a1e6-735bc267e72e.png)
+
