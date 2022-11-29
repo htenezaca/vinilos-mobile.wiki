@@ -267,3 +267,12 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 ![image](https://user-images.githubusercontent.com/98656582/204428237-dc62cf91-eea6-4970-a1e6-735bc267e72e.png)
 
+
+## Conclusiones y Recomendación
+
+Durante la búsqueda de que la aplicación sea lo más accesible posible, nos encontramos con algunos retos y sobre todo con la implementación de buenas prácticas en el diseño de la interfaz gráfica, entre los cuales están:
+* El cambio más pequeño que hicimos pero que más beneficios representó al problema de **Contraste de imagen** fue elegir otra tonalidad de color dentro del rango que ya usábamos pero esta nueva decisión hacía mayor contraste con el fondo de la pantalla y del texto, me refiero a que fue un cambio minúsculo gracias a la estrategia de establecer una paleta de colores, al usar un archivo destinado para este propósito, ya que de no ser así, el cambio se hubiera propagado por toda la aplicación.
+* Para hablar sobre **Contraste de texto** y el **Contraste de Imagen** hay que traer a colación la importancia que tiene un valor numérico en esta relación de porcentaje de contraste entre las partes involucradas y donde la herramienta presenta el valor actual y a cuál indice se debería llegar como mínimo para no tener los problemas indicados al inicio de este parrafo.
+* Seguir la sugerencia de que el mínimo de ancho y alto sean 48dp, esto solucionó el problema **Elemento táctil**
+* Para resolver las sugerencias de **Ajuste de texto**, una de las estrategias es cambiar de fuente de píxeles virtuales a píxeles independientes de la escala, ejemplo: 18dp -> 18sp. Es un cambio que parece imperceptible, sin embargo esto se traduce a que al usar _sp_ la fuente se adapta al tamaño de fuente que configura el usuario en su dispositivo y esto va de la mano con el uso de fuentes vectorizadas, debido a que estas se puedan exponerse a ese incremento de tamaño sin perder resolución.  La otra es adaptar el ancho y alto de los componentes de acuerdo a las circunstancias y a los mockups como _match_parent_ y _wrap_content_ y no configurar los elementos con valores estáticos.
+* Por último, algunas sugerencias que si bien tenían las denominaciones como **Ajuste de texto** no se lograban solucionar con las recomendaciones dabas en los incisos anteriores, sino que requerían de una re-estructuración en el árbol del Layout o View, estos no tuvieron ningún impacto de forma visual pero si ayudan directamente a como la aplicación es vista desde las herramientas de accesibilidad. 
