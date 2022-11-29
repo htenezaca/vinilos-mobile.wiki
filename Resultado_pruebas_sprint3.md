@@ -1,6 +1,6 @@
 # Resultado de Estrategia
 
-Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas-sprint2)
+Los siguientes son las pruebas que realizamos, siguiendo [la estrategia](Pruebas-sprint3)
 
 ## Rendimiento (Micro-optimizaciones, evitar ARN, uso de memoria)
 
@@ -8,7 +8,7 @@ Para ver un resumen de los esfuerzos para cumplir el objetivo 5 de la estrategia
 
 > Mantener un alto nivel de desempeño de la aplicación
 
-Puede leer [**el reporte de Micro-optimizaciones**](Micro-sprint2)
+Puede leer [**el reporte de Micro-optimizaciones**](Micro-sprint3)
 
 ## T.N.T (Técnica, Niveles y Tipos) de pruebas
 
@@ -41,6 +41,10 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 2. **AlbumTest: funcionalidad de album** [ * _HU01 Consultar catálogo de álbumes_, * _HU02 Consultar información detallada de un álbum_ ]
    * listAlbums: ingresar como invitado y confirmar la visibilidad de la vista catálogo a través del chequeo de descendientes de tipo album_list    
    * detailAlbum: ingresar como invitado, seleccionar un album del listado, y confirmar la visibilidad de la descripción, año y genero del album seleccionado
+
+
+**TODO**: Incluir los test de crear un Álbum y de asociar un track al album
+
 
       ![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
 
@@ -87,6 +91,8 @@ La documentación de estas pruebas se encuentra en una página dedicada [Micro-o
 | T07 | 18/11/2022 | Ronald Lugo| HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
 | T08 | 18/11/2022 | Javier López | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
 
+**TODO: Incluir los test de HU07 y HU08**
+
 ## Pruebas de OverDrawing a nivel de Sistema de tipo no funcional realizadas de manera manual
 
 | Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
@@ -114,6 +120,8 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 | **Lista de artistas**          | [link](https://user-images.githubusercontent.com/98656582/202599536-32fe4954-e5ed-47e2-a76c-becf2337cde1.mp4) |
 | **Detalle de artistas**        | [link](https://user-images.githubusercontent.com/98656582/202881079-4390f241-b705-4e78-98cf-992be3cd82c3.mp4) |
 | **Navegación entre catálogos** | [link](https://user-images.githubusercontent.com/98656582/202599546-5f292f90-5c41-43e8-a6af-c09258a7fd35.mp4) |
+
+**TODO: Incluir los test de HU07 y HU08**
 
 ## Pruebas de Perfilamiento a nivel de Sistema de tipo no funcional realizadas de manera manual
 
