@@ -40,13 +40,11 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 
 2. **AlbumTest: funcionalidad de album** [ * _HU01 Consultar catálogo de álbumes_, * _HU02 Consultar información detallada de un álbum_ ]
    * listAlbums: ingresar como invitado y confirmar la visibilidad de la vista catálogo a través del chequeo de descendientes de tipo album_list    
-   * detailAlbum: ingresar como invitado, seleccionar un album del listado, y confirmar la visibilidad de la descripción, año y genero del album seleccionado
-
-
-**TODO**: Incluir los test de crear un Álbum y de asociar un track al album
-
+   * detailAlbum: ingresar como invitado, seleccionar un album del listado, y confirmar la visibilidad de la descripción, año y genero del album seleccionado.
 
       ![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
+
+**TODO: Incluir los test de crear un Álbum y de asociar un track al album**
 
 3. **PerformerTest: funcionaliad de artistas** [ * _HU03 Consultar el listado de artistas_, * _HU04 Consultar la información detallada de un artista_ ]
    * listPerformers: ingresar como invitado y confirmar la visibilidad de la lista de artistas a través del chequeo de la existencia de nombres de artista
