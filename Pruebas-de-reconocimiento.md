@@ -66,3 +66,68 @@ Test  | Descripción  | Comando  | Resultado  | Fixs detectados  | Video  |
   * respecto a la capacidad del back para soportar peticiones masivas, se tienen dos puntos de vista
   * desde la perspectiva de lograr obtener resultados replicables, es relevante que el back soporte la masividad de peticiones ocasionadas por monkeys, ya que factores como límites de concurrencia, o máximos de peticiones por minuto, entre otros, pueden reducir la posibilidad de replicar un error
   * desde la perspectiva del uso de la app, una falla inesperada del back genera una excepción que la app debe administrar para brindar información al usuario, y procurar una buena experiencia aún en estos casos
+
+## Firebase
+
+### Contexto 
+
+Se realizan pruebas de reconocimiento a través de la herramienta "firebase" de Gooble con el objetivo de identificar fallas en el funcionamiento de la app al exponerla ante diferentes eventos aleatorios 
+
+### Procedimiento
+
+* crear proyecto en TestLab
+* cargar apk generado
+
+### Versión de prueba
+
+* Aplicación: vinilos-mobile
+* Rama: develop
+* Commit: a91e1be _a91e1be086d68e3b7cca373a13b7cb3e17620a19_
+* Artefactor de prueba: apk
+
+### Tests ejecutados
+
+* Dispositivo: Pixel 5, nivel de API 30
+* Resultado: correcto
+
+![image](https://user-images.githubusercontent.com/98927955/205159666-4de5e224-f123-483c-8547-75a47e881e9d.png)
+
+* clúster de dispositivos 
+
+![image](https://user-images.githubusercontent.com/98927955/205160216-f4e8d179-9e07-4b0a-9d65-30b21edbe60e.png)
+
+* imagenes de dispositivo 1
+
+![image](https://user-images.githubusercontent.com/98927955/205159972-63f488ad-d1d3-41bd-812f-71a9ea15e1fc.png)
+
+* resultados
+
+![image](https://user-images.githubusercontent.com/98927955/205160508-3fc1e5f3-693a-4bee-ae02-f6c38a2878cb.png)
+
+* rendimiento
+
+![image](https://user-images.githubusercontent.com/98927955/205161180-46bfa6c2-dac6-4035-b76c-e219fbca24bc.png)
+![image](https://user-images.githubusercontent.com/98927955/205161243-28282e01-86bd-40cd-8fd7-f9aceab2e474.png)
+
+* accesibilidad
+
+![image](https://user-images.githubusercontent.com/98927955/205161361-7925e727-f313-412e-ba3a-3fe0e205bc46.png)
+
+![image](https://user-images.githubusercontent.com/98927955/205161625-ea8d72df-0109-40d3-8e8e-ae5553e4c62a.png)
+
+ejemplo de detalle 
+
+![image](https://user-images.githubusercontent.com/98927955/205162513-8a85790a-4629-410f-b371-a830f4848396.png)
+
+* registro de fix
+
+[fix-91](https://github.com/htenezaca/vinilos-mobile/issues/91)
+
+* resultados en bucket
+
+[bucket Cloud Storage](https://console.cloud.google.com/storage/browser/test-lab-mkit9x1amp5k6-nn7r1j4k27zi4/web-build_20221201_h0e2/redfin-30-en_US-portrait;tab=objects?authuser=0&prefix=&forceOnObjectsSortingFiltering=false)
+
+### Análisis y conclusiones
+
+* Firebase contiene una amplia gama de dispositivos que facilitan la oportunidad de probar la app en diferentes contextos
+* El comportamiento de la app 
