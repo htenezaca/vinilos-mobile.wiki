@@ -77,18 +77,36 @@ Se realizan pruebas de reconocimiento a través de la herramienta "firebase" de 
 
 * crear proyecto en TestLab
 * cargar apk generado
+* seleccionar dispositivos de prueba
 
 ### Versión de prueba
 
 * Aplicación: vinilos-mobile
 * Rama: develop
 * Commit: a91e1be _a91e1be086d68e3b7cca373a13b7cb3e17620a19_
-* Artefactor de prueba: apk
+* Artefacto de prueba: apk
+* Dispositivos seleccionados:
+  * Pixel 5, nivel de API 30
+  * Nexus 6, virtual, nivel de API 22
+  * Pixel 7 Pro, nivel de API 33
+  * SM-F926UI, nivel de API 31
 
 ### Tests ejecutados
 
-* Dispositivo: Pixel 5, nivel de API 30
-* Resultado: correcto
+| Dispositivo   | Nivel de API        | Objetivo de la prueba                                        | Resultado                             | Fix | Video | 
+|---------------|---------------------|--------------------------------------------------------------|---------------------------------------|--|--|  
+| Pixel 5       | 30                  | Dispositivo default en Firebase                              | Correcto + hallazgos de accesibilidad (2 advertencias, 6 problemas menores, 2 sugerencias) | [fix-91](https://github.com/htenezaca/vinilos-mobile/issues/91) | [link video](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/ESRuScDHaixOsnqTg48ruuoB0zVyuVYMXgS-KK_5VIhHHw?e=yE9nyo) | 
+| Nexus 6       | 22 (Lollipop)       | Comprobar funcionamiento en la versión mínima esperada       | Error al ingresar como coleccionista  | [fix-92](https://github.com/htenezaca/vinilos-mobile/issues/92) | [link video](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EUVQ-aAVtWxHtRvHnVcd400B9pfuV0-agztRo8R0FjZ8Ag?e=KDwRLu) |
+| Pixel 7 Pro   | 33 (última versión) | Comprobar funcionamiento en la versión más reciente          | Correcto + hallazgos de accesibilidad (2 advertencias, 13 problemas menores, 3 sugerencias) | [fix-93](https://github.com/htenezaca/vinilos-mobile/issues/93) | [link video](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EWWA7pKkk1tLjyI14HP9rxcB_jQR03G8merF4pojLRTO9g?e=MSUQeo) |
+| SM-F926UI     | 30                  | Comprobar funcionamiento en dispositivo con doble pantalla   | Correcto + hallazgos de accesibilidad (2 advertencias, 11 problemas menores) | [fix-93](https://github.com/htenezaca/vinilos-mobile/issues/94) | [link video](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/ETUaZEaWK4dLpIX59_G3DmkBqhhgv81et8aMvyh9e-S7_A?e=H126Fy) |
+
+#### Resultados 
+
+![image](https://user-images.githubusercontent.com/98927955/205169781-9f1cd554-e0db-4ee5-bd33-c7cb557327b3.png)
+
+![image](https://user-images.githubusercontent.com/98927955/205171044-ed88ea69-1952-43e6-83e4-00d20cf37875.png)
+
+#### Ejemplo de resultado en Pixel 5 (default Firebase)
 
 ![image](https://user-images.githubusercontent.com/98927955/205159666-4de5e224-f123-483c-8547-75a47e881e9d.png)
 
@@ -119,15 +137,20 @@ ejemplo de detalle
 
 ![image](https://user-images.githubusercontent.com/98927955/205162513-8a85790a-4629-410f-b371-a830f4848396.png)
 
-* registro de fix
-
-[fix-91](https://github.com/htenezaca/vinilos-mobile/issues/91)
-
 * resultados en bucket
 
 [bucket Cloud Storage](https://console.cloud.google.com/storage/browser/test-lab-mkit9x1amp5k6-nn7r1j4k27zi4/web-build_20221201_h0e2/redfin-30-en_US-portrait;tab=objects?authuser=0&prefix=&forceOnObjectsSortingFiltering=false)
 
 ### Análisis y conclusiones
 
-* Firebase contiene una amplia gama de dispositivos que facilitan la oportunidad de probar la app en diferentes contextos
-* El comportamiento de la app 
+* Firebase contiene una amplia gama de dispositivos que facilitan la oportunidad de probar la app en diferentes contextos de dispositivos físicos/virtuales, con diferentes características técnicas, múltiples niveles de API, y con posibilidad de personalización de la prueba
+* El comportamiento de la app en general fue satisfactorio en el flujo **visitante** el cual corresponde a las historias de usuario desarrolladas a la fecha, las pruebas fueron satisfactorias en los 3 dispositivos
+* El flujo de error que arrojó uno de los dispositivos se generó al ingresar como coleccionista, en donde se debe corregir el control de errores
+* En términos de accesibilidad los resultados fueron similares, con algunas particularidades como:
+  * En la versión mínima Lollipop el comportamiento fue similar al API 30
+  * El API 33 (más reciente) fue el que tuvo un comportamiento extraño en el color de fondo de la app, ya que lo dejó en negro y no en blanco, generando así la mayor cantidad de problemas menores por tema de contraste
+  * las advertencias indican validar tamaño de objetos táctiles y etiquetas de contenido
+  * los problemas menores están asociados a contraste bajo
+  * las sugerencias están asociadas a etiquetas de contenido y a textView con tamaño fijo
+* El rendimiento en todos los dispositivos fue muy similar y acorde al perfilamiento
+* En dispositivos donde se amplia la pantalla, debe contemplarse la adaptación de la app
