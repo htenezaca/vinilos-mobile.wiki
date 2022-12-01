@@ -44,6 +44,7 @@
 * [Diseño Arquitectónico.](Diseño-arquitectónico-Sprint3)
 * [Estrategia de pruebas.](Pruebas-sprint3)
 * [Resultados estrategia de pruebas](Resultado_pruebas_sprint3)
+* [Pruebas de reconocimiento](Pruebas-de-reconocimiento)
 * [Micro Optimizaciones e Implementación de corrutinas](Micro-sprint3)
 * [Perfilamiento](Perfilamiento---Sprint-3)
 * [Accesibilidad](Accesibilidad)
