@@ -28,7 +28,13 @@ Se realizan pruebas de reconocimiento a través de la herramienta "adb shell mon
 
 * confirmar la correcta ejecución
 
-### tests ejecutados
+### Versión de prueba
+
+* Aplicación: vinilos-mobile
+* Rama: develop
+* Commit: a91e1be _a91e1be086d68e3b7cca373a13b7cb3e17620a19_
+
+### Tests ejecutados
 
 Test  | Descripción  | Comando  | Resultado  | Fixs detectados  | Video  |
 ------|--------------|----------|------------|------------------|--------|
@@ -38,4 +44,21 @@ Test  | Descripción  | Comando  | Resultado  | Fixs detectados  | Video  |
 10.000 eventos en ciclos de 1.000 | - ejecución masiva de 10.000 eventos en ciclos de 1.000 para evitar el bloqueo de heroku <br>- verbosidad normal <br>- 5 milisegundos entre eventos <br>- se incluye un comando adb para cerrar la aplicación al inicio de cada ciclo, garantizando un punto de inicio conocido  | `for ($i = 0; $i -lt 10; $i++) { adb.exe shell monkey -p com.example.vinilos_mobile --throttle 5 --monitor-native-crashes --kill-process-after-error -v 1000; adb.exe shell am force-stop com.example.vinilos_mobile }` | - los milisegundos configurados permiten la ejecución del monkey de manera eficiente <br>- se detecta error en el paquete 'com.breel.wallpapers' el cual es un paquete diferente al objetivo de la prueba <br>- se evidencia un alto porcentaje visual de eventos fuera de la aplicación | [fix-88](https://github.com/htenezaca/vinilos-mobile/issues/88) <br>[fix-90](https://github.com/htenezaca/vinilos-mobile/issues/90) | [monkey-4](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EQGTNBHUIQRJjZMfZtFhWpcB_YDRIqtbyu8F_KFMt_xDAA?e=qKoZ2Q) |
 10000 eventos en ciclos de 1000 con porcentaje de eventos personalizados | - ejecución masiva de 10.000 eventos en ciclos de 1.000 para evitar el bloqueo de heroku <br>- verbosidad normal <br>- 5 milisegundos entre eventos <br>- se incluye un comando adb para cerrar la aplicación al inicio de cada ciclo, garantizando un punto de inicio conocido <br>- personalización en el porcentaje de eventos, priorizando los que tienen mayor relación con la aplicación (eventos táctiles [20%], movimiento [20%], trackball [15%], navegación [15%])  | `for ($i = 0; $i -lt 10; $i++) { adb.exe shell monkey -p com.example.vinilos_mobile --throttle 5 --pct-touch 20 --pct-motion 20 --pct-trackball 15 --pct-nav 15 --pct-majornav 10 --pct-app switch 10 --pct-syskeys 5 --pct-anyevent 5 --monitor-native-crashes --kill-process-after-error -v 1000` }  | - los milisegundos configurados permiten la ejecución del monkey de manera eficiente <br>- la priorización establecida evidencia mayor tasa de eventos dentro de la aplicación <br>- el proceso finaliza satisfactoriamente sin errores | | [monkey-5](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/ET6AmgiR1T9Aulvha6FWjDYBqx3MHCxDTneAcCE_x3HXmg?e=hVYOlH) |
 
+### Análisis y conclusiones
 
+* en etapa de reconocimiento y exploración, es importante considerar los siguientes puntos para procurar la replicabilidad de los errores detectados, con el objetivo de lograr validar su correcto funcionamiento posteriormente a su solución:
+  * versión de la app: rama y commit de prueba
+  * iniciar cada prueba con un estado de app conocido, ya que al realizarlo de manera secuencial el punto de inicio podría ser desconocido y de esa forma la semilla no tendría la utilidad esperada
+  * mitigar factores externos como latencia o disponibilidad de la red
+  * procurar la disponibilidad de recursos externos, como la API del back, ante peticiones masivas
+  * procurar replicar estado de recursos de disco o memoria
+* consideraciones del comando `adb shell monkey`
+  * el parámetro `-p` indica el paquete a evaluar para evitar que por aleatoriedad se generen eventos fuera de la aplicación, sin embargo, se evidenció que por defecto el monkey tiende a generar eventos que exploran fuera de la aplicación, tardando en regresar a la misma, por lo cual se recomienda el uso del comando complementándolo con estrategias adicionales
+  * el parámetro `-v` genera mayor verbosidad (detalle) del proceso. Para las pruebas realizadas no se observó una diferencia significativa o relevante para el análisis. Posiblemente al analizar un error en particular tenga mayor utilidad
+  * el parámetro `--throttle` indica el tiempo de delay en milisegundos entre eventos. Este tiempo es de mucha utilidad cuando se desea personalizar la velocidad de la prueba, o evidenciar el comportamiento de la app durante la prueba
+  * los parámetros `--pct-***` son muy útiles para personalizar los eventos de acuerdo al funcionamiento de la app ya que permite direccionar la prueba hacia los eventos que tienen mayor probabilidad de ocurrencia y que pueden impactar en la app, sin descartar otros eventos que en teoría no afectan su funcionamiento 
+* consideraciones en fix detectados
+  * es importante analizar los resultados para identificar en que paquete se genera y si tiene o no afectación en la app puesta a prueba, ya que por la aleatoriedad de monkey, pueden detectarse errores que no son propios de la app
+  * respecto a la capacidad del back para soportar peticiones masivas, se tienen dos puntos de vista
+  * desde la perspectiva de lograr obtener resultados replicables, es relevante que el back soporte la masividad de peticiones ocasionadas por monkeys, ya que factores como límites de concurrencia, o máximos de peticiones por minuto, entre otros, pueden reducir la posibilidad de replicar un error
+  * desde la perspectiva del uso de la app, una falla inesperada del back genera una excepción que la app debe administrar para brindar información al usuario, y procurar una buena experiencia aún en estos casos
