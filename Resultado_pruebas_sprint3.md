@@ -21,6 +21,8 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
 | Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
 | Sistema     | No funcionales (Perfilamiento)                  | Manuales (Android Studio)       | Final de iteración | 5        |
+| Sistema     | Reconocimiento, exploratorias (positivas)       | Automatizadas                   | Final de iteración | 2, 3     |
+| Sistema     | Accesibilidad (Funcionales y no funcionales)    | Automatizadas                   | Final de iteración | 2, 3     |
 
 # Inventario
 
@@ -130,3 +132,13 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 * Esquema y resultados de las pruebas
 
 El perfilamiento se documenta en la [página de perfilamiento](Perfilamiento---Sprint-3)
+
+## Pruebas de Reconocimiento a nivel de Sistema de tipo positivo realizadas de manera automatizada con Monkeys y Firebase
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | Reconocimiento, exploratorias (positivas)       | Automatizadas                   | Final de iteración | 2, 3     |
+
+* Esquema y resultados de las pruebas
+
+El resultado de las pruebas de reconocimiento se documenta en la [página de pruebas de reconocimiento](Pruebas-de-reconocimiento)
