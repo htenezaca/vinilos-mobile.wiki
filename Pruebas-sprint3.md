@@ -88,9 +88,11 @@ En principio se cuenta con la máquina dedicada de cada automatizador, como cada
 
 Por otro lado se lista los software y servicios disponibles para probar la plataforma.
 
-|  Nombre  | Precio |     Tipo    |                           Link                          |
-|:--------:|:------:|:-----------:|:-------------------------------------------------------:|
-| Espresso |   $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
+|  Nombre          | Precio |     Tipo    |                           Link                                        |
+|:----------------:|:------:|:-----------:|:---------------------------------------------------------------------:|
+| Espresso         |   $0   | E2E Testing | https://developer.android.com/training/testing/espresso               | 
+| adb shell monkey |   $0   | monkey      | https://developer.android.com/studio/test/other-testing-tools/monkey  |
+| Firebase         |   $0   | monkey      | https://firebase.google.com/                                          |
 
 #### Recursos Económicos para la contratación de servicios/personal**
 
@@ -107,6 +109,7 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 | Aceptación  | Funcionales, caja negra, positivas y negativas  | Manuales                        | Final de iteración | 4        |
 | Sistema     | No funcionales (Overdrawing)                    | Manuales (dispositivos físicos) | Final de iteración | 4, 5     |
 | Sistema     | No funcionales (Perfilamiento)                  | Manuales (Android Studio)       | Final de iteración | 5        |
+| Sistema     | Reconocimiento, exploratorias                   | Automatizadas                   | Final de iteración | 2, 3     |
 
 * **Objetivo 1** _Testear mediante pruebas E2E los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1._
 Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar mediante dos opciones que los flujos de la aplicación estén funcionando de acuerdo a lo requerido.
@@ -148,3 +151,12 @@ Las siguientes tablas presentan la distribución de tareas que desarrollará cad
 |   Elaboración de pruebas usando Espresso   |      3      |      3      |      3      |      3      |
 |   Análisis y documentación de resultados   |      1      |      1      |      1      |      1      |
 |      Cierre de Sprint y retrospectiva      |      1      |      1      |      1      |      1      |
+
+##### Iteración 3
+|                    Tarea                          | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
+|:-------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| Finalización desarrollo de funcionalidades        |      6      |      6      |      0      |      0      |
+|   Elaboración de pruebas usando Monkey y Firebase |      0      |      0      |      6      |      0      |
+|   Elaboración de pruebas de accesibilidad         |      0      |      0      |      0      |      6      |
+|   Análisis y documentación de resultados          |      2      |      2      |      2      |      2      |
+|      Cierre de Sprint y retrospectiva             |      1      |      1      |      1      |      1      |
