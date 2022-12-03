@@ -11,14 +11,14 @@ La ventaja de este sprint es que llegamos con conocimientos mas detallados sobre
 
 _Figura 1. Burndown chart_
 
-
-**TODO: Incluir imagen**
+![image](https://user-images.githubusercontent.com/98656582/205464282-cdeec1cb-e119-48fd-b002-9c5ea6f861bb.png)
+![image](https://user-images.githubusercontent.com/98656582/205464271-35b196a2-9bda-48c8-a883-76d420f266f8.png)
 
 
 _Figura 2. Velocidad del equipo_
 
 
-**TODO: Incluir imagen**
+![image](https://user-images.githubusercontent.com/98656582/205463417-21af8898-0e3a-4f1b-8e15-c5bbccfc66eb.png)
 
 
 * [Board de historias de usuario][@s3-hu]
