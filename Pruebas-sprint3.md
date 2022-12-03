@@ -46,7 +46,7 @@ Los objetivos principales del período de pruebas es probar la parte funcional d
 
 ### Duración de la estrategia de pruebas
 
-La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 2, empezando en la semana del 7 noviembre del 2022 al 20 de Noviembre del 2022.
+La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 3, empezando en la semana del 21 noviembre del 2022 al 4 de Diciembre del 2022.
 
 ### Presupuesto de pruebas
 Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas entre junior y semi senior en esta área, lo cual equivale alrededor de 1 año de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
