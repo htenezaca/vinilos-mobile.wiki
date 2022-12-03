@@ -90,6 +90,8 @@ La documentación de estas pruebas se encuentra en una página dedicada [Micro-o
 | T06 | 18/11/2022 | Alejandro Santamaría | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
 | T07 | 18/11/2022 | Ronald Lugo| HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
 | T08 | 18/11/2022 | Javier López | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
+| T08 | 23/11/2022 | Alejandro Santamaría | H07 | Funcional | Positivo | Crear un álbum |  | N/A |
+| T10 | 27/11/2022 | Javier López | H08 | Funcional | Positivo | Asociar un track a un album | https://www.loom.com/share/d43d3c8ee57b4c709c4aef7658e39eca | N/A |
 
 **TODO: Incluir los test de HU07 y HU08**
 
