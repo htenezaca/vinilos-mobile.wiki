@@ -224,24 +224,12 @@ Análisis:
 * El consumo de energía no sufrió cambios significativos
 * Mantiene un bajo consumo de energía
 
-## Conclusiones
-* La inclusión de funcionalidades de CREATE a través de formularios, genera un impacto algo en el consumo de cpu y memoria, por lo cual, es apropiado aplicar micro-optimizaciones bajo ese alcance
-* Los eventos relacionados a la manipulación de formularios y digitación, generan provocaron un mayor esfuerzo a la app
-* El manejo de formularios no afectó la app en términos de consumo de red ni energía, para este alcance
-
 ### Desde dispositivo físico #2
 * Características del dispositivo 
 
 | Dispositivo                | API level         | Android version  |
 |----------------------------|-------------------|------------------|
 | Google Pixel 4A(5G)        | 31                |         13       |
-
-* Aplicaciones que estuvieron abiertas durante el perfilamiento:
-
-- Slack
-- Shazam
-- Configuraciones de teléfono
-
 
 * Resultados
 
@@ -265,7 +253,8 @@ _Thread view_
 
 _Análisis de Red_
 
-* 
+* El consumo de red se mantiene bajo en general, a excepción de picos puntuales presentes en ambas versiones.
+* Las pocas diferencias se dan debido a la adición de nuevas funcionalidades que consumen recursos en red.
 
 ### CPU
 
@@ -273,11 +262,12 @@ _Análisis de Red_
 ![imagen](https://user-images.githubusercontent.com/98656893/205517687-68e43f05-57aa-4428-b57c-ed22a84c7d58.png)
 
 **Sprint 3**
-![imagen](https://user-images.githubusercontent.com/98656893/205521059-d519743d-9196-47cd-846f-358da99fa999.png)
+![imagen](https://user-images.githubusercontent.com/98656893/205521326-8aa85273-2fc1-4c54-95ec-dbd1af34363c.png)
 
 _Análisis de CPU_
 
-* 
+* El consumo medio de la app en ambas versiones se mantiene por debajo de 10%, con picos máximos cercanos a 25%.
+* La cantidad de threads usados en ambas versiones se estabiliza cerca a los 50.
 
 ### Memoria
 
@@ -289,7 +279,7 @@ _Análisis de CPU_
 
 _Análisis de Memoria_
 
-* 
+* Se nota un pequeño aumeto en la cantidad de memoria consumida por la aplicación.
 
 ### java/kotlin allocations
 
@@ -301,7 +291,8 @@ _Análisis de Memoria_
 
 _Análisis de java/kotlin allocations_
 
-* 
+* Se puede identificar un aumeno claro en deallocations, que pasó de ser 0 en todos los items a tener items con hasta 16.000 deallocations.
+* El garbage collector se ejecuta una vez más en el sprint 2 (2 ejecucuines) que en el sprint 3 (1 ejecución) a pesar que en el sprint 3 el consumo de memoria es un poco mayor.
 
 ### Energía
 
@@ -313,4 +304,8 @@ _Análisis de java/kotlin allocations_
 
 _Análisis de energía_
 
-*
+*En líneas generales, el consumo de energía se mantiene bajo, con algunos picos que llegan cerca al tope de "light", cabe anotar que estos picos son más frecentes para la versión del sprint 3.
+
+## Conclusiones
+* La inclusión de funcionalidades de CREATE a través de formularios, genera un impacto leve principalmente en energía y memoria, sin embargo no es un gran impacto en parte gracias a que se continuaron usando las microoptimizaciones aplicadas en el sprint 2.
+* Los eventos relacionados a la manipulación de formularios y digitación, generan provocaron un mayor esfuerzo a la app
