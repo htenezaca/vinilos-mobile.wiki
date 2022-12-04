@@ -173,5 +173,62 @@ _Análisis de energía_
 
 * En general el consumo de energía se mantiene en un nivel bajo, lo único por destacar es el pico de energñia durante la ejecución del segundo escenario, que sin llegar a medium si logra superar el nivel de light.
 
+### Desde Emulador
+* Características del dispositivo 
+
+| Dispositivo                | CPU         | Memoria          | Versión android           |
+|----------------------------|-------------|------------------|---------------------------|
+| Pixel_3a_API_33_x86_64     | 8 cpu.ncore | 1536 MB          |            13             |
+
+* Resultados
+
+#### Red
+**Sprint 2**
+![image](https://user-images.githubusercontent.com/98927955/202890146-cc5ab1fe-0442-4f8a-9f08-4ebd5212ff7e.png)
+**Sprint 3**
+TODO: imagen
+
+Análisis:
+* TODO: analisis
+
+#### CPU
+**Sprint 2**
+![image](https://user-images.githubusercontent.com/98927955/202890220-8430b560-7ee9-44ed-9641-33b0644c93d5.png)
+**Sprint 3**
+TODO: imagen
+
+Análisis:
+* TODO: analisis
+
+#### Memoria
+**Sprint 2**
+![image](https://user-images.githubusercontent.com/98927955/202890364-2761fa25-95ac-4b57-8362-dfed4f6c4d50.png)
+**Sprint 3**
+TODO: imagen
+
+Análisis:
+* TODO: analisis
+
+#### java/kotlin allocations
+**Sprint 2**
+![image](https://user-images.githubusercontent.com/98927955/202890327-02f90887-c642-4045-92c3-51ad74d0d2f7.png)
+**Sprint 3**
+TODO: imagen
+
+Análisis:
+* TODO: analisis 
+
+#### Energy
+**Sprint 2**
+![image](https://user-images.githubusercontent.com/98927955/202890369-2a9baa25-f941-4980-a30f-3cd500e6955b.png)
+**Sprint 3**
+TODO: imagen
+
+Análisis:
+* TODO: analisis 
+
+## Conclusiones
+* TODO: conclusiones
+
 ### Desde dispositivo físico #2
 * Características del dispositivo 
