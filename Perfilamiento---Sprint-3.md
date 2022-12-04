@@ -179,7 +179,8 @@ _Análisis de energía_
 ![image](https://user-images.githubusercontent.com/98927955/205497104-d474aeff-95ba-400a-8ff8-064c9c95da2d.png)
 
 Análisis:
-* TODO: analisis
+* Se mantiene un bajo consumo de red en los diferentes escenarios con un pico alto en la lectura inicial de álbumes
+* La inclusión de funcionalidades de crear álbum y agregar track, no generaron mayor impacto en consumo de red, como se esperaba
 
 #### CPU
 **Sprint 2**
@@ -188,7 +189,9 @@ Análisis:
 ![image](https://user-images.githubusercontent.com/98927955/205497241-4a2b147f-a31c-4831-8d52-37d72f9da696.png)
 
 Análisis:
-* TODO: analisis
+* El consumo de CPU tuvo un incremento importante con la inclusión de las funcionalidades de crear álbum y agregar track. Se observaron los picos más altos al registrar la fecha de lanzamiento de un álbum a través del datepicker
+* Respecto a las demás funcionalidades se mantuvo un porcentaje similar de consumo
+* En términos generales, la carga de cpu de la app aumentó
 
 #### Memoria
 **Sprint 2**
@@ -197,7 +200,9 @@ Análisis:
 ![image](https://user-images.githubusercontent.com/98927955/205497320-8d0e448f-384f-4509-aa8c-7d0ae2a3b54e.png)
 
 Análisis:
-* TODO: analisis
+* El consumo de memoria aumentó considerablemente a partir de la inclusión de las funcionalidades de crear album y agregar track
+* El consumo de memoria sobrepaso los 256Mb que había sido el techo en el sprint 2, sin embargo su pico máximo fue de 270Mb
+* Se observó alto consumo al momento de crear un álbum, principalmente en la utilidad del datepicker
 
 #### java/kotlin allocations
 **Sprint 2**
@@ -206,7 +211,8 @@ Análisis:
 ![image](https://user-images.githubusercontent.com/98927955/205497375-993ff1da-0470-4f14-b2a9-097d00fa05f0.png)
 
 Análisis:
-* TODO: analisis 
+* En sintonía con el análisis de memoría general, se observan varios eventos del Garbage Collector en diferentes momentos de la navegación de la app
+* La cantidad de elementos tuvo un crecimiento bastante alto, sin embargo, se observa que el profiler lo incrementa en el tiempo. Siendo que el Sprint 3 tiene dos funcionalidades de edición que consumen mucho más tiempo que las lecturas de información, se relaciona este número de manera proporcional
 
 #### Energy
 **Sprint 2**
@@ -215,10 +221,13 @@ Análisis:
 ![image](https://user-images.githubusercontent.com/98927955/205497434-918ae2fa-f1df-4166-b025-d7cfe386215e.png)
 
 Análisis:
-* TODO: analisis 
+* El consumo de energía no sufrió cambios significativos
+* Mantiene un bajo consumo de energía
 
 ## Conclusiones
-* TODO: conclusiones
+* La inclusión de funcionalidades de CREATE a través de formularios, genera un impacto algo en el consumo de cpu y memoria, por lo cual, es apropiado aplicar micro-optimizaciones bajo ese alcance
+* Los eventos relacionados a la manipulación de formularios y digitación, generan provocaron un mayor esfuerzo a la app
+* El manejo de formularios no afectó la app en términos de consumo de red ni energía, para este alcance
 
 ### Desde dispositivo físico #2
 * Características del dispositivo 
