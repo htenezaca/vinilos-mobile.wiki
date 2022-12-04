@@ -32,7 +32,6 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de clases
 
-TODO: Actualizar
 
 ```mermaid
 classDiagram
