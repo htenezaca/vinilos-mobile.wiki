@@ -108,8 +108,7 @@ _Análisis de Red_
 ![image](https://user-images.githubusercontent.com/98656582/205476275-e81db63d-c52d-4b73-a6dd-230a91e688f0.png)
 
 **Sprint 3**
-
-![image](https://user-images.githubusercontent.com/98656582/205476364-f2db4a49-4603-481b-9c58-aaac44b7169f.png)
+![imagen](https://user-images.githubusercontent.com/98656893/205521897-1f8b237c-f375-41fb-8492-610139bde03a.png)
 
 _Análisis de CPU_
 
