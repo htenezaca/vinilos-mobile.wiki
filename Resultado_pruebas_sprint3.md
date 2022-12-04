@@ -144,3 +144,12 @@ El perfilamiento se documenta en la [página de perfilamiento](Perfilamiento---S
 * Esquema y resultados de las pruebas
 
 El resultado de las pruebas de reconocimiento se documenta en la [página de pruebas de reconocimiento](Pruebas-de-reconocimiento)
+
+## Pruebas de Accesibilidad a nivel de Sistema de tipo funcional y no funcional de manera automatizada
+
+| Nivel       |  Tipo                                           | Técnica                         | Estilo             | Objetivo |
+|:-----------:|:-----------------------------------------------:|:-------------------------------:|:------------------:|:--------:|
+| Sistema     | Accesibilidad (Funcionales y no funcionales)    | Automatizadas                   | Final de iteración | 2, 3     |
+
+El resultado de las pruebas de accesibilidad se documenta en la [página de pruebas de accesibilidad](Accesibilidad)
+
