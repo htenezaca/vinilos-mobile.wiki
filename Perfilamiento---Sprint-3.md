@@ -176,7 +176,8 @@ _Análisis de energía_
 **Sprint 2**
 ![image](https://user-images.githubusercontent.com/98927955/202890146-cc5ab1fe-0442-4f8a-9f08-4ebd5212ff7e.png)
 **Sprint 3**
-TODO: imagen
+![image](https://user-images.githubusercontent.com/98927955/205497104-d474aeff-95ba-400a-8ff8-064c9c95da2d.png)
+
 
 Análisis:
 * TODO: analisis
