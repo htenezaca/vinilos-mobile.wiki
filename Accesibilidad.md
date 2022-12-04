@@ -252,7 +252,22 @@ Este es el caso de la HU07 y HU08 donde se evalúa mediante las diferentes herra
 
 ### Resultados de la herramienta Accesibility Scanner para la HU07
 
-_TODO_  Presentar los resultados de la herramienta
+**Reporte**
+
+A continuación tienes una lista de elementos que puedes retocar para mejorar la accesibilidad de vinilos-mobile. Cada elemento se corresponde con un área contorneada de la captura de pantalla adjunta.
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/text_input_end_icon
+La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+_Contraste de la imagen_
+
+com.example.vinilos_mobile:id/text_input_end_icon
+La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+![image](https://user-images.githubusercontent.com/98656582/205475323-9dddf21d-1d54-40b5-acfc-c2d88d9eebf0.png)
+
 
 ### Resultados de la herramienta Accesibility Scanner para la HU08
 Se presencia una sola sugerencia, que no afecta a la accesibilidad y que luego de incluir las recomendaciones de la herramienta, la sugerencia persiste.
