@@ -6,6 +6,7 @@ Se realiza el perfilamiento a partir de las siguientes tres versiones:
   * rama: **main**
 * Sprint 3: versión de 8 HU con accesibilidad
   * rama: **main**
+
 Micro-optimizaciones:
 * Se define el TNT asociado al desempeño y la aplicación explícita de Micro-optimizaciones en la [Estrategia de pruebas](Pruebas-sprint3)
 * Se documenta en las siguiente página las [Micro-optimizaciones aplicadas](Micro-sprint3)
@@ -82,3 +83,95 @@ Micro-optimizaciones:
 
 #### Red
 
+**Sprint 2**
+
+_Connection View_
+
+![image](https://user-images.githubusercontent.com/98656582/205475473-f988fb26-9241-4a1b-8db6-920bd80d187f.png)
+
+
+_Thread view_
+
+![image](https://user-images.githubusercontent.com/98656582/205475490-7307b7bb-8dc1-43bc-b6ab-62520326261a.png)
+
+**Sprint 3**
+
+_Connection View_
+
+![image](https://user-images.githubusercontent.com/98656582/205475776-c4d4c236-3593-410e-bbed-26dad4be68b7.png)
+
+
+_Thread view_
+
+![image](https://user-images.githubusercontent.com/98656582/205475778-48b13c67-d435-40bb-b3b8-b572099336e7.png)
+
+_Análisis de Red_
+
+* El comportamiento en la red tiene sus cambios respecto al segundo sprint  el pico máximo casi alcanza 12 KB/s, mientras que en el comportamiento del tercer sprint el pico más alto alcanza alcanza un valor cercano de 32 KB/s.
+* Los dos escenarios describen una variación en el flujo de pasos y se representan en las gráficas.
+* El primer pico se mantiene en los dos escenarios y tiene sentido porque la variación del flujo de pasos en esa etapa no sufre cambios.
+
+### CPU
+
+**Sprint 2**
+
+![image](https://user-images.githubusercontent.com/98656582/205476275-e81db63d-c52d-4b73-a6dd-230a91e688f0.png)
+
+**Sprint 3**
+
+![image](https://user-images.githubusercontent.com/98656582/205476364-f2db4a49-4603-481b-9c58-aaac44b7169f.png)
+
+_Análisis de CPU_
+
+* Sobre el porcentaje de CPU que ocupa la app, se visualiza los dos escenarios el consumo de CPU se mantiene en 3%.
+* Respecto al número de threads existe una disminución en el segundo escenario de un valor 50 a 49 threads.
+* Aunque el incremento del número de interaciones en el escenario 2 es evidente el número de threads disminuyó.
+
+### Memoria
+
+**Sprint 2**
+
+![image](https://user-images.githubusercontent.com/98656582/205476567-c3c2587e-9224-4474-a2a9-c47dee361587.png)
+
+**Sprint 3**
+
+![image](https://user-images.githubusercontent.com/98656582/205476575-8678e47b-e83e-4990-ac1d-9c4695a844e3.png)
+
+_Análisis de Memoria_
+
+*  En este apartado se identifica de forma clara una variación de casi 20MB entre estos dos escenarios, el escenario que consume mayor cantidad de memoría corresponde al de la implementación de las 8HU con casi 194MB mientras que el primer escenario consume alrededor de 174MB al momento de completar el flujo.
+
+* Algo que también puede influir en el incremento de memoria en el segundo escenario es que se cuenta con mayor número de datos.
+
+### java/kotlin allocations
+
+**Sprint 2**
+
+![image](https://user-images.githubusercontent.com/98656582/205477010-e582d082-81f6-40af-a767-1a7b813ae4ea.png)
+
+**Sprint 3**
+
+![image](https://user-images.githubusercontent.com/98656582/205477013-b3e41b06-da1b-442f-b2d8-2991b34cc67f.png)
+
+_Análisis de java/kotlin allocations_
+
+* El número de allocations varia entre el sprint 2 y sprint 3 de 23.817 a 270.985 respectivamente y mientras la dealocaciones en el primer escenario es 0 en el segundo es de 131.483
+* La diferencia de consumo en allocations entre el primer y segundo escenario en la parte del código es de 2MB.
+* Mientras en el sprint 2 se ejecuta por dos oportunidades el Garbage collector, en el segundo escenario correspondiente al tercer sprint se ejecuta por 5 ocasiones. 
+
+### Energía
+
+**Sprint 2**
+
+![image](https://user-images.githubusercontent.com/98656582/205477220-368ed2a2-eee5-480c-9c72-6e4c0896cad2.png)
+
+**Sprint 3**
+
+![image](https://user-images.githubusercontent.com/98656582/205477226-5c3ec575-41b3-4836-8e66-d232ee25bd62.png)
+
+_Análisis de energía_
+
+* En general el consumo de energía se mantiene en un nivel bajo, lo único por destacar es el pico de energñia durante la ejecución del segundo escenario, que sin llegar a medium si logra superar el nivel de light.
+
+### Desde dispositivo físico #2
+* Características del dispositivo 
