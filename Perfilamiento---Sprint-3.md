@@ -178,7 +178,6 @@ _Análisis de energía_
 **Sprint 3**
 ![image](https://user-images.githubusercontent.com/98927955/205497104-d474aeff-95ba-400a-8ff8-064c9c95da2d.png)
 
-
 Análisis:
 * TODO: analisis
 
@@ -186,7 +185,7 @@ Análisis:
 **Sprint 2**
 ![image](https://user-images.githubusercontent.com/98927955/202890220-8430b560-7ee9-44ed-9641-33b0644c93d5.png)
 **Sprint 3**
-TODO: imagen
+![image](https://user-images.githubusercontent.com/98927955/205497241-4a2b147f-a31c-4831-8d52-37d72f9da696.png)
 
 Análisis:
 * TODO: analisis
@@ -195,7 +194,7 @@ Análisis:
 **Sprint 2**
 ![image](https://user-images.githubusercontent.com/98927955/202890364-2761fa25-95ac-4b57-8362-dfed4f6c4d50.png)
 **Sprint 3**
-TODO: imagen
+![image](https://user-images.githubusercontent.com/98927955/205497320-8d0e448f-384f-4509-aa8c-7d0ae2a3b54e.png)
 
 Análisis:
 * TODO: analisis
@@ -204,7 +203,7 @@ Análisis:
 **Sprint 2**
 ![image](https://user-images.githubusercontent.com/98927955/202890327-02f90887-c642-4045-92c3-51ad74d0d2f7.png)
 **Sprint 3**
-TODO: imagen
+![image](https://user-images.githubusercontent.com/98927955/205497375-993ff1da-0470-4f14-b2a9-097d00fa05f0.png)
 
 Análisis:
 * TODO: analisis 
@@ -213,7 +212,7 @@ Análisis:
 **Sprint 2**
 ![image](https://user-images.githubusercontent.com/98927955/202890369-2a9baa25-f941-4980-a30f-3cd500e6955b.png)
 **Sprint 3**
-TODO: imagen
+![image](https://user-images.githubusercontent.com/98927955/205497434-918ae2fa-f1df-4166-b025-d7cfe386215e.png)
 
 Análisis:
 * TODO: analisis 
