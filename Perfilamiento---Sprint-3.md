@@ -55,16 +55,6 @@ Micro-optimizaciones:
     * Energy
 11. Cerrar la Android Studio para liberar memoria e iniciar siguiente perfilador con similares condiciones
 
-### Desde Emulador
-* Características del dispositivo 
-
-| Dispositivo                | CPU         | Memoria          | Versión android           |
-|----------------------------|-------------|------------------|---------------------------|
-| Pixel_3a_API_33_x86_64     | 8 cpu.ncore | 1536 MB          |            13             |
-
-* Resultados
-
-
 ### Desde dispositivo físico #1
 * Características del dispositivo 
 
