@@ -231,3 +231,86 @@ Análisis:
 
 ### Desde dispositivo físico #2
 * Características del dispositivo 
+
+| Dispositivo                | API level         | Android version  |
+|----------------------------|-------------------|------------------|
+| Google Pixel 4A(5G)        | 31                |         13       |
+
+* Aplicaciones que estuvieron abiertas durante el perfilamiento:
+
+- Slack
+- Shazam
+- Configuraciones de teléfono
+
+
+* Resultados
+
+#### Red
+
+**Sprint 2**
+
+_Connection View_
+![imagen](https://user-images.githubusercontent.com/98656893/205517510-92ef3d05-18ea-4324-8cfc-93c01c106164.png)
+
+_Thread view_
+![imagen](https://user-images.githubusercontent.com/98656893/205517524-8ec72a53-56f1-4864-b03a-06d0417a02d6.png)
+
+**Sprint 3**
+
+_Connection View_
+![imagen](https://user-images.githubusercontent.com/98656893/205518455-fa314906-c1b0-49d3-b7d0-f6294b3dea36.png)
+
+_Thread view_
+![imagen](https://user-images.githubusercontent.com/98656893/205518474-c648dc22-64d0-4285-9fb5-9426686a8694.png)
+
+_Análisis de Red_
+
+* 
+
+### CPU
+
+**Sprint 2**
+![imagen](https://user-images.githubusercontent.com/98656893/205517687-68e43f05-57aa-4428-b57c-ed22a84c7d58.png)
+
+**Sprint 3**
+![imagen](https://user-images.githubusercontent.com/98656893/205521059-d519743d-9196-47cd-846f-358da99fa999.png)
+
+_Análisis de CPU_
+
+* 
+
+### Memoria
+
+**Sprint 2**
+![imagen](https://user-images.githubusercontent.com/98656893/205517761-e3f27707-b638-445b-b8ed-3fba0f93530f.png)
+
+**Sprint 3**
+![imagen](https://user-images.githubusercontent.com/98656893/205521085-1c11f5c5-6dd2-479b-a5dc-bce1ce12771b.png)
+
+_Análisis de Memoria_
+
+* 
+
+### java/kotlin allocations
+
+**Sprint 2**
+![imagen](https://user-images.githubusercontent.com/98656893/205517829-624e2ed8-4f6b-47e0-9f43-dbd4467c3039.png)
+
+**Sprint 3**
+![imagen](https://user-images.githubusercontent.com/98656893/205521112-b6f8e143-ba34-4217-82ad-a9c31130cb1a.png)
+
+_Análisis de java/kotlin allocations_
+
+* 
+
+### Energía
+
+**Sprint 2**
+![imagen](https://user-images.githubusercontent.com/98656893/205517882-330ddb94-24ef-4fb0-b0c2-ce1fdc6a7f53.png)
+
+**Sprint 3**
+![imagen](https://user-images.githubusercontent.com/98656893/205521142-7f4aa91f-0d7b-4ef6-b944-ce16b30c4ce9.png)
+
+_Análisis de energía_
+
+*
