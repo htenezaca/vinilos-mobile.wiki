@@ -90,10 +90,8 @@ La documentación de estas pruebas se encuentra en una página dedicada [Micro-o
 | T06 | 18/11/2022 | Alejandro Santamaría | HU05 Consultar listado de coleccionistas | Funcional  | Positivo | Listar coleccionistas | [link](https://www.loom.com/share/8a8d041c53fb40e8be931b409c2b6b98) | N/A |
 | T07 | 18/11/2022 | Ronald Lugo| HU06 Consultar la información detallada de un coleccionista | Funcional | Positivo | Visualizar detalle de coleccionista | [link](https://www.loom.com/share/b147b2f05c3f424f89731c21c5205edb) | N/A |
 | T08 | 18/11/2022 | Javier López | Navegar entre las opciones de la portada | Funcional | Positivo | Portada | [link](https://www.loom.com/share/6ec4ff0cc17c454ebaa124db5b43a2db) | N/A |
-| T08 | 23/11/2022 | Alejandro Santamaría | H07 | Funcional | Positivo | Crear un álbum |  | N/A |
-| T10 | 27/11/2022 | Javier López | H08 | Funcional | Positivo | Asociar un track a un album | https://www.loom.com/share/d43d3c8ee57b4c709c4aef7658e39eca | N/A |
-
-**TODO: Incluir los test de HU07 y HU08**
+| T08 | 23/11/2022 | Alejandro Santamaría | H07 | Funcional | Positivo | Crear un álbum | [link](https://user-images.githubusercontent.com/98656582/205471855-0716e4c1-b149-4480-a4bf-3c5a9a919ab8.mp4) | N/A |
+| T10 | 27/11/2022 | Javier López | H08 | Funcional | Positivo | Asociar un track a un album | [link](https://www.loom.com/share/d43d3c8ee57b4c709c4aef7658e39eca) | N/A |
 
 ## Pruebas de OverDrawing a nivel de Sistema de tipo no funcional realizadas de manera manual
 
@@ -122,8 +120,8 @@ La siguiente imagen es una muestra del estado anterior de la app y específicame
 | **Lista de artistas**          | [link](https://user-images.githubusercontent.com/98656582/202599536-32fe4954-e5ed-47e2-a76c-becf2337cde1.mp4) |
 | **Detalle de artistas**        | [link](https://user-images.githubusercontent.com/98656582/202881079-4390f241-b705-4e78-98cf-992be3cd82c3.mp4) |
 | **Navegación entre catálogos** | [link](https://user-images.githubusercontent.com/98656582/202599546-5f292f90-5c41-43e8-a6af-c09258a7fd35.mp4) |
-
-**TODO: Incluir los test de HU07 y HU08**
+| **Creación de Álbum** | [link](https://user-images.githubusercontent.com/98656582/205471941-0bea05cf-a564-4b59-b82e-247e62f3673e.mp4) |
+| **Asociar un track a álbum**| [link](https://user-images.githubusercontent.com/98656582/205471948-19859eec-9ec4-43ac-b144-6592c8479a87.mp4) |
 
 ## Pruebas de Perfilamiento a nivel de Sistema de tipo no funcional realizadas de manera manual
 
