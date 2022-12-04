@@ -43,6 +43,8 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 2. **AlbumTest: funcionalidad de album** [ * _HU01 Consultar catálogo de álbumes_, * _HU02 Consultar información detallada de un álbum_ ]
    * listAlbums: ingresar como invitado y confirmar la visibilidad de la vista catálogo a través del chequeo de descendientes de tipo album_list    
    * detailAlbum: ingresar como invitado, seleccionar un album del listado, y confirmar la visibilidad de la descripción, año y genero del album seleccionado.
+   * addTrack: ingresar como invitado, seleccionar un album del listado, ver su detalle, presionar el botón de agregar canción, generar datos aleatorios para el nombre y duración de la canción, y confirmar la visibilidad de la nueva canción en la lista de canciones del álbum.
+   * addAlbum: ingresar como invitado, presionar el botón de agregar álbum, generar datos aleatorios para todos los campos del formulario, y confirmar la visibilidad del nuevo álbum en el listado de álbumes.
 
       ![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
 
