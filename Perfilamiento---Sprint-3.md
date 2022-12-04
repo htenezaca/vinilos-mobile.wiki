@@ -108,7 +108,7 @@ _Análisis de Red_
 ![image](https://user-images.githubusercontent.com/98656582/205476275-e81db63d-c52d-4b73-a6dd-230a91e688f0.png)
 
 **Sprint 3**
-![imagen](https://user-images.githubusercontent.com/98656893/205521897-1f8b237c-f375-41fb-8492-610139bde03a.png)
+![imagen](https://user-images.githubusercontent.com/98656893/205521991-350c0339-3c2b-4882-8b4b-ef14c05263c0.png)
 
 _Análisis de CPU_
 
@@ -261,7 +261,7 @@ _Análisis de Red_
 ![imagen](https://user-images.githubusercontent.com/98656893/205517687-68e43f05-57aa-4428-b57c-ed22a84c7d58.png)
 
 **Sprint 3**
-![imagen](https://user-images.githubusercontent.com/98656893/205521326-8aa85273-2fc1-4c54-95ec-dbd1af34363c.png)
+![imagen](https://user-images.githubusercontent.com/98656893/205521951-93894f3d-ac98-470e-a0c5-aa7ee21c72d6.png)
 
 _Análisis de CPU_
 
