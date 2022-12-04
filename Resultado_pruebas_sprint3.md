@@ -46,7 +46,9 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
    * addTrack: ingresar como invitado, seleccionar un album del listado, ver su detalle, presionar el botón de agregar canción, generar datos aleatorios para el nombre y duración de la canción, y confirmar la visibilidad de la nueva canción en la lista de canciones del álbum.
    * addAlbum: ingresar como invitado, presionar el botón de agregar álbum, generar datos aleatorios para todos los campos del formulario, y confirmar la visibilidad del nuevo álbum en el listado de álbumes.
 
-      ![image](https://user-images.githubusercontent.com/98656582/202600432-32c66c84-3243-4dfe-b374-bb34ec643f83.png)
+      
+        ![image](https://user-images.githubusercontent.com/9699804/205494055-a3e1cd9b-de07-4a78-a21d-c950da62c5eb.png)
+
 
 **TODO: Incluir los test de crear un Álbum y de asociar un track al album**
 
