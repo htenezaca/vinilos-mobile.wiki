@@ -127,6 +127,5 @@ CollectorAlbum --> "1" Album
 
 ### Modelo de GUI
 
-TODO: Actualizar
+![Diagramas Vinilos Mobile Sprint3-Modelo GUI drawio](https://user-images.githubusercontent.com/98656582/205477818-58b810ad-99e3-4f75-8570-f49fb36572eb.png)
 
-![Diagramas Vinilos Mobile Sprint2-Modelo GUI drawio](https://user-images.githubusercontent.com/98656582/202852839-04dd643b-aa9c-481c-959e-e7ba92c79146.png)
