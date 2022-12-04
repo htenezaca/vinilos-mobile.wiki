@@ -21,16 +21,17 @@ Micro-optimizaciones:
 3. Listado de albumes: realizar scroll hasta el último album
 4. Seleccionar el primer album
 5. Detalle de album: realizar scroll del listado de tracks
-7. Agregar un track al álbum
-7. Seleccionar "coleccionistas" del menú inferior
-8. Listado de coleccionistas: realizar scroll hasta el último coleccionista
-9. Seleccionar el primer coleccionista
-10. Detalle de coleccionista: realizar scroll 
-11. Seleccionar "artistas" del menú inferior
-12. Listado de artistas: realizar scroll hasta el último artista
-13. Seleccionar el primer artista
-14. Detalle de artista: realizar scroll a la descripción
-15. Detalle de artista: realizar scroll al listado de albumes asociados al artista
+6. Agregar un track al álbum
+7. Listado de albumes: Dar clic en el icono para agregar un álbum
+8. Seleccionar "coleccionistas" del menú inferior
+9. Listado de coleccionistas: realizar scroll hasta el último coleccionista
+10. Seleccionar el primer coleccionista
+11. Detalle de coleccionista: realizar scroll 
+12. Seleccionar "artistas" del menú inferior
+13. Listado de artistas: realizar scroll hasta el último artista
+14. Seleccionar el primer artista
+15. Detalle de artista: realizar scroll a la descripción
+16. Detalle de artista: realizar scroll al listado de albumes asociados al artista
 
 **Pasos para ejecutar el perfilador**
 1. Iniciar Android Studio 
