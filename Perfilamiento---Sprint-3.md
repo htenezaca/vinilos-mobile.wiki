@@ -2,13 +2,10 @@
 
 Se realiza el perfilamiento a partir de las siguientes tres versiones:
 
-* Main: versión sprint 1 - antes de corutinas
+* Sprint 2: versión de 6 HU sin accesibilidad
   * rama: **main**
-* Antes: versión funcional antes de aplicar Micro-optimizaciones
-  * rama: **feature/hu04-musician-detail**
-* Después: versión funcional después de aplicar Micro-optimizaciones
-  * rama: **develop**
-
+* Sprint 3: versión de 8 HU con accesibilidad
+  * rama: **main**
 Micro-optimizaciones:
 * Se define el TNT asociado al desempeño y la aplicación explícita de Micro-optimizaciones en la [Estrategia de pruebas](Pruebas-sprint3)
 * Se documenta en las siguiente página las [Micro-optimizaciones aplicadas](Micro-sprint3)
@@ -84,3 +81,4 @@ Micro-optimizaciones:
 * Resultados
 
 #### Red
+
