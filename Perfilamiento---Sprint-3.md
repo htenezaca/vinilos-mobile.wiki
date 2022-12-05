@@ -162,6 +162,10 @@ _Análisis de energía_
 
 * En general el consumo de energía se mantiene en un nivel bajo, lo único por destacar es el pico de energñia durante la ejecución del segundo escenario, que sin llegar a medium si logra superar el nivel de light.
 
+## Conclusiones
+* La inclusión de funcionalidades de CREATE a través de formularios, genera un impacto principalmente en energía y memoria, no obstante no es un gran impacto y esto gracias a que se continuaron usando las microoptimizaciones aplicadas en el sprint 2.
+* Los eventos de interacción de formularios y digitación, generan provocaron un mayor esfuerzo a la app
+
 ### Desde Emulador
 * Características del dispositivo 
 
