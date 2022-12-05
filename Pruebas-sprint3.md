@@ -92,12 +92,11 @@ Por otro lado se lista los software y servicios disponibles para probar la plata
 
 |  Nombre          | Precio |     Tipo    |                           Link                                        |
 |:----------------:|:------:|:-----------:|:---------------------------------------------------------------------:|
-| Espresso         |   $0   | E2E Testing | https://developer.android.com/training/testing/espresso               | 
-| adb shell monkey |   $0   | monkey      | https://developer.android.com/studio/test/other-testing-tools/monkey  |
-| Firebase         |   $0   | monkey      | https://firebase.google.com/                                          |
-| Accesibility Scanner |  $0  |  Analizador dinámico | https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=en_US&gl=US |
-| TalkBack |   $0  |  Lector de pantalla | https://support.google.com/accessibility/android/answer/6283677?hl=es-419 |
-| Android Lint |  $0  | Analizador estático | https://developer.android.com/studio/write/lint?hl=es-419#:~:text=La%20herramienta%20lint%20comprueba%20los,la%20accesibilidad%20y%20la%20internacionalizaci%C3%B3n. |
+| Espresso         |   $0   | E2E Testing | [link](https://developer.android.com/training/testing/espresso)               | 
+| adb shell monkey |   $0   | monkey      | [link](https://developer.android.com/studio/test/other-testing-tools/monkey)  |
+| Firebase         |   $0   | monkey      | [link](https://firebase.google.com/                                          | | Accesibility Scanner |  $0  |  Analizador dinámico | https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=en_US&gl=US) |
+| TalkBack |   $0  |  Lector de pantalla | [link](https://support.google.com/accessibility/android/answer/6283677?hl=es-419) |
+| Android Lint |  $0  | Analizador estático | [link](https://developer.android.com/studio/write/lint?hl=es-419#:~:text=La%20herramienta%20lint%20comprueba%20los,la%20accesibilidad%20y%20la%20internacionalizaci%C3%B3n.) |
 
 #### Recursos Económicos para la contratación de servicios/personal**
 
